@@ -70,12 +70,12 @@
               <lb ed="#A" n="6"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2dwql-d1e133">
-              <lb ed="#A" n="7"/><milestone ed="#A" unit="p" rend="indent"/> VERVM huius quaestionis statum ex ipsis
+              <lb ed="#A" n="7"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2dwql-Qd1e141" source="http://scta.info/resource/wWpoi1-e18902-d1e116">VERVM huius quaestionis statum ex ipsis
               pa<lb ed="#A" n="8" break="no"/>pistarum libris deprompsimus. Iam sequitur vt
               <lb ed="#A" n="9"/>ad eorum argumenta accedamus; quae illis certe
               <lb ed="#A" n="10"/>firmissima videntur: vt nulla vis nobis reliqua sit
               <lb ed="#A" n="11"/>ad resistendum. Sed nos Deo adiuuante illa omnia
-              <lb ed="#A" n="12"/>facile (vti spero) diluemus.
+              <lb ed="#A" n="12"/>facile (vti spero) diluemus.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2dwql-Dd1e151">
@@ -114,13 +114,13 @@
             <p xml:id="tstaed-a2dwql-d1e218">
               <lb ed="#A" n="3"/>VVhitakerus.
             </p>
-            <p xml:id="tstaed-a2dwql-d1e223"><lb ed="#A" n="4"/>Stapletonus Canum interpolauit, &amp; eius argu
+            <p xml:id="tstaed-a2dwql-d1e223"><lb ed="#A" n="4"/><quote xml:id="tstaed-a2dwql-Qd1e233" source="http://scta.info/resource/wWpoi1-e18902-d1e120">Stapletonus Canum interpolauit, &amp; eius argu
               <lb ed="#A" n="5"/>nenta fusius explicauit. Cum illo igitur
               congre<lb ed="#A" n="6" break="no"/>demur, tum quia nostras est, tum etiam quia hanc
               <lb ed="#A" n="7"/>cusam omnium acutissime &amp; accuratissime
               tra<lb ed="#A" n="8" break="no"/>ctasse videtur. Totum enim librum nonum de hac
               <lb ed="#A" n="9"/>quaestione instituit, &amp; in 4. Cap. illius libri sic con
-              <lb ed="#A" n="10"/>ta nos argumentari incipit.
+              <lb ed="#A" n="10"/>ta nos argumentari incipit.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2dwql-Dd1e241">
@@ -193,7 +193,7 @@
               <lb ed="#A" n="25"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2dwql-d1e380">
-              <lb ed="#A" n="26"/><milestone ed="#A" unit="p" rend="indent"/> Habere certum Canonem Scripturae maxim
+              <lb ed="#A" n="26"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2dwql-Qd1e398" source="http://scta.info/resource/wWpoi1-e18902-d1e138">Habere certum Canonem Scripturae maxim
               <lb ed="#A" n="27"/>necessarium est fidei &amp; religioni. At sine Ecclesia
               <lb ed="#A" n="28"/>authoritate certus Scripturae Canon haberi non
               po<lb ed="#A" n="29" break="no"/>test (neque enim certum nobis &amp; exploratum ess
@@ -204,7 +204,7 @@
               <lb ed="#A" n="34"/>Debet enim hos Ecclesia perpetuo pro Canonici
               <lb ed="#A" n="35"/>agnoscere: quanquam certum est multas olim
               pal<pb ed="#A" n="127"/><lb ed="#A" n="1" break="no"/>sin Ecclesias florentes de multis Canonicis libris
-              <lb ed="#A" n="2"/>ad tempus dubitauisse, vt constat ex antiquitate.
+              <lb ed="#A" n="2"/>ad tempus dubitauisse, vt constat ex antiquitate.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2dwql-Dd1e412">
@@ -243,11 +243,11 @@
               <lb ed="#A" n="23"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2dwql-d1e481">
-              <lb ed="#A" n="24"/><milestone ed="#A" unit="p" rend="indent"/> Secundo. Nec igitur absolute &amp; singulis ad fide
+              <lb ed="#A" n="24"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2dwql-Qd1e505" source="http://scta.info/resource/wWpoi1-e18902-d1e159">Secundo. Nec igitur absolute &amp; singulis ad fide
               <lb ed="#A" n="25"/>ac salutem necessarium est, scire qui libri sint Ca
               <lb ed="#A" n="26"/>nonici. Multi enim &amp; fidem habere &amp; salutem
               <lb ed="#A" n="27"/>consequi possunt qui librorum Canonicorum
-              nu<lb ed="#A" n="28" break="no"/>merum non teneant.
+              nu<lb ed="#A" n="28" break="no"/>merum non teneant.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2dwql-Dd1e496">
@@ -294,7 +294,7 @@
               <lb ed="#A" n="21"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2dwql-d1e582">
-              <lb ed="#A" n="22"/><milestone ed="#A" unit="p" rend="indent"/> Assumptionem vero probat Stapletonus,
+              <lb ed="#A" n="22"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2dwql-Qd1e612" source="http://scta.info/resource/wWpoi1-e18902-d1e168">Assumptionem vero probat Stapletonus,
               Cano<lb ed="#A" n="23" break="no"/>nem scilicet scripturarum non aliter posse nobis
               <lb ed="#A" n="24"/>exploratum esse quam per Ecclesiae authoritatem
               <lb ed="#A" n="25"/>tribus argumentis. Primum quidem est
@@ -308,7 +308,7 @@
               <lb ed="#A" n="33"/>ipsarum scripturarum, &amp; Spiritus sancti, cuius
               te<lb ed="#A" n="34" break="no"/>stimonio) scripturae veritas in animis nostris
               ob<pb ed="#A" n="129"/><lb ed="#A" n="1" break="no"/>signatur, &amp; sine quo caetera omnia testimonia
-              infir<lb ed="#A" n="2" break="no"/>ma prorsus sunt.
+              infir<lb ed="#A" n="2" break="no"/>ma prorsus sunt.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2dwql-Dd1e620">
@@ -375,7 +375,7 @@
               <lb ed="#A" n="14"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2dwql-d1e749">
-              <lb ed="#A" n="15"/>Atqui deus (inquit Stapletonus) nos per
+              <lb ed="#A" n="15"/><quote xml:id="tstaed-a2dwql-Qd1e783" source="http://scta.info/resource/wWpoi1-e18902-d1e192">Atqui deus (inquit Stapletonus) nos per
               Eccle<lb ed="#A" n="16" break="no"/>siam docet, non aliter: Ergo nulla certior
               Autho<lb ed="#A" n="17" break="no"/>ritas quam Ecclesiae. Respondeo. Ipsius verba
               indi<lb ed="#A" n="18" break="no"/>eant certiorem esse Dei authoritatem. maior est
@@ -389,7 +389,7 @@
               <lb ed="#A" n="26"/>princeps doctor, eius esse potiorem authoritatem
               <lb ed="#A" n="27"/>fidemque constat. Nam eius tantum ministra
               Eccle<lb ed="#A" n="28" break="no"/>sia est, eique in docendo suam operam nauat, ei
-              inser<lb ed="#A" n="29" break="no"/>uit, eius mandata explicat.
+              inser<lb ed="#A" n="29" break="no"/>uit, eius mandata explicat.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2dwql-Dd1e785">
@@ -489,7 +489,7 @@
               <lb ed="#A" n="34"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2dwql-d1e982">
-              <lb ed="#A" n="35"/><milestone ed="#A" unit="p" rend="indent"/> Quam vero infirma eius ratio sit, ex simili ratione
+              <lb ed="#A" n="35"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2dwql-Qd1e1024" source="http://scta.info/resource/wWpoi1-e18902-d1e218">Quam vero infirma eius ratio sit, ex simili ratione
               <pb ed="#A" n="133"/>
               <lb ed="#A" n="1"/>sick apparebit. Ptinceps legem &amp; edictum suum
               <lb ed="#A" n="2"/>pr praeconem proponit, &amp; quis sit legis sensus, quae
@@ -497,7 +497,7 @@
               <lb ed="#A" n="4"/>Num ergo sequitur nullam certiorem esse
               authori<lb ed="#A" n="5" break="no"/>tuem, quam praeconis aut iurisperiti? Nequaquam,
               <lb ed="#A" n="6"/>Ilanifestum est enim maiorem esse legis &amp;
-              princi<lb ed="#A" n="7" break="no"/>pis, quam praeconis aut interpretis.
+              princi<lb ed="#A" n="7" break="no"/>pis, quam praeconis aut interpretis.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2dwql-Dd1e1006">
@@ -623,7 +623,7 @@
               <lb ed="#A" n="29"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2dwql-d1e1251">
-              <lb ed="#A" n="30"/>i Deo docente (inquit Stapletonus) nihil est
+              <lb ed="#A" n="30"/><quote xml:id="tstaed-a2dwql-Qd1e1297" source="http://scta.info/resource/wWpoi1-e18902-d1e236">i Deo docente (inquit Stapletonus) nihil est
               <lb ed="#A" n="31"/>cenius: ergo nec Ecclesiae authoritate, quia Deus
               <lb ed="#A" n="32"/>per Ecclesiam docet. Quomodo vero hoc sequitur:
               <lb ed="#A" n="33"/>Fatemur quidem Deo docente nihil certius esse; &amp;
@@ -631,7 +631,7 @@
               
               Eccle<lb ed="#A" n="35" break="no"/>siae maximam authoritatem conclusimus: sed
               con<pb ed="#A" n="136"/><lb ed="#A" n="1" break="no"/>sequentia interim infirma est, nisi probet Deum &amp;
-              <lb ed="#A" n="2"/>Ecclesiam idem esse.
+              <lb ed="#A" n="2"/>Ecclesiam idem esse.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2dwql-Dd1e1273">
@@ -702,13 +702,13 @@
               <lb ed="#A" n="17"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2dwql-d1e1408">
-              <lb ed="#A" n="18"/>Sequetur? rectius ex hac argumentatione, Dei
+              <lb ed="#A" n="18"/><quote xml:id="tstaed-a2dwql-Qd1e1459" source="http://scta.info/resource/wWpoi1-e18902-d1e249">Sequetur? rectius ex hac argumentatione, Dei
               <lb ed="#A" n="19"/>rerbo &amp; scripturis nihil certius esse quia Deus in
               <lb ed="#A" n="20"/>verbo suo nos alloquitur, &amp; per verbum suum nos
               <lb ed="#A" n="21"/>docet. Ecclesia vero nullas nisi ministerij partes
               ex<lb ed="#A" n="22" break="no"/>ercet. Ergo? non simpliciter suscipere oportet
               quic<lb ed="#A" n="23" break="no"/>quid Ecclesia docet, sed quicquid docere a Dec
-              <lb ed="#A" n="24"/>iussi fuerit, &amp; diuina authoritate comprobauerit.
+              <lb ed="#A" n="24"/>iussi fuerit, &amp; diuina authoritate comprobauerit.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2dwql-Dd1e1427">

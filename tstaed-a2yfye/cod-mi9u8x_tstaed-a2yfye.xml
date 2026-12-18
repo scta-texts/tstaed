@@ -67,7 +67,7 @@
               <lb ed="#A" n="7"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2yfye-d1e126">
-              <lb ed="#A" n="8"/><milestone ed="#A" unit="p" rend="initial"/> TERTIVM nostrum Argumentum ita se habet.
+              <lb ed="#A" n="8"/><milestone ed="#A" unit="p" rend="initial"/> <quote xml:id="tstaed-a2yfye-Qd1e134" source="http://scta.info/resource/wWpoi1-e22395-d1e277 http://scta.info/resource/wWpoi1-e22395-d1e311 http://scta.info/resource/wWpoi1-e22395-d1e365">TERTIVM nostrum Argumentum ita se habet.
               <lb ed="#A" n="9"/>Si Ecclesiae authoritas quoad nos, ex scripturae
               <lb ed="#A" n="10"/>authoritate pendeat; tum non econtra, scripturae
               <lb ed="#A" n="11"/>authoritas quoad nos, ex Ecclesiae authoritate
@@ -101,7 +101,7 @@
               <lb ed="#A" n="9"/>Nam si librorum horum testimonijs sententijsque
               <lb ed="#A" n="10"/>freti, credi sibi postulant, tum constat hos libros qui
               <lb ed="#A" n="11"/>fidem illis conciliant, maiorem in se authoritatem
-              ha<lb ed="#A" n="12" break="no"/>buisse, &amp; per se authenticos fuisse.
+              ha<lb ed="#A" n="12" break="no"/>buisse, &amp; per se authenticos fuisse.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2yfye-Dd1e206">

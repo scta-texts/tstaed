@@ -76,7 +76,7 @@
               <lb ed="#A" n="11"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2m1ww-d1e146">
-              <lb ed="#A" n="12"/><milestone ed="#A" unit="p" rend="initial"/> IN lib. igitur 9. cap. 5. praeclarum
+              <lb ed="#A" n="12"/><milestone ed="#A" unit="p" rend="initial"/> <quote xml:id="tstaed-a2m1ww-Qd1e154" source="http://scta.info/resource/wWpoi1-e20062-d1e118">IN lib. igitur 9. cap. 5. praeclarum
               <lb ed="#A" n="13"/>proponit Stapletonus
               argumen<lb ed="#A" n="14" break="no"/>tum, quod ita se habet. Quaedam
               <lb ed="#A" n="15"/>Prophetarum &amp; Apostolorum
@@ -87,7 +87,7 @@
               <lb ed="#A" n="20"/>cio totus Canon scripturarum nititur ac definitur:
               <lb ed="#A" n="21"/>illa scripturae Canonem statuere debet, ex *
               eiu<lb ed="#A" n="22" break="no"/>ergo testimonio Scriptura suam authoritatem
-              <lb ed="#A" n="23"/>habet.
+              <lb ed="#A" n="23"/>habet.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2m1ww-Dd1e177">
@@ -192,14 +192,14 @@
               <lb ed="#A" n="2"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2m1ww-d1e383">
-              <lb ed="#A" n="3"/><milestone ed="#A" unit="p" rend="indent"/> Respondeo tria. Primum: fieri potest vt
+              <lb ed="#A" n="3"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2m1ww-Qd1e396" source="http://scta.info/resource/wWpoi1-e20062-d1e140">Respondeo tria. Primum: fieri potest vt
               prophe<lb ed="#A" n="4" break="no"/>tae &amp; Apostoli nonnulla communiter ad priuatos
               <lb ed="#A" n="5"/>quosdam homines scripserint; quemadmodum
               Da<lb ed="#A" n="6" break="no"/>uid ad loabum priuatas literas misit. Ista re vera in
               <lb ed="#A" n="7"/>Canonem recipis non debent, Sed quaecunque
               scri<lb ed="#A" n="8" break="no"/>pserunt vt prophetae &amp; a Deo inspirati ad publicam
               <lb ed="#A" n="9"/>institutionem Ecclesiae, ea in Canonem recepta
-              <lb ed="#A" n="10"/>sant.
+              <lb ed="#A" n="10"/>sant.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2m1ww-Dd1e405">
@@ -255,7 +255,7 @@
               <lb ed="#A" n="10"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2m1ww-d1e508">
-              <lb ed="#A" n="11"/><milestone ed="#A" unit="p" rend="indent"/> Secundum. Quaro abillo, vtrum scripta ista
+              <lb ed="#A" n="11"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2m1ww-Qd1e527" source="http://scta.info/resource/wWpoi1-e20062-d1e153">Secundum. Quaro abillo, vtrum scripta ista
               <lb ed="#A" n="12"/>de quibus loquitur, fuerint in se sacra &amp; diuina nec
               <lb ed="#A" n="13"/>ne? Si fuerint, tum Ecclesia debuit illa admittere
               at<lb ed="#A" n="14" break="no"/>que approbare suo testimonio, vt ipsi concedunt
@@ -265,7 +265,7 @@
               <lb ed="#A" n="18"/>est a Prophetis &amp; Apostolis Talio consilio scripta
               <lb ed="#A" n="19"/>fuisse quam vt in Canonem reciperentur: adeo vt
               <lb ed="#A" n="20"/>nec potuerit ea nec debuerit Ecclesia in Canonem
-              <lb ed="#A" n="21"/>Recipere.
+              <lb ed="#A" n="21"/>Recipere.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2m1ww-Dd1e536">
@@ -370,10 +370,10 @@
               <lb ed="#A" n="30"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2m1ww-d1e742">
-              <lb ed="#A" n="31"/><milestone ed="#A" unit="p" rend="indent"/> Tertium. Nullum eiusmodi publicum scriptum
+              <lb ed="#A" n="31"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2m1ww-Qd1e767" source="http://scta.info/resource/wWpoi1-e20062-d1e172">Tertium. Nullum eiusmodi publicum scriptum
               <lb ed="#A" n="32"/>vel Propheticum vel Apostolicum proferri potest
               <lb ed="#A" n="33"/>quod non sit in scripturae Canonem ab Ecclesia
-              re<lb ed="#A" n="34" break="no"/>ceptum.
+              re<lb ed="#A" n="34" break="no"/>ceptum.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2m1ww-Dd1e755">
@@ -494,14 +494,14 @@
               <lb ed="#A" n="21"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2m1ww-d1e998">
-              <lb ed="#A" n="22"/><milestone ed="#A" unit="p" rend="indent"/> Sed Stapletonus probat multa huiusmodi fuisse
+              <lb ed="#A" n="22"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2m1ww-Qd1e1029" source="http://scta.info/resource/wWpoi1-e20062-d1e17a">Sed Stapletonus probat multa huiusmodi fuisse
               <lb ed="#A" n="23"/>scripta tum Prophetarum tum Apostolorum quae
               <lb ed="#A" n="24"/>in Canonem nunquam recepta sunt. A Samuele
               <lb ed="#A" n="25"/>(inquit) Nathan &amp; Gad scripta sunt gesta Dauidis
               <lb ed="#A" n="26"/>vt patet i. paralip. cap. vlt. At hi libri iam
               Canoni<lb ed="#A" n="27" break="no"/>ci, non sunt. Ergo in Ecclesiae arbitrio positum est
               <lb ed="#A" n="28"/>sacrae scripturae libros vel pro Canonicis suscipere,
-              <lb ed="#A" n="29"/>vel vt Apocryphos respuere &amp; reijcere.
+              <lb ed="#A" n="29"/>vel vt Apocryphos respuere &amp; reijcere.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2m1ww-Dd1e1020">
@@ -577,19 +577,19 @@
               <lb ed="#A" n="14"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2m1ww-d1e1172">
-              <lb ed="#A" n="15"/><milestone ed="#A" unit="p" rend="indent"/> Respondeo eo loco sacram historiam primi &amp;
+              <lb ed="#A" n="15"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2m1ww-Qd1e1209" source="http://scta.info/resource/wWpoi1-e20062-d1e194@1-25">Respondeo eo loco sacram historiam primi &amp;
               <lb ed="#A" n="16"/>secundi Samuelis intelligi, contextam a tribus
               il<lb ed="#A" n="17" break="no"/>lis prophetis, Samuele, Nathano, &amp; Gad, quam
-              <lb ed="#A" n="18"/>Stapletonus imprudens Canonicam esse negat.
+              <lb ed="#A" n="18"/>Stapletonus imprudens Canonicam esse negat.</quote>
             </p>
             <p xml:id="tstaed-a2m1ww-d1e1184">
-              <lb ed="#A" n="19"/><milestone ed="#A" unit="p" rend="indent"/> Certum est enim non fuisse hos ab vno
+              <lb ed="#A" n="19"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2m1ww-Qd1e1224" source="http://scta.info/resource/wWpoi1-e20062-d1e194@26-69">Certum est enim non fuisse hos ab vno
               Samue<lb ed="#A" n="20" break="no"/>le ambos conscriptos, quia Samuel mortuus est
               <lb ed="#A" n="21"/>ante finem primi libri. Hos vero libros Ecclesia
               <lb ed="#A" n="22"/>semper pro Canonicis agnouit. Stapletonus vero
               <lb ed="#A" n="23"/>putat aliam quandam historiam ab illis eximijs
               <lb ed="#A" n="24"/>Prophetis elaboratam designari; quod nullo
-              ar<lb ed="#A" n="25" break="no"/>gumento probari potest.
+              ar<lb ed="#A" n="25" break="no"/>gumento probari potest.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2m1ww-Dd1e1204">
@@ -807,13 +807,13 @@
               <lb ed="#A" n="24"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2m1ww-d1e1645">
-              <lb ed="#A" n="25"/><milestone ed="#A" unit="p" rend="indent"/> Secundo dicit Salomonis res gestas a Nathano
+              <lb ed="#A" n="25"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2m1ww-Qd1e1691" source="http://scta.info/resource/wWpoi1-e20062-d1e211">Secundo dicit Salomonis res gestas a Nathano
               <lb ed="#A" n="26"/>Ahia, &amp; Ieddone literis mandatas fuisse, vt patet
               <lb ed="#A" n="27"/>2. Paralip. 29. 9. Respondeo illam historiam hoc
               lo<lb ed="#A" n="28" break="no"/>co significari, quae habetur 1. lib. Reg. aut si alia
               <lb ed="#A" n="29"/>historia intelligatur, quo modo probat eandem
               <lb ed="#A" n="30"/>quum extaret, Canonicam authoritatem non
-              <lb ed="#A" n="31"/>habuisse?
+              <lb ed="#A" n="31"/>habuisse?</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2m1ww-Dd1e1665">
@@ -929,11 +929,11 @@
               <lb ed="#A" n="13"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2m1ww-d1e1893">
-              <lb ed="#A" n="14"/><milestone ed="#A" unit="p" rend="indent"/> Tertio probat ex 2. Paralip. 13. 22. Abiae
+              <lb ed="#A" n="14"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2m1ww-Qd1e1945" source="http://scta.info/resource/wWpoi1-e20062-d1e224 http://scta.info/resource/wWpoi1-e20062-d1e234">Tertio probat ex 2. Paralip. 13. 22. Abiae
               histori<lb ed="#A" n="15" break="no"/>am ab Iddone Propheta scriptam fuisse quae quidem
               <lb ed="#A" n="16"/>iam in scripturarum Canone non extat. Respondeo
               <lb ed="#A" n="17"/>eandem plane historiam esse quae habetur de Abia
-              <lb ed="#A" n="18"/>Rege 1. Reg. 15.
+              <lb ed="#A" n="18"/>Rege 1. Reg. 15.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2m1ww-Dd1e1908">
@@ -993,7 +993,7 @@
               <lb ed="#A" n="21"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2m1ww-d1e2020">
-              <lb ed="#A" n="22"/><milestone ed="#A" unit="p" rend="indent"/> Quarto dicit historiam lehosaphat a Ichu Pro
+              <lb ed="#A" n="22"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2m1ww-Qd1e2078" source="http://scta.info/resource/wWpoi1-e20062-d1e241">Quarto dicit historiam lehosaphat a Ichu Pro
               <lb ed="#A" n="23"/>pheta scriptam fuisse, idque probat ex 2. paralip
               <lb ed="#A" n="24"/>10. 34. Respondeo eandem historiam intelligi
               <lb ed="#A" n="25"/>quae extat I. Reg. 16. Certum enim est historias
@@ -1003,7 +1003,7 @@
               <lb ed="#A" n="29"/>(nusquam enim alib reperitur) &amp; tamen dicit
               Mat<lb ed="#A" n="30" break="no"/>haeus, vt impleretur id quod dictum est per Prophetasex
               <lb ed="#A" n="31"/>quo facile intelligi potest, librum illum a pluribus
-              <lb ed="#A" n="32"/>Prophetis conscriptum &amp; compositum fuisse.
+              <lb ed="#A" n="32"/>Prophetis conscriptum &amp; compositum fuisse.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2m1ww-Dd1e2048">
@@ -1367,14 +1367,14 @@
               <lb ed="#A" n="18"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2m1ww-d1e2798">
-              <lb ed="#A" n="19"/><milestone ed="#A" unit="p" rend="indent"/> Quinto dicit multa Salomonis scripta in
+              <lb ed="#A" n="19"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2m1ww-Qd1e2862" source="http://scta.info/resource/wWpoi1-e20062-d1e264">Quinto dicit multa Salomonis scripta in
               Cano<lb ed="#A" n="20" break="no"/>ne scripturarum iam minime extare. Respondeo id
               <lb ed="#A" n="21"/>minime mirum esse, quia iam pridem perierunt
               <lb ed="#A" n="22"/>nec omnino extant. Nam* Canonica quaedam
               <lb ed="#A" n="23"/>perijsse, credo esse neminem qui dubitet. Quod si
               <lb ed="#A" n="24"/>iam extarent,* probandum esset Stapletono in
               Ec<lb ed="#A" n="25" break="no"/>clesiae authoritate situm esse, vt essent vel non essent
-              <lb ed="#A" n="26"/>in Canone.
+              <lb ed="#A" n="26"/>in Canone.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2m1ww-Dd1e2820">
@@ -1442,7 +1442,7 @@
               <lb ed="#A" n="1"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2m1ww-d1e2948">
-              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> Affert deinceps testimonium ex August. lib. 17.
+              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2m1ww-Qd1e3018" source="http://scta.info/resource/wWpoi1-e20062-d1e277 http://scta.info/resource/wWpoi1-e20062-d1e303">Affert deinceps testimonium ex August. lib. 17.
               <lb ed="#A" n="3"/>de ciuitat. Dei cap. vlt. vbi haec verba reperiuntur.
               <lb ed="#A" n="4"/>Sunt scripta eorum (intelligit Zachariam, Malachiam
               <lb ed="#A" n="5"/>Aggaeum) sicut aliorum qui in magna multitudine
@@ -1460,7 +1460,7 @@
               Stapleto<lb ed="#A" n="17" break="no"/>ni f fides in Patribus citandis animaduerti potest.
               <lb ed="#A" n="18"/>Atque haec de Prophetarum scriptis obiecit
               Staple<lb ed="#A" n="19" break="no"/>tonus. Iam ad Apostolorum scripta quae ille non esse
-              <lb ed="#A" n="20"/>in Canonem recepta dicit, veniamus.
+              <lb ed="#A" n="20"/>in Canonem recepta dicit, veniamus.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2m1ww-Dd1e2994">

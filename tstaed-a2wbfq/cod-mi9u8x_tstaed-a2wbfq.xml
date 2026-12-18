@@ -69,11 +69,11 @@
             <lb ed="#A" n="8"/>VVhitakerus.
           </p>
           <p xml:id="tstaed-a2wbfq-d1e130">
-            <lb ed="#A" n="9"/><milestone ed="#A" unit="p" rend="initial"/> HACTENVS de Papistarum
+            <lb ed="#A" n="9"/><milestone ed="#A" unit="p" rend="initial"/> <quote xml:id="tstaed-a2wbfq-Qd1e137" source="http://scta.info/resource/wWpoi1-e22395-d1e118">HACTENVS de Papistarum
             argu<lb ed="#A" n="10" break="no"/>mentis diximus ac respondimus,
             <lb ed="#A" n="11"/>quae possunt aequis omnibus
             satis<lb ed="#A" n="12" break="no"/>facere. Sequuntur iam nostrae
-            de<lb ed="#A" n="13" break="no"/>fensionis argumenta.
+            de<lb ed="#A" n="13" break="no"/>fensionis argumenta.</quote>
           </p>
         </div>
         <div xml:id="tstaed-a2wbfq-Dd1e145">

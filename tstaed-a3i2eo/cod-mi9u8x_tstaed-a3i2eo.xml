@@ -68,11 +68,11 @@
               <lb ed="#A" n="11"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3i2eo-d1e128">
-              <lb ed="#A" n="12"/><milestone ed="#A" unit="p" rend="indent"/> DECIMVM NONVM nostrum argumentum
+              <lb ed="#A" n="12"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3i2eo-Qd1e136" source="http://scta.info/resource/wWpoi1-e22395-d1e1896">DECIMVM NONVM nostrum argumentum
               <lb ed="#A" n="13"/>ab authoritate patrum sumitur, qui *
               testan<lb ed="#A" n="14" break="no"/>tur scripturam &amp; eius veritatem, non aliter nobis
               <lb ed="#A" n="15"/>certo constare, nec alia ratione in animis nostris
-              <lb ed="#A" n="16"/>confirmari posse, quam Spiritus S. testimonio.
+              <lb ed="#A" n="16"/>confirmari posse, quam Spiritus S. testimonio.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3i2eo-Dd1e143">
@@ -104,7 +104,7 @@
               <lb ed="#A" n="1"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3i2eo-d1e195">
-              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> Augustini locus est egregius lib. 11. confess. c. 3.
+              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3i2eo-Qd1e209" source="http://scta.info/resource/wWpoi1-e22395-d1e2666 http://scta.info/resource/wWpoi1-e22395-d1e2706">Augustini locus est egregius lib. 11. confess. c. 3.
               <lb ed="#A" n="3"/>Audiam &amp; intelligam (inquit, Deum alloquens)
               quo<lb ed="#A" n="4" break="no"/>modo fecisti coelum &amp; terram. Scripsit. hoc Moyses, scripsit
               <lb ed="#A" n="5"/>&amp; abijt, transiuit hinc ad te. Neque enim nunc ante me est.
@@ -134,7 +134,7 @@
               <lb ed="#A" n="29"/>etiam Spiritus sancti testimonium accedere
               opor<lb ed="#A" n="30" break="no"/>teret, &amp; ipsam veritatem nobis diuinitus
               persua<lb ed="#A" n="31" break="no"/>deri, certe nec Ecclesiae testimonio credemus, nisi
-              <lb ed="#A" n="32"/>idem Spiritus sancti testimonium accedat.
+              <lb ed="#A" n="32"/>idem Spiritus sancti testimonium accedat.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3i2eo-Dd1e267">
@@ -165,7 +165,7 @@
               <lb ed="#A" n="10"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3i2eo-d1e321">
-              <lb ed="#A" n="11"/>Idem etiam Augustinus in lib. contra
+              <lb ed="#A" n="11"/><quote xml:id="tstaed-a3i2eo-Qd1e339" source="http://scta.info/resource/wWpoi1-e22395-d1e2733">Idem etiam Augustinus in lib. contra
               episto<lb ed="#A" n="12" break="no"/>lam fundamenti cap. 14. ait. Vt id quod credimus
               <lb ed="#A" n="13"/>intelligere mereamur, oportere mentes nostras
               in<lb ed="#A" n="14" break="no"/>trinsecus ab ipso Deo firmari ac illuminari. Et in
@@ -174,7 +174,7 @@
               <lb ed="#A" n="17"/>mundis animis fas est cognoscere, iudicare fas non est. Vbi
               <lb ed="#A" n="18"/>ergo illi sunt, qui hanc sibi iudiciariam potesta
               <lb ed="#A" n="19"/>tem arrogant, quam in scripturas, quarum est
-              sum<lb ed="#A" n="20" break="no"/>ma authoritas exerceant?
+              sum<lb ed="#A" n="20" break="no"/>ma authoritas exerceant?</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3i2eo-Dd1e346">
@@ -208,12 +208,12 @@
               <lb ed="#A" n="1"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3i2eo-d1e404">
-              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> Baslias in Psal. 115. de fide puchre vereque
+              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3i2eo-Qd1e429" source="http://scta.info/resource/wWpoi1-e22395-d1e2760">Baslias in Psal. 115. de fide puchre vereque
               scri<lb ed="#A" n="3" break="no"/>bit. Hicit (inquit) <foreign xml:lang="grc">ὶ ὑπὲς τὰς λογικὸς μεθίδονς τὴν ψνχὴν
               <lb ed="#A" n="4"/>ἀς στυγνατάθασιν ἰλέουσαίπιτὶς οὐχʼ ἡ γευμιτρκεῖς ἀνάγκαις,
               <lb ed="#A" n="5"/>αα  ταῖς τοῦ πτεύματος ἑνεργείαις ἐγγινόμενου</foreign>. Ita non
               <lb ed="#A" n="6"/>ante credimus, quam fidem nobis Spiritus sanctus
-              <lb ed="#A" n="7"/>inspirauit, non Ecclesia.
+              <lb ed="#A" n="7"/>inspirauit, non Ecclesia.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3i2eo-Dd1e424">
@@ -273,12 +273,12 @@
             <p xml:id="tstaed-a3i2eo-d1e548">
               <lb ed="#A" n="12"/>VVhitakerus.
             </p>
-            <p xml:id="tstaed-a3i2eo-d1e553"><lb ed="#A" n="13"/><milestone ed="#A" unit="p" rend="indent"/> Fiucetiam pertinet illud quod Ambrosius ait,
+            <p xml:id="tstaed-a3i2eo-d1e553"><lb ed="#A" n="13"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3i2eo-Qd1e583" source="http://scta.info/resource/wWpoi1-e22395-d1e2774">Fiucetiam pertinet illud quod Ambrosius ait,
               <lb ed="#A" n="14"/>sib. i. de fide ad Gratianum cap. 5. Noli Ariane
               (in<lb ed="#A" n="15" break="no"/>quit) ex nostris ( dictis scilicet vel scriptis, vel au
               <lb ed="#A" n="16"/>thoritatibus, vel vocibus) aestimare diuina: sed diuin
               <lb ed="#A" n="17"/>crede, vbi humana non inuenis diuina ergo ex se pro
-              <lb ed="#A" n="18"/>bantur, ex se creduntur.
+              <lb ed="#A" n="18"/>bantur, ex se creduntur.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3i2eo-Dd1e570">
@@ -327,11 +327,11 @@
               <lb ed="#A" n="12"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3i2eo-d1e658">
-              <lb ed="#A" n="13"/><milestone ed="#A" unit="p" rend="indent"/> Saluianus Episcopus in lib. 3. de prouidentia,
+              <lb ed="#A" n="13"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3i2eo-Qd1e694" source="http://scta.info/resource/wWpoi1-e22395-d1e2788">Saluianus Episcopus in lib. 3. de prouidentia,
               <lb ed="#A" n="14"/>sic scribit. Humana ommia dicta argumentis, &amp; testibu
               <lb ed="#A" n="15"/>egent; Dei autem sermo ipse sibi testis est: quia necesse est,
               <lb ed="#A" n="16"/>quuc qui dincorrapta veritas loquitur, imcorraptum sit esti.
-              <lb ed="#A" n="17"/>monium veritatis.
+              <lb ed="#A" n="17"/>monium veritatis.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3i2eo-Dd1e673">
@@ -393,7 +393,7 @@
               <lb ed="#A" n="25"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3i2eo-d1e792">
-              <lb ed="#A" n="26"/><milestone ed="#A" unit="p" rend="indent"/> Huc accedunt etiam ipsorum Papistarum te
+              <lb ed="#A" n="26"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3i2eo-Qd1e834" source="http://scta.info/resource/wWpoi1-e22395-d1e2805">Huc accedunt etiam ipsorum Papistarum te
               <lb ed="#A" n="27"/>stimonia. Principes enim Papistae possunt in
               ha<lb ed="#A" n="28" break="no"/>causa adduci. Gabriel biel in Sentent. lib. 3. dist. 2
               <lb ed="#A" n="29"/>dub. 3. sic habet. Veritates Catholicae absque omni
@@ -402,7 +402,7 @@
               <lb ed="#A" n="32"/>reputandae At haec Catholica veritas est, de qua quae
               <lb ed="#A" n="33"/>rimus: est ergo immutabilis ex natura sua, &amp; im
               <lb ed="#A" n="34"/>mutabiliter Catholica reputanda, idque sine Ec
-              <lb ed="#A" n="35"/>clesiae approbatione.
+              <lb ed="#A" n="35"/>clesiae approbatione.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3i2eo-Dd1e818">
@@ -468,11 +468,11 @@
               <lb ed="#A" n="9"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3i2eo-d1e944">
-              <lb ed="#A" n="10"/><milestone ed="#A" unit="p" rend="indent"/> Hosius in Confess. Petrocouiensi cap. 26. ait.
+              <lb ed="#A" n="10"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3i2eo-Qd1e992" source="http://scta.info/resource/wWpoi1-e22395-d1e2832">Hosius in Confess. Petrocouiensi cap. 26. ait.
               <lb ed="#A" n="11"/>non aliter nos credere Euangelio, nisi propter vo
               <lb ed="#A" n="12"/>cem Dei intus loquentis &amp; nos docentis. Hoc semel
               <lb ed="#A" n="13"/>atque iterum in eo libro affirmat, etsi postea se cor
-              <lb ed="#A" n="14"/>rigere quodammodo &amp; excusare conetur.
+              <lb ed="#A" n="14"/>rigere quodammodo &amp; excusare conetur.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3i2eo-Dd1e959">
@@ -515,13 +515,13 @@
               <lb ed="#A" n="3"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3i2eo-d1e1040">
-              <lb ed="#A" n="4"/><milestone ed="#A" unit="p" rend="indent"/> Melchior Canus lib. 2. loc. comm. cap. 8.
+              <lb ed="#A" n="4"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3i2eo-Qd1e1094" source="http://scta.info/resource/wWpoi1-e22395-d1e2845">Melchior Canus lib. 2. loc. comm. cap. 8.
               mul<lb ed="#A" n="5" break="no"/>tis verbis istam causam disputat: vbi etsi verbis a
               <lb ed="#A" n="6"/>nobis dissentiat, re tamen consentit. Ait enim, sine
               <lb ed="#A" n="7"/>fide infusa nihil aut necessario credi, aut certo
               no<lb ed="#A" n="8" break="no"/>bis persuaderi posse. At quae ab Ecclesiae iudicio
               <lb ed="#A" n="9"/>nascitur fides, acquisita est, infusa vero fides a
-              Spiri<lb ed="#A" n="10" break="no"/>tu sancto proficiscitur.
+              Spiri<lb ed="#A" n="10" break="no"/>tu sancto proficiscitur.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3i2eo-Dd1e1060">
@@ -552,11 +552,11 @@
               <lb ed="#A" n="23"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3i2eo-d1e1111">
-              <lb ed="#A" n="24"/><milestone ed="#A" unit="p" rend="indent"/> Ergo vel ipsorum Papistarum confessione
+              <lb ed="#A" n="24"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3i2eo-Qd1e1171" source="http://scta.info/resource/wWpoi1-e22395-d1e2869">Ergo vel ipsorum Papistarum confessione
               scri<lb ed="#A" n="25" break="no"/>ptura nobis est ea quae est, nimirum scriptura, pro
               <lb ed="#A" n="26"/>pter authoritatem Dei: vtque ea quae in scripturis
               <lb ed="#A" n="27"/>accepimus, certo credamus, interno Spiritus sancti
-              <lb ed="#A" n="28"/>testimonio opus est.
+              <lb ed="#A" n="28"/>testimonio opus est.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3i2eo-Dd1e1126">
@@ -585,14 +585,14 @@
               <lb ed="#A" n="3"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3i2eo-d1e1173">
-              <lb ed="#A" n="4"/><milestone ed="#A" unit="p" rend="indent"/> Canisius in Catechismo in cap. de praeceptis
+              <lb ed="#A" n="4"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3i2eo-Qd1e1239" source="http://scta.info/resource/wWpoi1-e22395-d1e2878">Canisius in Catechismo in cap. de praeceptis
               <lb ed="#A" n="5"/>Ecclesiae sect. 16. ait nos scripturae propter testimonium
               <lb ed="#A" n="6"/>diuini spiritus intus loquentis credere, adhaerere, ac tribuere
               <lb ed="#A" n="7"/>maximam authoritatem. Hinc duo? colliguntur. Pri
               <lb ed="#A" n="8"/>mum Spiritum sanctum loqui in scriptura. Secun
               <lb ed="#A" n="9"/>dum, Spiritum sanctum loquentem in scriptur:
               <lb ed="#A" n="10"/>nobis per suadere vt scripturae credamus, &amp;
-              autho<lb ed="#A" n="11" break="no"/>ritatem maximam tribuamus
+              autho<lb ed="#A" n="11" break="no"/>ritatem maximam tribuamus</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3i2eo-Dd1e1195">
@@ -719,10 +719,10 @@
               <lb ed="#A" n="16"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3i2eo-d1e1436">
-              <lb ed="#A" n="17"/><milestone ed="#A" unit="p" rend="indent"/> Sic nostram sententiam esse non modo in se,
+              <lb ed="#A" n="17"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3i2eo-Qd1e1514" source="http://scta.info/resource/wWpoi1-e22395-d1e2939">Sic nostram sententiam esse non modo in se,
               <lb ed="#A" n="18"/>sed etiam ipso? Aduersariorum iudicio veram con
               <lb ed="#A" n="19"/>cludimus. Atque de tertia quidem Quaestione ha
-              <lb ed="#A" n="20"/>ctenus.
+              <lb ed="#A" n="20"/>ctenus.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3i2eo-Dd1e1449">

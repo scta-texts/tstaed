@@ -68,7 +68,7 @@
               <lb ed="#A" n="18"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2dew0-d1e128">
-              <lb ed="#A" n="19"/><milestone ed="#A" unit="p" rend="indent"/> TERTIVM Ecclesiae officium est, scripturas
+              <lb ed="#A" n="19"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2dew0-Qd1e136" source="http://scta.info/resource/wWpoi1-e18576-d1e421">TERTIVM Ecclesiae officium est, scripturas
               <lb ed="#A" n="20"/>diuulgare, proponere, praedicare, promulgare,
               <lb ed="#A" n="21"/>qua in re fungitur officio praeconis, qui debet alta
               <lb ed="#A" n="22"/>voce decreta atque edicta regis pronunciare; nihil
@@ -79,7 +79,7 @@
               <lb ed="#A" n="27"/>ostendit hanc praeconis virtutem esse, vt omnia quae
               <lb ed="#A" n="28"/>accepit afferat, &amp; nihil de suo addat, nihil detrahat.
               <lb ed="#A" n="29"/>lam vero magistratuum edictis populus credit &amp;
-              <lb ed="#A" n="30"/>obtemperat propter se, non propter praeconis vocem.
+              <lb ed="#A" n="30"/>obtemperat propter se, non propter praeconis vocem.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2dew0-Dd1e165">
@@ -327,10 +327,10 @@
               <lb ed="#A" n="18"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2dew0-d1e673">
-              <lb ed="#A" n="19"/><milestone ed="#A" unit="p" rend="indent"/> Quartum Ecclesiae officium est scripturas expo
+              <lb ed="#A" n="19"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2dew0-Qd1e687" source="http://scta.info/resource/wWpoi1-e18576-d1e442">Quartum Ecclesiae officium est scripturas expo
               <lb ed="#A" n="20"/>nere ac interpretari. Qua in re fungitur officio
               in<lb ed="#A" n="21" break="no"/>terpretis. Nihil autem debet de suo comminisci, sed
-              <lb ed="#A" n="22"/>scripturas ex scripturis explicare.
+              <lb ed="#A" n="22"/>scripturas ex scripturis explicare.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2dew0-Dd1e686">
@@ -370,15 +370,15 @@
               <lb ed="#A" n="8"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2dew0-d1e758">
-              <lb ed="#A" n="9"/><milestone ed="#A" unit="p" rend="indent"/> Haec sane magna sunt imprimis &amp; ampla
+              <lb ed="#A" n="9"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2dew0-Qd1e778" source="http://scta.info/resource/wWpoi1-e18576-d1e451@1-26">Haec sane magna sunt imprimis &amp; ampla
               Ec<lb ed="#A" n="10" break="no"/>clesiae munera, quae nos illi libenter concedimus.
               <lb ed="#A" n="11"/>Ex quibus tamen minime sequitur, nos propter
-              <lb ed="#A" n="12"/>Ecclesiae tantum authoritatem scripturis assentiri,
+              <lb ed="#A" n="12"/>Ecclesiae tantum authoritatem scripturis assentiri,</quote>
             </p>
             <p xml:id="tstaed-a2dew0-d1e770">
-              <lb ed="#A" n="13"/>quod Papistae volunt &amp; defendunt. Atque ex his,
+              <lb ed="#A" n="13"/><quote xml:id="tstaed-a2dew0-Qd1e791" source="http://scta.info/resource/wWpoi1-e18576-d1e451@27-48">quod Papistae volunt &amp; defendunt. Atque ex his,
               <lb ed="#A" n="14"/>quae sint Ecclesiae erga scripturam officia, iuxta &amp;
-              <lb ed="#A" n="15"/>nostram? &amp; Papistatum opinionem satis constat.
+              <lb ed="#A" n="15"/>nostram? &amp; Papistatum opinionem satis constat.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2dew0-Dd1e780">

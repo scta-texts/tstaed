@@ -70,7 +70,7 @@
               <lb ed="#A" n="21"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2kngb-d1e133">
-              <lb ed="#A" n="22"/><milestone ed="#A" unit="p" rend="indent"/> SECVNDO respondeo. Si Scriptura non
+              <lb ed="#A" n="22"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2kngb-Qd1e141" source="http://scta.info/resource/wWpoi1-e18902-d1e1259">SECVNDO respondeo. Si Scriptura non
               po<lb ed="#A" n="23" break="no"/>test per Scripturam probari, quod ait
               Stapleto<lb ed="#A" n="24" break="no"/>nus, tum certe multo minus per Ecclesiam. Si
               <lb ed="#A" n="25"/>enim bona Stapletoni ratio est, ideo non posse
@@ -81,7 +81,7 @@
               Vo<lb ed="#A" n="30" break="no"/>cat hanc Stapletonus grauem quaestionem: &amp;
               qui<pb ed="#A" n="235"/><lb ed="#A" n="1" break="no"/>dem necesse est vt grauem esse sentiat. Grauior
               <lb ed="#A" n="2"/>enim est reuera quam vt eam ipse ferre ac sustinere
-              <lb ed="#A" n="3"/>queat.
+              <lb ed="#A" n="3"/>queat.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2kngb-Dd1e165">
@@ -118,11 +118,11 @@
               <lb ed="#A" n="22"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2kngb-d1e229">
-              <lb ed="#A" n="23"/>At non est similis ratio (inquit) Ecclesiae &amp;
+              <lb ed="#A" n="23"/><quote xml:id="tstaed-a2kngb-Qd1e241" source="http://scta.info/resource/wWpoi1-e18902-d1e1125">At non est similis ratio (inquit) Ecclesiae &amp;
               scri<lb ed="#A" n="24" break="no"/>pturae. Quare? quia nullus (inquit) est Christianus
               <lb ed="#A" n="25"/>qui Ecclesiam omnino ignoret. Sic nec est Chri
               <lb ed="#A" n="26"/>stianus quispiam qui scripturas omnino ignoret.
-              <lb ed="#A" n="27"/>Ergo par ratio est vtriusque.
+              <lb ed="#A" n="27"/>Ergo par ratio est vtriusque.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2kngb-Dd1e243">
@@ -150,14 +150,14 @@
               <lb ed="#A" n="1"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2kngb-d1e289">
-              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> Tune enim Christianum illum pures qui
+              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2kngb-Qd1e308" source="http://scta.info/resource/wWpoi1-e18902-d1e1290@1-45">Tune enim Christianum illum pures qui
               scri<lb ed="#A" n="3" break="no"/>pturam totam neget? Maxime inquit. Affirmat
               <lb ed="#A" n="4"/>enim Christianos quosdam negare scripturam
               cu<lb ed="#A" n="5" break="no"/>iusmodi dicit esse Swenckfeldianos, Anabaptistas
               <lb ed="#A" n="6"/>&amp; in Anglia Familistas seu superilluminatos.
               Re<lb ed="#A" n="7" break="no"/>spondeo. At? nos quaerimus de veris Christianis,
               <lb ed="#A" n="8"/>Hi non sunt vere sed aequiuoce Christiani, sicut Pa
-              <lb ed="#A" n="9"/>pistae sunt aequiuoce Catholici.
+              <lb ed="#A" n="9"/>pistae sunt aequiuoce Catholici.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2kngb-Dd1e311">
@@ -228,12 +228,12 @@
               <lb ed="#A" n="23"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2kngb-d1e448">
-              <lb ed="#A" n="24"/><milestone ed="#A" unit="p" rend="indent"/> Fieri quidem potest vt sint Christiani nonnulli
+              <lb ed="#A" n="24"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2kngb-Qd1e473" source="http://scta.info/resource/wWpoi1-e18902-d1e1290@46-78">Fieri quidem potest vt sint Christiani nonnulli
               <lb ed="#A" n="25"/>qui scripturae Canonem ignorent; aut ne viderini
               <lb ed="#A" n="26"/>quidem vnquam aliquos libios, doctrinae tamer
               <lb ed="#A" n="27"/>quae in Canone scripturarum continetur,
               necessa<lb ed="#A" n="28" break="no"/>riae assentiuntur. Alioqui certe Christiani dicendi
-              <lb ed="#A" n="29"/>non sunt.
+              <lb ed="#A" n="29"/>non sunt.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2kngb-Dd1e466">
@@ -292,13 +292,13 @@
               <lb ed="#A" n="33"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2kngb-d1e578">
-              <lb ed="#A" n="34"/><milestone ed="#A" unit="p" rend="indent"/> Quod vero at Christianos nullos Eetlesiam
+              <lb ed="#A" n="34"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2kngb-Qd1e608" source="http://scta.info/resource/wWpoi1-e18902-d1e1312">Quod vero at Christianos nullos Eetlesiam
               <lb ed="#A" n="35"/>ignorare, si de Romana Ecclesia loquatur, multi
               <pb ed="#A" n="239"/>
               <lb ed="#A" n="1"/>certe Christiani eam ignorarunt, &amp; iam etiam
               igno<lb ed="#A" n="2" break="no"/>rant: multi de ea ne audiuerunt quidem. Num ille
               <lb ed="#A" n="3"/>hos omnes a spe salutis excludet? * Si vero aliam
-              <lb ed="#A" n="4"/>Ecclesiam intelligit, nihil ad rem facit.
+              <lb ed="#A" n="4"/>Ecclesiam intelligit, nihil ad rem facit.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2kngb-Dd1e598">
@@ -353,7 +353,7 @@
               <lb ed="#A" n="4"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2kngb-d1e702">
-              <lb ed="#A" n="5"/><milestone ed="#A" unit="p" rend="indent"/> Sed probat Christianos nullos Ecclesiam
+              <lb ed="#A" n="5"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2kngb-Qd1e738" source="http://scta.info/resource/wWpoi1-e18902-d1e1323">Sed probat Christianos nullos Ecclesiam
               igno<lb ed="#A" n="6" break="no"/>rare, quia in Symbolo Ecclesiam credimus.
               Credi<lb ed="#A" n="7" break="no"/>mus quidem (fateor) Ecclesiam in Symbolo:*
               ve<lb ed="#A" n="8" break="no"/>rum non hanc vel illam, sed Catholicam Ecclesiam,
@@ -365,7 +365,7 @@
               scri<lb ed="#A" n="14" break="no"/>pturarum authoritate: quae scilicet scriptura nos
               <lb ed="#A" n="15"/>doceat talem esse in mundo caetum, vt contra don a
               <lb ed="#A" n="16"/>tistas millies Augustinus repetit: non quia hoc quae
-              <lb ed="#A" n="17"/>uis Ecclesia testatur aut profitetur.
+              <lb ed="#A" n="17"/>uis Ecclesia testatur aut profitetur.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2kngb-Dd1e735">
@@ -604,13 +604,13 @@
               <lb ed="#A" n="33"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2kngb-d1e1210">
-              <lb ed="#A" n="34"/><milestone ed="#A" unit="p" rend="indent"/> Sed Ecclesia (inquit) est medium credendi
+              <lb ed="#A" n="34"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2kngb-Qd1e1252" source="http://scta.info/resource/wWpoi1-e18902-d1e1343">Sed Ecclesia (inquit) est medium credendi
               reli<lb ed="#A" n="35" break="no"/>qua omnia, ergo, &amp; scripturas esse credendi
               me<pb ed="#A" n="246"/><lb ed="#A" n="1" break="no"/>dium est. Respondeo. * Est medium reuera non
               <lb ed="#A" n="2"/>principium, &amp; medium externum duntaxat &amp;
               <lb ed="#A" n="3"/>ministeriale. * Principale vero medium est ipsum
               <lb ed="#A" n="4"/>verbum. At causa principalis est Spiritus. Ecclesia
-              <lb ed="#A" n="5"/>vero est inferius organon.
+              <lb ed="#A" n="5"/>vero est inferius organon.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2kngb-Dd1e1231">
@@ -681,7 +681,7 @@
               <lb ed="#A" n="20"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2kngb-d1e1367">
-              <lb ed="#A" n="21"/><milestone ed="#A" unit="p" rend="indent"/> At in Symbolo (inquit) Ecclesiam credimus, no
+              <lb ed="#A" n="21"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2kngb-Qd1e1415" source="http://scta.info/resource/wWpoi1-e18902-d1e1362">At in Symbolo (inquit) Ecclesiam credimus, no
               <lb ed="#A" n="22"/>autem scripturas. Respondeo duo. Primum, fate
               <lb ed="#A" n="23"/>tur Stapletonus nos Ecclesiam credere. * Quaere
               <lb ed="#A" n="24"/>igitur quomodo &amp; propter quid? Si dicat propter
@@ -689,7 +689,7 @@
               <lb ed="#A" n="26"/>haec nulla est probatio, vel ex ipsius sententia.
               Om<lb ed="#A" n="27" break="no"/>nis enim probatio, (vt ipse alicubi inquit) est ex
               no<lb ed="#A" n="28" break="no"/>tioribus: ergo per aliud Ecclesiam credimus: nempe
-              <lb ed="#A" n="29"/>pet scripturam &amp; Spiritum.
+              <lb ed="#A" n="29"/>pet scripturam &amp; Spiritum.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2kngb-Dd1e1391">
@@ -846,12 +846,12 @@
               <lb ed="#A" n="1"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2kngb-d1e1692">
-              <lb ed="#A" n="2"/>l Secundum. Reijcit Stapletonus hoc modo
+              <lb ed="#A" n="2"/><quote xml:id="tstaed-a2kngb-Qd1e1744" source="http://scta.info/resource/wWpoi1-e18902-d1e1375">l Secundum. Reijcit Stapletonus hoc modo
               <lb ed="#A" n="3"/>scripturam ex Symbolo; cum ait nos in Symbolo
               <lb ed="#A" n="4"/>Ecclesiam credere, non scripturas. Sed scriptura e
               <lb ed="#A" n="5"/>Symbolo non reijcitur. Symbolum enim est
               epito<lb ed="#A" n="6" break="no"/>me &amp; compendium totius scripturae, &amp; omnes
-              ar<lb ed="#A" n="7" break="no"/>ticuli ipsius Symboli ex scriptura confirmantur.
+              ar<lb ed="#A" n="7" break="no"/>ticuli ipsius Symboli ex scriptura confirmantur.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2kngb-Dd1e1709">
@@ -979,13 +979,13 @@
               <lb ed="#A" n="34"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2kngb-d1e1964">
-              <lb ed="#A" n="35"/><milestone ed="#A" unit="p" rend="indent"/> Praeterea in ipso etiam Symbolo significamus.
+              <lb ed="#A" n="35"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2kngb-Qd1e2022" source="http://scta.info/resource/wWpoi1-e18902-d1e1388@1-36">Praeterea in ipso etiam Symbolo significamus.
               <pb ed="#A" n="254"/>
               <lb ed="#A" n="1"/>nos scripturae credere. Quando enim profiteor men
               <lb ed="#A" n="2"/>credere in Deum, profiteor etiam me credere Deum
               <lb ed="#A" n="3"/>esse verum in verbo suo: atque ita per consequens
               <lb ed="#A" n="4"/>me scripturam omnem diuinam suscipere ac
-              ve<lb ed="#A" n="5" break="no"/>nerari.
+              ve<lb ed="#A" n="5" break="no"/>nerari.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2kngb-Dd1e1984">
@@ -1056,9 +1056,9 @@
               <lb ed="#A" n="17"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2kngb-d1e2119">
-              <lb ed="#A" n="18"/><milestone ed="#A" unit="p" rend="indent"/> Nam illud (Credo) quod initio Symboli habetur
+              <lb ed="#A" n="18"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2kngb-Qd1e2183" source="http://scta.info/resource/wWpoi1-e18902-d1e1388@37-55">Nam illud (Credo) quod initio Symboli habetur
               <lb ed="#A" n="19"/>tnfatiam exponunt Patres. Nempe, Credo Deo
-              <lb ed="#A" n="20"/>Credo Deum, &amp; Credo in Deum.
+              <lb ed="#A" n="20"/>Credo Deum, &amp; Credo in Deum.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2kngb-Dd1e2130">
@@ -1148,7 +1148,7 @@
               <lb ed="#A" n="17"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2kngb-d1e2310">
-              <lb ed="#A" n="18"/><milestone ed="#A" unit="p" rend="indent"/> Pergit Stapletonus, atque ait totam formalen
+              <lb ed="#A" n="18"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2kngb-Qd1e2380" source="http://scta.info/resource/wWpoi1-e18902-d1e1401">Pergit Stapletonus, atque ait totam formalen
               <lb ed="#A" n="19"/>fidei causam esse, Deo per Ecclesiam reuelati
               assen<lb ed="#A" n="20" break="no"/>tiri. Respondeo. Reuelat quidem Deus vera per
               <lb ed="#A" n="21"/>Ecclesiam, sed tanquam per externum medium
@@ -1161,7 +1161,7 @@
               <lb ed="#A" n="28"/>dubiam obscuramque esse Ecclesiae ac scripturae
               <lb ed="#A" n="29"/>authoritatem: aut multo etiam magis: quando
               cer<lb ed="#A" n="30" break="no"/>tum est, quicquid Ecclesia habet authoritatis, id
-              <lb ed="#A" n="31"/>totum ex scriptura pendere.
+              <lb ed="#A" n="31"/>totum ex scriptura pendere.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2kngb-Dd1e2345">
@@ -1302,14 +1302,14 @@
               <lb ed="#A" n="30"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2kngb-d1e2618">
-              <lb ed="#A" n="31"/><milestone ed="#A" unit="p" rend="indent"/> Atque haec de* primo Stapletoni argumento.
+              <lb ed="#A" n="31"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2kngb-Qd1e2694" source="http://scta.info/resource/wWpoi1-e18902-d1e1423">Atque haec de* primo Stapletoni argumento.
               <lb ed="#A" n="32"/>lam ad reliqua veniamus: quae quidem omnii
               <pb ed="#A" n="261"/>
               <lb ed="#A" n="1"/>quasi riuuli quidam ab hoc primo argumento
               di<lb ed="#A" n="2" break="no"/>manant ac deriuantur; &amp; ad eius confirmationem
               <lb ed="#A" n="3"/>referuntur. Nos autem distincte &amp; separatim
               <lb ed="#A" n="4"/>singula examinabimus, vt aperta cuique
-              argumen<lb ed="#A" n="5" break="no"/>to responsio nostra adhibeatur.
+              argumen<lb ed="#A" n="5" break="no"/>to responsio nostra adhibeatur.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2kngb-Dd1e2640">

@@ -68,10 +68,10 @@
               <lb ed="#A" n="24"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a28dxd-d1e128">
-              <lb ed="#A" n="25"/><milestone ed="#A" unit="p" rend="indent"/> RESTAT iam vt ad Papistarum argumenta
+              <lb ed="#A" n="25"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a28dxd-Qd1e136" source="http://scta.info/resource/wWpoi1-e18576-d1e116@1-22">RESTAT iam vt ad Papistarum argumenta
               ac<lb ed="#A" n="26" break="no"/>cedamus. Sed prius explicandum est,
               quan<lb ed="#A" n="27" break="no"/>tam Ecclesiae authoritatem, tum illorum, tum
-              no<lb ed="#A" n="28" break="no"/>stra opinione scripturam exerceat.
+              no<lb ed="#A" n="28" break="no"/>stra opinione scripturam exerceat.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a28dxd-Dd1e141">
@@ -109,9 +109,9 @@
               <lb ed="#A" n="17"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a28dxd-d1e210">
-              <lb ed="#A" n="18"/><milestone ed="#A" unit="p" rend="indent"/> Ex omnibus Pontificijs Stapletonus acutissime
+              <lb ed="#A" n="18"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a28dxd-Qd1e224" source="http://scta.info/resource/wWpoi1-e18576-d1e116@23-38">Ex omnibus Pontificijs Stapletonus acutissime
               <lb ed="#A" n="19"/>hanc quaestionem pertractauit. Eum ergo
-              potissi<lb ed="#A" n="20" break="no"/>mum in hac causa examinabimus.
+              potissi<lb ed="#A" n="20" break="no"/>mum in hac causa examinabimus.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a28dxd-Dd1e221">
@@ -142,7 +142,7 @@
               <lb ed="#A" n="33"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a28dxd-d1e273">
-              <lb ed="#A" n="34"/><milestone ed="#A" unit="p" rend="indent"/> Is 9. lib. doctrinal. principior. 2. cap. distinctione
+              <lb ed="#A" n="34"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a28dxd-Qd1e293" source="http://scta.info/resource/wWpoi1-e18576-d1e125">Is 9. lib. doctrinal. principior. 2. cap. distinctione
               <lb ed="#A" n="35"/>quadam vtitur, quam* a Coclaeo accepit. Ait
               igi<pb ed="#A" n="70"/><lb ed="#A" n="1" break="no"/>tur scripturam dupliciter considerandam esse,
               nem<lb ed="#A" n="2" break="no"/>pe quoad se &amp; quoad nos. Quoad se, &amp; ex se, ex
@@ -150,7 +150,7 @@
               <lb ed="#A" n="4"/>acceptetur, siue non acceptetur. Licet enim
               (in<lb ed="#A" n="5" break="no"/>quit) repudiare nunquam potest Ecclesia
               scriptu<lb ed="#A" n="6" break="no"/>ram, quia a Deo profecta est, tamen aliquam
-              Scri<lb ed="#A" n="7" break="no"/>pturae partem non acceptare aliquando potest.
+              Scri<lb ed="#A" n="7" break="no"/>pturae partem non acceptare aliquando potest.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a28dxd-Dd1e298">
@@ -180,13 +180,13 @@
               <lb ed="#A" n="19"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a28dxd-d1e347">
-              <lb ed="#A" n="20"/><milestone ed="#A" unit="p" rend="indent"/> Sed * quid quaeso interest inter non acceptare
+              <lb ed="#A" n="20"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a28dxd-Qd1e373" source="http://scta.info/resource/wWpoi1-e18576-d1e143">Sed * quid quaeso interest inter non acceptare
               <lb ed="#A" n="21"/>ac repudiare? plane nihil. Qui enium Deum non
               <lb ed="#A" n="22"/>acceptat, is eum repudiat: &amp; sic quidem Ecclesia
               <lb ed="#A" n="23"/>scripturas illas quas non acceptauit olim, plane
               re<lb ed="#A" n="24" break="no"/>pudiauit. Quaero enim quare eas non
               acceptaue<lb ed="#A" n="25" break="no"/>rit? Ratio sane haec fuit, ? quia eas adulterinas esse
-              <lb ed="#A" n="26"/>iudicauit; in quo sane falli potuit.
+              <lb ed="#A" n="26"/>iudicauit; in quo sane falli potuit.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a28dxd-Dd1e367">
@@ -344,7 +344,7 @@
               <lb ed="#A" n="13"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a28dxd-d1e687">
-              <lb ed="#A" n="14"/><milestone ed="#A" unit="p" rend="indent"/> Sed pergit Stapletonus, &amp; ait: Ecclesiam suo iure
+              <lb ed="#A" n="14"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a28dxd-Qd1e719" source="http://scta.info/resource/wWpoi1-e18576-d1e155">Sed pergit Stapletonus, &amp; ait: Ecclesiam suo iure
               <lb ed="#A" n="15"/>posse aliquos aliquando libros non acceptare; &amp;
               <lb ed="#A" n="16"/>ostendit dogmata quaedam a recentioribus
               Eccle<lb ed="#A" n="17" break="no"/>sijs iam acceptari, quae prius acceptata non fuerunt
@@ -368,7 +368,7 @@
               Staple<lb ed="#A" n="35" break="no"/>tonus, vt ostendat eos libros, qui antea ab Ecclesia
               <pb ed="#A" n="75"/>
               <lb ed="#A" n="1"/>recepti non fuerunt, esse iam ob externum tantum
-              <lb ed="#A" n="2"/>Ecdesiae testimonium recipiendos.
+              <lb ed="#A" n="2"/>Ecdesiae testimonium recipiendos.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a28dxd-Dd1e746">
@@ -647,7 +647,7 @@
               <lb ed="#A" n="25"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a28dxd-d1e1323">
-              <lb ed="#A" n="26"/><milestone ed="#A" unit="p" rend="indent"/> Subiungit Ecclesiae authoritatem respicere
+              <lb ed="#A" n="26"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a28dxd-Qd1e1361" source="http://scta.info/resource/wWpoi1-e18576-d1e199 http://scta.info/resource/wWpoi1-e18576-d1e228 http://scta.info/resource/wWpoi1-e18576-d1e239@1-35">Subiungit Ecclesiae authoritatem respicere
               scri<lb ed="#A" n="27" break="no"/>pturas tantum materialiter; quod explicat, quia
               vi<lb ed="#A" n="28" break="no"/>delicet Ecclesiae iudicio nos obtemperare conuenit,
               <lb ed="#A" n="29"/>&amp; propter eius iudicium scripturam pro sacra
@@ -675,12 +675,12 @@
               mul<lb ed="#A" n="15" break="no"/>ta scripturae loca colligit, quae homini incredibilia
               <lb ed="#A" n="16"/>videri possint, quibus illem affirmat humanam
               imbe<lb ed="#A" n="17" break="no"/>cillitatem non posse assentiri, nisi Ecclesiae
-              autho<lb ed="#A" n="18" break="no"/>ritate confirmentur (horum incredibilium
+              autho<lb ed="#A" n="18" break="no"/>ritate confirmentur</quote> (horum incredibilium
               exem<lb ed="#A" n="19" break="no"/>pla multa ex Coclaeo quum protulisses, &amp; de tuo
-              <lb ed="#A" n="20"/>quaedam addidisses, subiungis.) Num haec omnia
+              <lb ed="#A" n="20"/>quaedam addidisses, subiungis.) <quote xml:id="tstaed-a28dxd-Qd1e1428" source="http://scta.info/resource/wWpoi1-e18576-d1e292@110-132">Num haec omnia
               <lb ed="#A" n="21"/>non alio testimonio aut argumento vera esse
               crede<lb ed="#A" n="22" break="no"/>mus, quam quia Ecclesia sic statuit? Immanis &amp;
-              di<lb ed="#A" n="23" break="no"/>gna Coclaeo ac Stapletono blasphemia.
+              di<lb ed="#A" n="23" break="no"/>gna Coclaeo ac Stapletono blasphemia.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a28dxd-Dd1e1401">
@@ -919,14 +919,14 @@
               <lb ed="#A" n="1"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a28dxd-d1e1883">
-              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> Nos haec credimus veraque esse non dubitamus,
+              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a28dxd-Qd1e1929" source="http://scta.info/resource/wWpoi1-e18576-d1e324">Nos haec credimus veraque esse non dubitamus,
               <lb ed="#A" n="3"/>non quia modo sic Ecclesia confirmauit, sed propter
               <lb ed="#A" n="4"/>verbi diuini &amp; Spiritus S. authoritatem. Eo ergo
               <lb ed="#A" n="5"/>recidunt omnia quae dicunt papistae vt? omnem
               <lb ed="#A" n="6"/>sacrarum Scripturarum authoritatem ex Ecclesiae
               <lb ed="#A" n="7"/>authoritate suspendant: quod tamen ipsi negant.
               <lb ed="#A" n="8"/>sed esse hanc illorum sententiam ex his quae dicta
-              <lb ed="#A" n="9"/>sunt facile constat.
+              <lb ed="#A" n="9"/>sunt facile constat.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a28dxd-Dd1e1905">
@@ -978,7 +978,7 @@
               <lb ed="#A" n="8"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a28dxd-d1e2003">
-              <lb ed="#A" n="9"/><milestone ed="#A" unit="p" rend="indent"/> Subiungit Stapletonus non magis inconueniens S
+              <lb ed="#A" n="9"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a28dxd-Qd1e2055" source="http://scta.info/resource/wWpoi1-e18576-d1e340">Subiungit Stapletonus non magis inconueniens S
               <lb ed="#A" n="10"/>nobis videri debere, vt Ecclesia scripturam
               com<lb ed="#A" n="11" break="no"/>mendet, &amp; ei testimonium perhibeat, quam fuit
               <lb ed="#A" n="12"/>inconueniens, vt Ioannes Baptista testimonium
@@ -989,7 +989,7 @@
               <lb ed="#A" n="17"/>est, non aliter credi posse, nisi propter hoc
               iudi<lb ed="#A" n="18" break="no"/>cium testimoniumque Ecclesiae. Illud concedi
               <lb ed="#A" n="19"/>mus, hoc cum summa etiam detestatione perne
-              <lb ed="#A" n="20"/>gamus.
+              <lb ed="#A" n="20"/>gamus.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a28dxd-Dd1e2034">

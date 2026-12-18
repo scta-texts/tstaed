@@ -69,7 +69,7 @@
               <lb ed="#A" n="5"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3c2a5-d1e130">
-              <lb ed="#A" n="6"/><milestone ed="#A" unit="p" rend="initial"/> DECIMVM quartum nostrum Argumentum
+              <lb ed="#A" n="6"/><milestone ed="#A" unit="p" rend="initial"/> <quote xml:id="tstaed-a3c2a5-Qd1e138" source="http://scta.info/resource/wWpoi1-e22395-d1e1087">DECIMVM quartum nostrum Argumentum
               <lb ed="#A" n="7"/>quod est Caluini tertium, ita se habet.
               Te<lb ed="#A" n="8" break="no"/>stimonium Spiritus sancti est praestantius omni
               au<lb ed="#A" n="9" break="no"/>thoritate: ergo idem Spiritus optime nobis
@@ -86,7 +86,7 @@
               <lb ed="#A" n="20"/>esse, non priuatum &amp; arcanum, ne spiritus
               sedu¬u<lb ed="#A" n="21" break="no"/>ctorij subtirulo diuini spiritus sese ingerant; hoc
               <lb ed="#A" n="22"/>vero publicum spiritus testimonium, vult esse
-              Ec<lb ed="#A" n="23" break="no"/>clesiae iudicium.
+              Ec<lb ed="#A" n="23" break="no"/>clesiae iudicium.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3c2a5-Dd1e174">
@@ -136,9 +136,9 @@
               <lb ed="#A" n="24"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3c2a5-d1e268">
-              <lb ed="#A" n="25"/><milestone ed="#A" unit="p" rend="indent"/> Cogitur hic interim fateri, opus esse testimo.
+              <lb ed="#A" n="25"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3c2a5-Qd1e281" source="http://scta.info/resource/wWpoi1-e22395-d1e1512@1-15">Cogitur hic interim fateri, opus esse testimo.
               <lb ed="#A" n="26"/>nion spiritus, &amp; certissimum esse hoc Spiritus sancti
-              <lb ed="#A" n="27"/>testimonium.
+              <lb ed="#A" n="27"/>testimonium.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3c2a5-Dd1e279">
@@ -172,13 +172,13 @@
               <lb ed="#A" n="7"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3c2a5-d1e338">
-              <lb ed="#A" n="8"/>Itaque ponit testimonium spiritus, sed
+              <lb ed="#A" n="8"/><quote xml:id="tstaed-a3c2a5-Qd1e355" source="http://scta.info/resource/wWpoi1-e22395-d1e1512@16-59">Itaque ponit testimonium spiritus, sed
               eiusmo<lb ed="#A" n="9" break="no"/>di quale? nullum est, publicum scilicet &amp; manife
               <lb ed="#A" n="10"/>stum; vt externum Ecclesiae iudicium, pro publico
               <lb ed="#A" n="11"/>spiritus iudicio habeatur, &amp; quicquid Ecclesia sta
               <lb ed="#A" n="12"/>tuit atque iudicat, hoc a spiritus testimonio
               profi<lb ed="#A" n="13" break="no"/>ciscicredatur. Nullum eiusmodi forum Christus
-              <lb ed="#A" n="14"/>instituit, vt post suo loco patebit.
+              <lb ed="#A" n="14"/>instituit, vt post suo loco patebit.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3c2a5-Dd1e357">
@@ -259,7 +259,7 @@
               <lb ed="#A" n="31"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3c2a5-d1e507">
-              <lb ed="#A" n="32"/><milestone ed="#A" unit="p" rend="indent"/> Quaero enim num omnibus poblicum ac
+              <lb ed="#A" n="32"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3c2a5-Qd1e531" source="http://scta.info/resource/wWpoi1-e22395-d1e1529">Quaero enim num omnibus poblicum ac
               mani<lb ed="#A" n="33" break="no"/>festum sit, an paucis?* Non omnibus certe &amp;
               po<lb ed="#A" n="34" break="no"/>blice manifestum est. Tum enim omnes agnosce,
               <lb ed="#A" n="35"/>rent &amp; sese illi submitterent. Si paucis publicum
@@ -276,7 +276,7 @@
               intelli<lb ed="#A" n="10" break="no"/>gant scripturas diuinam authoritatem habere.
               <lb ed="#A" n="11"/>Quamobrem eo tandem tediguntur, vt fateantur
               <lb ed="#A" n="12"/>se alio quam Ecclesiae testimonio niti, eoque
-              priua<lb ed="#A" n="13" break="no"/>to, quippe quod in vno homine lateat.
+              priua<lb ed="#A" n="13" break="no"/>to, quippe quod in vno homine lateat.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3c2a5-Dd1e551">
@@ -378,7 +378,7 @@
               <lb ed="#A" n="15"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3c2a5-d1e747">
-              <lb ed="#A" n="16"/><milestone ed="#A" unit="p" rend="indent"/> Absurdum autem est, somniare aliquod forum
+              <lb ed="#A" n="16"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3c2a5-Qd1e776" source="http://scta.info/resource/wWpoi1-e22395-d1e1563 http://scta.info/resource/wWpoi1-e22395-d1e1605 http://scta.info/resource/wWpoi1-e22395-d1e1654">Absurdum autem est, somniare aliquod forum
               <lb ed="#A" n="17"/>publicum Spiritus sancti. Imo scripturae ipsae plane
               <lb ed="#A" n="18"/>contrarium docent, spiritus sancti testimonium!
               <lb ed="#A" n="19"/>non nisi priuatum, internum, &amp; arcanum esse. 2.
@@ -414,7 +414,7 @@
               Petrocouien<lb ed="#A" n="13" break="no"/>si, cap. 16. Nos vero libenter concedimus,
               acci<lb ed="#A" n="14" break="no"/>pienda esse Euangelia, vt verbum Dei intus
               do<lb ed="#A" n="15" break="no"/>centis &amp; reuelantis, neque credendum illis esse,
-              <lb ed="#A" n="16"/>nisi propter Dei vocem intus loquentis.
+              <lb ed="#A" n="16"/>nisi propter Dei vocem intus loquentis.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3c2a5-Dd1e832">
@@ -878,10 +878,10 @@
               <lb ed="#A" n="8"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3c2a5-d1e1774">
-              <lb ed="#A" n="9"/><milestone ed="#A" unit="p" rend="indent"/> At Ecclesiae certe testimonium non potest
+              <lb ed="#A" n="9"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3c2a5-Qd1e1809" source="http://scta.info/resource/wWpoi1-e22395-d1e1689@1-21">At Ecclesiae certe testimonium non potest
               spi<lb ed="#A" n="10" break="no"/>ritus dici testimonium proprie, sed tantum per
               si<lb ed="#A" n="11" break="no"/>militudinem, quatenus scilicet cum spiritus testi
-              <lb ed="#A" n="12"/>monio congruat ac consentiat.
+              <lb ed="#A" n="12"/>monio congruat ac consentiat.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3c2a5-Dd1e1787">
@@ -916,10 +916,10 @@
               <lb ed="#A" n="29"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3c2a5-d1e1847">
-              <lb ed="#A" n="30"/><milestone ed="#A" unit="p" rend="indent"/> Non enim negamus publicum Ecclesiae
+              <lb ed="#A" n="30"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3c2a5-Qd1e1888" source="http://scta.info/resource/wWpoi1-e22395-d1e1689@22-44">Non enim negamus publicum Ecclesiae
               iudi<lb ed="#A" n="31" break="no"/>cium posse cum arcano Spiritus sancti testimonio
               <lb ed="#A" n="32"/>conspirare: sed tum dicimus propter spiritus au
-              <lb ed="#A" n="33"/>thoritatem recipi? non propter Ecclesiam.
+              <lb ed="#A" n="33"/>thoritatem recipi? non propter Ecclesiam.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3c2a5-Dd1e1860">
@@ -948,7 +948,7 @@
               <lb ed="#A" n="8"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3c2a5-d1e1907">
-              <lb ed="#A" n="9"/><milestone ed="#A" unit="p" rend="indent"/> Quod vero Stapletonus subiungit, publicum
+              <lb ed="#A" n="9"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3c2a5-Qd1e1954" source="http://scta.info/resource/wWpoi1-e22395-d1e1705">Quod vero Stapletonus subiungit, publicum
               <lb ed="#A" n="10"/>iudicium necessarium esse, propter spiritus falsos &amp;
               <lb ed="#A" n="11"/>sedactorios, respondemus hunc hominem*
               sapien<lb ed="#A" n="12" break="no"/>tiorem Christo videri velle. Christus enim quum
@@ -956,7 +956,7 @@
               nul<lb ed="#A" n="14" break="no"/>lum aliud contra hos fallaces spiritus medium
               reli<lb ed="#A" n="15" break="no"/>quit;? nisi scripturam: in cuius quidem iudicio qui
               <lb ed="#A" n="16"/>non acquiescit, is certe Ecclesiae etiam authoritatem
-              <lb ed="#A" n="17"/>contemnet.
+              <lb ed="#A" n="17"/>contemnet.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3c2a5-Dd1e1931">
@@ -1032,12 +1032,12 @@
               <lb ed="#A" n="1"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3c2a5-d1e2078">
-              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> Calumniatur? praeterea, nos Ecclesiae iudicium
+              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3c2a5-Qd1e2131" source="http://scta.info/resource/wWpoi1-e22395-d1e1723@1-38">Calumniatur? praeterea, nos Ecclesiae iudicium
               <lb ed="#A" n="3"/>mere humanum facere, quod quidem falsum est.
               <lb ed="#A" n="4"/>Etsi enim dicamus Ecclesiam ex hominibus
               con<lb ed="#A" n="5" break="no"/>stare, tamen? quando eius testimonium cum
               Spi<lb ed="#A" n="6" break="no"/>ritus S. iudicio ac testimonio conspirat, &amp; cum
-              ver<lb ed="#A" n="7" break="no"/>bo Dei consentit, tum diuinum esse fatemur.
+              ver<lb ed="#A" n="7" break="no"/>bo Dei consentit, tum diuinum esse fatemur.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3c2a5-Dd1e2096">
@@ -1108,12 +1108,12 @@
               <lb ed="#A" n="19"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3c2a5-d1e2228">
-              <lb ed="#A" n="20"/><milestone ed="#A" unit="p" rend="indent"/> Interim tamen ei tum credi dicimus, nor
+              <lb ed="#A" n="20"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3c2a5-Qd1e2286" source="http://scta.info/resource/wWpoi1-e22395-d1e1723@39-72">Interim tamen ei tum credi dicimus, nor
               <lb ed="#A" n="21"/>propter ipsam Ecclesiam &amp; eius authoritatem, sed?
               <lb ed="#A" n="22"/>propter illam veritatem quam sequitur, ac
               pro<lb ed="#A" n="23" break="no"/>nunciat: &amp; propter Dei ipsius authoritatem cui
               <lb ed="#A" n="24"/>Ecclesia duntaxat in isto iudicio tanquam
-              mini<lb ed="#A" n="25" break="no"/>stra inseruit.
+              mini<lb ed="#A" n="25" break="no"/>stra inseruit.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3c2a5-Dd1e2246">
@@ -1178,11 +1178,11 @@
               <lb ed="#A" n="34"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3c2a5-d1e2369">
-              <lb ed="#A" n="35"/><milestone ed="#A" unit="p" rend="indent"/> Non sunt autem omnes Ecclesiae Dei quae hoc
+              <lb ed="#A" n="35"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3c2a5-Qd1e2432" source="http://scta.info/resource/wWpoi1-e22395-d1e1723@73-98">Non sunt autem omnes Ecclesiae Dei quae hoc
               <pb ed="#A" n="715"/>
               <lb ed="#A" n="1"/>sibi assumunt &amp; arrogant, sed illae tantum quae
               <lb ed="#A" n="2"/>statuunt quod Christus statuit, &amp; idem docent, quod
-              <lb ed="#A" n="3"/>ille docuit.
+              <lb ed="#A" n="3"/>ille docuit.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3c2a5-Dd1e2384">
@@ -1275,7 +1275,7 @@
               <lb ed="#A" n="34"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3c2a5-d1e2563">
-              <lb ed="#A" n="35"/><milestone ed="#A" unit="p" rend="indent"/> Sed non disputamus hic de vera Ecclesia, quae &amp;
+              <lb ed="#A" n="35"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3c2a5-Qd1e2632" source="http://scta.info/resource/wWpoi1-e22395-d1e1752">Sed non disputamus hic de vera Ecclesia, quae &amp;
               <pb ed="#A" n="717"/>
               <lb ed="#A" n="1"/>qualis illa sit: hoc tantum quaerimus, vnde nobis
               <lb ed="#A" n="2"/>constet Ecclesiae iudicium verum ac diuinum esse?
@@ -1292,7 +1292,7 @@
               <lb ed="#A" n="13"/>nos multo rectius possumus respondere,
               impuden<lb ed="#A" n="14" break="no"/>tes eos esse, si non credant scripturis, &amp; scripturam
               <lb ed="#A" n="15"/>diuinam esse, quia ipsa scriptura id affirmat. Atque
-              <lb ed="#A" n="16"/>de hoc argumento non est quod plura dicamus.
+              <lb ed="#A" n="16"/>de hoc argumento non est quod plura dicamus.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3c2a5-Dd1e2607">

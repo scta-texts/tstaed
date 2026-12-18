@@ -67,7 +67,7 @@
               <lb ed="#A" n="25"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a37bip-d1e126">
-              <lb ed="#A" n="26"/><milestone ed="#A" unit="p" rend="indent"/> DECIMVM nostrum argumentum ex
+              <lb ed="#A" n="26"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a37bip-Qd1e134" source="http://scta.info/resource/wWpoi1-e22395-d1e655">DECIMVM nostrum argumentum ex
               eo<lb ed="#A" n="27" break="no"/>dem capite sumitur. ver. 9. vbi haec verba
               ha<lb ed="#A" n="28" break="no"/>bentur. Si accipimus testimonium hominum, testimonium
               <lb ed="#A" n="29"/>Dei maius est. Vnde; intelligimus diuino testimonio
@@ -76,7 +76,7 @@
               Ec<lb ed="#A" n="2" break="no"/>clesiae iudicium? est humanum. Nam si diuinum
               <lb ed="#A" n="3"/>Ecclesiae iudicium esse volunt, * tum hoc de
               Spiri<lb ed="#A" n="4" break="no"/>tus S. testimonio intelligant necesse est, atque idem
-              <lb ed="#A" n="5"/>affirmabunt quod nos.
+              <lb ed="#A" n="5"/>affirmabunt quod nos.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a37bip-Dd1e152">
@@ -127,13 +127,13 @@
               <lb ed="#A" n="3"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a37bip-d1e247">
-              <lb ed="#A" n="4"/><milestone ed="#A" unit="p" rend="indent"/> Thomas Aquinas per testimonium hominum
+              <lb ed="#A" n="4"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a37bip-Qd1e261" source="http://scta.info/resource/wWpoi1-e22395-d1e876">Thomas Aquinas per testimonium hominum
               <lb ed="#A" n="5"/>hoc in loco intelligit testimonium Prophetarum.
               <lb ed="#A" n="6"/>At Ecclesiae testimonium certius esse non potest
               te<lb ed="#A" n="7" break="no"/>stimonio Prophetarum. Si ergo Prophetarum testi
               <lb ed="#A" n="8"/>monio sit aliquod majus, vt Thomas voluit, tua
               <lb ed="#A" n="9"/>sequetur Ecclesiae testimonium non esse maximuii,
-              <lb ed="#A" n="10"/>quo nobis fidei doctrinaeque veritas persuadetur.
+              <lb ed="#A" n="10"/>quo nobis fidei doctrinaeque veritas persuadetur.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a37bip-Dd1e267">

@@ -69,7 +69,7 @@
               <lb ed="#A" n="5"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a3h42e-d1e130">
-              <lb ed="#A" n="6"/><milestone ed="#A" unit="p" rend="indent"/> SEQVITVR nunc Argumentum nostrum
+              <lb ed="#A" n="6"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a3h42e-Qd1e138" source="http://scta.info/resource/wWpoi1-e22395-d1e1826 http://scta.info/resource/wWpoi1-e22395-d1e2586 http://scta.info/resource/wWpoi1-e22395-d1e2642">SEQVITVR nunc Argumentum nostrum
               de<lb ed="#A" n="7" break="no"/>cimum octauum, quod huiusmodi est. Dicunt
               <lb ed="#A" n="8"/>Papistae nos credere scripturis ex voce &amp;
               authori<lb ed="#A" n="9" break="no"/>tate Ecclesiae. Quaero ergo qualis illa fides sit, ac
@@ -110,7 +110,7 @@
               <lb ed="#A" n="11"/>monium illud Spiritus sancti; propter quod nos
               <lb ed="#A" n="12"/>etiam scripturis &amp; scripturarum doctrinae
               credi<lb ed="#A" n="13" break="no"/>mus, &amp; quod scripturarum omnem salutiferam
-              <lb ed="#A" n="14"/>veritatem in cordibus nostris obsignat.
+              <lb ed="#A" n="14"/>veritatem in cordibus nostris obsignat.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a3h42e-Dd1e226">

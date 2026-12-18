@@ -68,7 +68,7 @@
               <lb ed="#A" n="4"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a34kmg-d1e128">
-              <lb ed="#A" n="5"/><milestone ed="#A" unit="p" rend="indent"/> OCTAVVM nostrum argumentum ita se
+              <lb ed="#A" n="5"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a34kmg-Qd1e136" source="http://scta.info/resource/wWpoi1-e22395-d1e582">OCTAVVM nostrum argumentum ita se
               ha<lb ed="#A" n="6" break="no"/>bet. Authoritas verbi non scripti non
               pen<lb ed="#A" n="7" break="no"/>debat ex authoritate Ecclesiae: ergo nec
               authori<lb ed="#A" n="8" break="no"/>tas verbi scripti iam ex Ecclesia pendet.
@@ -99,7 +99,7 @@
               <lb ed="#A" n="1"/>Spiritus sancti lumine collustremur, antequam
               <lb ed="#A" n="2"/>Euangelio credamus, cum lex naturalis sit, &amp; Euan
               <lb ed="#A" n="3"/>gelium omnem naturam superet, ac proinde
-              ma<lb ed="#A" n="4" break="no"/>iore quadam confirmatione indigeat.
+              ma<lb ed="#A" n="4" break="no"/>iore quadam confirmatione indigeat.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a34kmg-Dd1e205">

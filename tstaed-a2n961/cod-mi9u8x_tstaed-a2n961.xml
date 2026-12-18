@@ -69,7 +69,7 @@
               <lb ed="#A" n="12"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2n961-d1e130">
-              <lb ed="#A" n="13"/><milestone ed="#A" unit="p" rend="indent"/> IAM ad Apostolorum scripta quae iste non esse
+              <lb ed="#A" n="13"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2n961-Qd1e138" source="http://scta.info/resource/wWpoi1-e20062-d1e303@8-20 http://scta.info/resource/wWpoi1-e20062-d1e295 http://scta.info/resource/wWpoi1-e20062-d1e328 http://scta.info/resource/wWpoi1-e20062-d1e347@1-60 http://scta.info/resource/wWpoi1-e20062-d1e347@81-108 http://scta.info/resource/wWpoi1-e20062-d1e371">IAM ad Apostolorum scripta quae iste non esse
               <lb ed="#A" n="14"/>in Canonem recepta dicit, veniamus. Primo
               <lb ed="#A" n="15"/>Epistolam ad laodicenses nominat quam a Paulo
               <lb ed="#A" n="16"/>scriptam fuisse probat ex Coloss. 4. 10. Atqui illa
@@ -110,7 +110,7 @@
               Theophy<lb ed="#A" n="21" break="no"/>lactus putat hoc loco significari priorem epistolam
               <lb ed="#A" n="22"/>ad Timotheum, quia illa ex laodicea scripta fuerat.
               <lb ed="#A" n="23"/>Tertullia nus vero lib. 5. contra Marcionitas
-              Epi<lb ed="#A" n="24" break="no"/>stolam ad Ephesios.
+              Epi<lb ed="#A" n="24" break="no"/>stolam ad Ephesios.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2n961-Dd1e234">
@@ -284,7 +284,7 @@
               <lb ed="#A" n="26"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2n961-d1e593">
-              <lb ed="#A" n="27"/><milestone ed="#A" unit="p" rend="indent"/> Quod vero subiungit Stapletonus, fuisse libros
+              <lb ed="#A" n="27"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2n961-Qd1e607" source="http://scta.info/resource/wWpoi1-e20062-d1e360">Quod vero subiungit Stapletonus, fuisse libros
               <lb ed="#A" n="28"/>quosdam a Petro scriptos, &amp; librum etiam
               quen<lb ed="#A" n="29" break="no"/>dam de peregrinatione Pauli &amp; Teclae qui non sunt
               <lb ed="#A" n="30"/>n Canone, Respondeo hos libros ab Ecclesia
@@ -302,7 +302,7 @@
               <lb ed="#A" n="6"/>scripta Canonica vel non Canonica facere, aut quae
               <lb ed="#A" n="7"/>Canonica sunt reijcere, aut quae non Canonica su
               <lb ed="#A" n="8"/>scipere. Atque haec de secundo Stapletoni
-              argu<lb ed="#A" n="9" break="no"/>mento.
+              argu<lb ed="#A" n="9" break="no"/>mento.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2n961-Dd1e639">

@@ -70,7 +70,7 @@
               <lb ed="#A" n="6"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2i60i-d1e133">
-              <lb ed="#A" n="7"/><milestone ed="#A" unit="p" rend="indent"/> SED instabit adhuc humana <foreign xml:lang="grc">ἀπιστία</foreign>, posse hoc
+              <lb ed="#A" n="7"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2i60i-Qd1e141" source="http://scta.info/resource/wWpoi1-e18902-d1e696">SED instabit adhuc humana <foreign xml:lang="grc">ἀπιστία</foreign>, posse hoc
               <lb ed="#A" n="8"/>quidem de quibusdam libris concedi, de
               singu<lb ed="#A" n="9" break="no"/>lis autem veteris nouique Testamenti libris
               nequa<lb ed="#A" n="10" break="no"/>quam affirmari posse, quia libros Hesterae, Neemiae,
@@ -87,7 +87,7 @@
               homi<lb ed="#A" n="21" break="no"/>nibus si omnes saeros libros conternuunt,*
               Eccle<lb ed="#A" n="22" break="no"/>sia etiam ipsa nihil persuadere potest. Qui enim
               <lb ed="#A" n="23"/>scripturae authoritatem nihili aestiruant, apud
-              ho<lb ed="#A" n="24" break="no"/>Ecclesiae authoritas parum valebit.
+              ho<lb ed="#A" n="24" break="no"/>Ecclesiae authoritas parum valebit.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2i60i-Dd1e180">
@@ -126,14 +126,14 @@
               <lb ed="#A" n="12"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2i60i-d1e249">
-              <lb ed="#A" n="13"/><milestone ed="#A" unit="p" rend="indent"/> Secundo si qui pij adhuc de scripturis dubitant,
+              <lb ed="#A" n="13"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2i60i-Qd1e263" source="http://scta.info/resource/wWpoi1-e18902-d1e812">Secundo si qui pij adhuc de scripturis dubitant,
               <lb ed="#A" n="14"/>possunt ex ipsis libris certiora testimonia colligere,
               <lb ed="#A" n="15"/>quae eos Canonicos esse euincant,, quam ex vIl
               <lb ed="#A" n="16"/>Ecclesiae authoritate. Non loquor iam de interno
               <lb ed="#A" n="17"/>Spiritus testimonio, sed de externis quibusdam
               te<lb ed="#A" n="18" break="no"/>stimonijs, quibus scripturas ipsas esse diuinas
               in<lb ed="#A" n="19" break="no"/>telligamus, quae quidem a Caluino fere Instit. lib. 1.
-              <lb ed="#A" n="20"/>cap. 8. commemorantur.
+              <lb ed="#A" n="20"/>cap. 8. commemorantur.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2i60i-Dd1e271">
@@ -172,10 +172,10 @@
             <head xml:id="tstaed-a2i60i-Hd1e338">Whitakerus</head>
             <p xml:id="tstaed-a2i60i-d1e340">VVhitakerus.</p>
             <p xml:id="tstaed-a2i60i-d1e342">
-              <lb ed="#A" n="7"/><milestone ed="#A" unit="p" rend="indent"/> Ista euincere possunt hos libros diuinos esse
+              <lb ed="#A" n="7"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2i60i-Qd1e363" source="http://scta.info/resource/wWpoi1-e18902-d1e955@1-19">Ista euincere possunt hos libros diuinos esse
               <lb ed="#A" n="8"/>non tamen nobis persuadere possunt, nisi Spiri
               <lb ed="#A" n="9"/>tus sancti testimonium accedat. Hoc solum
-              per<lb ed="#A" n="10" break="no"/>suadere potest.
+              per<lb ed="#A" n="10" break="no"/>suadere potest.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2i60i-Dd1e355">
@@ -202,7 +202,7 @@
               <lb ed="#A" n="19"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2i60i-d1e398">
-              <lb ed="#A" n="20"/><milestone ed="#A" unit="p" rend="indent"/> Quod si priora ista argumenta persuadere non
+              <lb ed="#A" n="20"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2i60i-Qd1e425" source="http://scta.info/resource/wWpoi1-e18902-d1e971">Quod si priora ista argumenta persuadere non
               <lb ed="#A" n="21"/>possunt, * quanto minus Ecclesiae authoritas, etsi
               <lb ed="#A" n="22"/>millies affirmauerit? Ecclesiae quidem authoritas
               <lb ed="#A" n="23"/>&amp; eius perpetuum iudicium efficere fortasse potest,
@@ -217,7 +217,7 @@
               <lb ed="#A" n="32"/>in cordibus nostris obsignat, &amp; in conscientijs
               no<lb ed="#A" n="33" break="no"/>stris confirmat, ita etiam libros istos ex quibus
               om<lb ed="#A" n="34" break="no"/>nia fidei ac salutis dogmata hauriuntur, sacros ac
-              <lb ed="#A" n="35"/>Canonicos esse certo nobis persuadet.
+              <lb ed="#A" n="35"/>Canonicos esse certo nobis persuadet.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2i60i-Dd1e437">
@@ -547,7 +547,7 @@
               <lb ed="#A" n="32"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2i60i-d1e1110">
-              <lb ed="#A" n="33"/><milestone ed="#A" unit="p" rend="indent"/> Sed istud testimonium, inquies, non sumitur ex
+              <lb ed="#A" n="33"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2i60i-Qd1e1143" source="http://scta.info/resource/wWpoi1-e18902-d1e997">Sed istud testimonium, inquies, non sumitur ex
               <lb ed="#A" n="34"/>ipsis libris; extemum ergo est &amp; nequaquam ipsi
               <lb ed="#A" n="35"/>verbo insitum. Respondeo: Etsi quidem
               Spi<pb ed="#A" n="207"/><lb ed="#A" n="1" break="no"/>ritus sancti testimonium non sit dem quod ipsi
@@ -557,7 +557,7 @@
               <lb ed="#A" n="5"/>aliquem <foreign xml:lang="grc">istυσιαςι κον</foreign> intelligimus. Quemadmodum
               <lb ed="#A" n="6"/>vero nemo potest certo assentiri doctrinae fidei
               <lb ed="#A" n="7"/>nisi per spiritum, ita nemo potest scripturis
-              assen<lb ed="#A" n="8" break="no"/>tiri nisi per eundem Spiritum.
+              assen<lb ed="#A" n="8" break="no"/>tiri nisi per eundem Spiritum.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2i60i-Dd1e1143">

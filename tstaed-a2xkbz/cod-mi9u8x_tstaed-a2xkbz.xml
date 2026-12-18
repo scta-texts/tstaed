@@ -68,7 +68,7 @@
               <lb ed="#A" n="29"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2xkbz-d1e128">
-              <lb ed="#A" n="30"/><milestone ed="#A" unit="p" rend="indent"/> SECVNDVM vero nostrum Argumentum est
+              <lb ed="#A" n="30"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2xkbz-Qd1e136" source="http://scta.info/resource/wWpoi1-e22395-d1e229">SECVNDVM vero nostrum Argumentum est
               hu<lb ed="#A" n="31" break="no"/>iusmodi. Illa est vera ac propria causa
               authen<lb ed="#A" n="32" break="no"/>ticae illius authoritatis quam scriptura apud nos
               <pb ed="#A" n="573"/>
@@ -95,7 +95,7 @@
               <lb ed="#A" n="21"/>quam scriptura habet authoritatis argumentum.
               <lb ed="#A" n="22"/>At Spiritus S. semper hoc effectum producit. Eius
               <lb ed="#A" n="23"/>ergo testimonium est vera ac propria causa
-              autho<lb ed="#A" n="24" break="no"/>ritatis scripturae quoad nos.
+              autho<lb ed="#A" n="24" break="no"/>ritatis scripturae quoad nos.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2xkbz-Dd1e193">

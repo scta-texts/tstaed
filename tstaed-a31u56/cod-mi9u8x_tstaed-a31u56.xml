@@ -68,7 +68,7 @@
               <lb ed="#A" n="19"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a31u56-d1e128">
-              <lb ed="#A" n="20"/><milestone ed="#A" unit="p" rend="indent"/> SEXTVM nostrum argumentum ex eodem
+              <lb ed="#A" n="20"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a31u56-Qd1e136" source="http://scta.info/resource/wWpoi1-e22395-d1e462">SEXTVM nostrum argumentum ex eodem
               ca<lb ed="#A" n="21" break="no"/>pite sumitur ver. 36. vbi Christus ait. Ego habeo
               <lb ed="#A" n="22"/>testimonium maius quam fuit Ioannis illud. <foreign xml:lang="grc">ἐγὼ δὲ ἔχω δὲ
               μαρτυ<lb ed="#A" n="23" break="no"/>ρίαν μείζω τοῦ Ἰωάννου</foreign>. &amp; tum tria recenset huiusmodi
@@ -97,7 +97,7 @@
               qui<lb ed="#A" n="16" break="no"/>dem transtulit, <foreign xml:lang="grc">βιβαύτιρον</foreign>, firmissimum: sed eodem
               <lb ed="#A" n="17"/>recidit. Si enim propheticus sermo sit firmissimus,
               <lb ed="#A" n="18"/>tum certe reuelationem quauis firmior est
-              summam<lb ed="#A" n="19" break="no"/>que in se firmitatem habet.
+              summam<lb ed="#A" n="19" break="no"/>que in se firmitatem habet.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a31u56-Dd1e207">

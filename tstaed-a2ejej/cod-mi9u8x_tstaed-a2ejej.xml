@@ -299,7 +299,7 @@
               <lb ed="#A" n="17"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2ejej-d1e593">
-              <lb ed="#A" n="18"/><milestone ed="#A" unit="p" rend="indent"/> Secundo, vt haec ei omnia concedamus,
+              <lb ed="#A" n="18"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2ejej-Qd1e604" source="http://scta.info/resource/wWpoi1-e18902-d1e301">Secundo, vt haec ei omnia concedamus,
               quo<lb ed="#A" n="19" break="no"/>modo quaeso sequitur hoc argumentum?
               Ecclesi<lb ed="#A" n="20" break="no"/>rocem sponsi, &amp;t stilum ac phrasim scripturae
               opti<lb ed="#A" n="21" break="no"/>menouit: ergo eius authoritas est certissima?
@@ -309,7 +309,7 @@
               <lb ed="#A" n="25"/>Licet enim Ecclesia vocem sponsi sui et stilum ac
               <lb ed="#A" n="26"/>phrasim scripturae optime nouit, sibi tamen nouit
               <lb ed="#A" n="27"/>non mihi. Et quibus medijs illa cognouit,? quidni
-              <lb ed="#A" n="28"/>&amp; egoijsdem etiam possim cognoscere.
+              <lb ed="#A" n="28"/>&amp; egoijsdem etiam possim cognoscere.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2ejej-Dd1e621">
@@ -520,14 +520,14 @@
               <lb ed="#A" n="21"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2ejej-d1e1045">
-              <lb ed="#A" n="22"/><milestone ed="#A" unit="p" rend="indent"/> Tertio ex eo quod ille dicit, contrarium rectius
+              <lb ed="#A" n="22"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2ejej-Qd1e1062" source="http://scta.info/resource/wWpoi1-e18902-d1e319">Tertio ex eo quod ille dicit, contrarium rectius
               <lb ed="#A" n="23"/>multo colligi potest, certiorem scilicet scripturae
               <lb ed="#A" n="24"/>quam Ecclesiae authoritatem esse; Nam si ideo
               cer<lb ed="#A" n="25" break="no"/>tissima sit Ecclesiae authoritas, quia scripturae
               sty<lb ed="#A" n="26" break="no"/>um optime nouit, &amp; per stylum scripturam
               indi<lb ed="#A" n="27" break="no"/>cat, apparet scripturae ipsius multo certiorem esse
               <lb ed="#A" n="28"/>authoritatem; quippe quae stylo suo sese Ecclesiae
-              <lb ed="#A" n="29"/>indicet.
+              <lb ed="#A" n="29"/>indicet.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2ejej-Dd1e1067">
@@ -557,11 +557,11 @@
               <lb ed="#A" n="6"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2ejej-d1e1118">
-              <lb ed="#A" n="7"/><milestone ed="#A" unit="p" rend="indent"/> At ego, inquies, nescirem hanc esse vocem sponsi,
+              <lb ed="#A" n="7"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2ejej-Qd1e1141" source="http://scta.info/resource/wWpoi1-e18902-d1e337">At ego, inquies, nescirem hanc esse vocem sponsi,
               <lb ed="#A" n="8"/>hunc esse scripturae stylum, nisi Ecclesia me
               doce<lb ed="#A" n="9" break="no"/>ret. Falsum id quidem. Nam sine Ecclesiae iudicio
               <lb ed="#A" n="10"/>Christi hanc vocem esse, &amp; veram ac genuinam
-              <lb ed="#A" n="11"/>scripturam sciri potest, vt deinceps fusius patebit.
+              <lb ed="#A" n="11"/>scripturam sciri potest, vt deinceps fusius patebit.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2ejej-Dd1e1133">
@@ -585,9 +585,9 @@
               <lb ed="#A" n="17"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2ejej-d1e1168">
-              <lb ed="#A" n="18"/><milestone ed="#A" unit="p" rend="indent"/> Verum vt hoc ei concedamus, non aliter sciri
+              <lb ed="#A" n="18"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2ejej-Qd1e1197" source="http://scta.info/resource/wWpoi1-e18902-d1e348@1-22">Verum vt hoc ei concedamus, non aliter sciri
               <lb ed="#A" n="19"/>posse has scripturas esse, nisi per Ecclesiam, tamen
-              <lb ed="#A" n="20"/>ne hoc quidem modo sequetur argumentum.
+              <lb ed="#A" n="20"/>ne hoc quidem modo sequetur argumentum.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2ejej-Dd1e1179">
@@ -622,7 +622,7 @@
               <lb ed="#A" n="1"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2ejej-d1e1239">
-              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> Multi enim non nouissent Christum, nisi
+              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2ejej-Qd1e1274" source="http://scta.info/resource/wWpoi1-e18902-d1e348@23-127">Multi enim non nouissent Christum, nisi
               Ioan<lb ed="#A" n="3" break="no"/>nes docuisset, &amp; digito eum demonstrasset, &amp;
               dixis<lb ed="#A" n="4" break="no"/>set, Ecce agnus Dei qui tollit peccata mundi. Num ideo
               <lb ed="#A" n="5"/>certior Ioannis quam Christi authoritas fuit?
@@ -637,7 +637,7 @@
               <lb ed="#A" n="14"/>psius Christi? Nequaquam. Non ergo sequitur.
               <lb ed="#A" n="15"/>Ecclesia optime nouit vocem Christi, Ergo certior
               <lb ed="#A" n="16"/>est Ecclesiae quam Christi vel Scripturae
-              autho<lb ed="#A" n="17" break="no"/>ritas.
+              autho<lb ed="#A" n="17" break="no"/>ritas.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2ejej-Dd1e1278">
@@ -763,7 +763,7 @@
               <lb ed="#A" n="6"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2ejej-d1e1521">
-              <lb ed="#A" n="7"/>Quod autem ait Ecclesiam nobis tradere
+              <lb ed="#A" n="7"/><quote xml:id="tstaed-a2ejej-Qd1e1560" source="http://scta.info/resource/wWpoi1-e18902-d1e383">Quod autem ait Ecclesiam nobis tradere
               Regu<lb ed="#A" n="8" break="no"/>lam fidei, &amp; hinc concludit: ergo de illa certissime
               <lb ed="#A" n="9"/>iudicare potest, tradendi &amp; iudicandi vocabula sunt
               <lb ed="#A" n="10"/>ambigua. Tradit enim quidem hanc regulam non
@@ -774,7 +774,7 @@
               <lb ed="#A" n="15"/>sallacia est aperta <foreign xml:lang="grc">παρὰ τὸ ἰπόμιννι</foreign>. Nod sequitur.
               Pos<lb ed="#A" n="16" break="no"/>sum per Ecclesiae vocem ad fidei regulam perduci
               <lb ed="#A" n="17"/>ergo nullum est mihi certius iudicicium quam
-              <lb ed="#A" n="18"/>Ecclesiae.
+              <lb ed="#A" n="18"/>Ecclesiae.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2ejej-Dd1e1554">

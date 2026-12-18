@@ -69,7 +69,7 @@
               <lb ed="#A" n="20"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2uzw1-d1e130">
-              <lb ed="#A" n="21"/><milestone ed="#A" unit="p" rend="initial"/> DVAS res deinceps ad finem huius libri
+              <lb ed="#A" n="21"/><milestone ed="#A" unit="p" rend="initial"/> <quote xml:id="tstaed-a2uzw1-Qd1e138" source="http://scta.info/resource/wWpoi1-e22005-d1e314">DVAS res deinceps ad finem huius libri
               tra<lb ed="#A" n="22" break="no"/>tact Stapletonus. Prima est, non modo
               Apo<lb ed="#A" n="23" break="no"/>stolicam antiquam, sed &amp; hanc praesentem
               Eccle<lb ed="#A" n="24" break="no"/>siam posse scripturae Canonem consignare &amp;
@@ -81,7 +81,7 @@
               <pb ed="#A" n="542"/>
               <lb ed="#A" n="1"/>recipiat. Cum his grauem admodum contentionem
               <lb ed="#A" n="2"/>dimicationemque instituit: cuius ego non particeps
-              <lb ed="#A" n="3"/>sed spectator ero.
+              <lb ed="#A" n="3"/>sed spectator ero.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2uzw1-Dd1e163">
@@ -115,12 +115,12 @@
               <lb ed="#A" n="19"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2uzw1-d1e221">
-              <lb ed="#A" n="20"/><milestone ed="#A" unit="p" rend="indent"/> Secunda est, posse etiam nunc Ecclesum
+              <lb ed="#A" n="20"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2uzw1-Qd1e235" source="http://scta.info/resource/wWpoi1-e22005-d1e357">Secunda est, posse etiam nunc Ecclesum
               hodi<lb ed="#A" n="21" break="no"/>ernam alios libros ad scripturae Canonem addere,
               <lb ed="#A" n="22"/>vt librum Pastoris, &amp; Constitutiones Apostolicas a
               <lb ed="#A" n="23"/>Clemente scriptas, &amp; alios etiam libros dubios
               <lb ed="#A" n="24"/>olim, sed nunquam reprobatos quod quidem
-              ab<lb ed="#A" n="25" break="no"/>surde ab eo dici ac disputari constat.
+              ab<lb ed="#A" n="25" break="no"/>surde ab eo dici ac disputari constat.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2uzw1-Dd1e239">
@@ -154,9 +154,9 @@
               <lb ed="#A" n="5"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2uzw1-d1e298">
-              <lb ed="#A" n="6"/><milestone ed="#A" unit="p" rend="indent"/> Sed eo cuilicet: impudentiae isti progressi lunt,
+              <lb ed="#A" n="6"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2uzw1-Qd1e317" source="http://scta.info/resource/wWpoi1-e22005-d1e371@1-19">Sed eo cuilicet: impudentiae isti progressi lunt,
               <lb ed="#A" n="7"/>vt hihil tam dictu terrum sit, quod illos pudeat al
-              <lb ed="#A" n="8"/>fimare,
+              <lb ed="#A" n="8"/>fimare,</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2uzw1-Dd1e309">
@@ -182,7 +182,7 @@
               <lb ed="#A" n="16"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2uzw1-d1e350">
-              <lb ed="#A" n="17"/><milestone ed="#A" unit="p" rend="indent"/> Liber cere Peistoris indignus prorsus ei tanti
+              <lb ed="#A" n="17"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2uzw1-Qd1e375" source="http://scta.info/resource/wWpoi1-e22005-d1e371@20-89">Liber cere Peistoris indignus prorsus ei tanti
               <lb ed="#A" n="18"/>authoritate. Clementis Constitutiones Apostolicae?
               <lb ed="#A" n="19"/>nullam habent Apossolici spiritus* micam.
               Ecclesia<lb ed="#A" n="20" break="no"/>ergo nenc potest nec debet hos libros in Canonen
@@ -192,7 +192,7 @@
               <lb ed="#A" n="24"/>quippe qui antea testimonium ex Augustino ad
               <lb ed="#A" n="25"/>duxerit, ex quo constabat scripturae Canonem, al
               <lb ed="#A" n="26"/>Apostolis consignatum fuisse, qui hunc librum
-              <lb ed="#A" n="27"/>Canone excluserunt.
+              <lb ed="#A" n="27"/>Canone excluserunt.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2uzw1-Dd1e378">
@@ -321,7 +321,7 @@
               <lb ed="#A" n="18"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2uzw1-d1e631">
-              <lb ed="#A" n="19"/><milestone ed="#A" unit="p" rend="indent"/> Sed velim vt respondeat, vtrum scripturae
+              <lb ed="#A" n="19"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2uzw1-Qd1e662" source="http://scta.info/resource/wWpoi1-e22005-d1e402@1-63">Sed velim vt respondeat, vtrum scripturae
               Ca<lb ed="#A" n="20" break="no"/>non fuerit antea constitutus, nec ne. Constitutum
               <lb ed="#A" n="21"/>fuisse negare non potest. Nam &amp; prius? confessus
               <lb ed="#A" n="22"/>est ex Augustino, &amp; Concilia etiam quaedam
@@ -330,7 +330,7 @@
               <lb ed="#A" n="25"/>Canon antea consignatus, certe nec mutari Canon,
               <lb ed="#A" n="26"/>tanta authoritate stabilitus ac constitutus, nec iste,
               <lb ed="#A" n="27"/>aut alius liber quisquam in Canonem introduci
-              <lb ed="#A" n="28"/>potest.
+              <lb ed="#A" n="28"/>potest.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2uzw1-Dd1e657">
@@ -369,10 +369,10 @@
               <lb ed="#A" n="14"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2uzw1-d1e727">
-              <lb ed="#A" n="15"/><milestone ed="#A" unit="p" rend="indent"/> Quam enim absurdum esset aut librum in ser
+              <lb ed="#A" n="15"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2uzw1-Qd1e764" source="http://scta.info/resource/wWpoi1-e22005-d1e402@64-89">Quam enim absurdum esset aut librum in ser
               <lb ed="#A" n="16"/>Canonicum tam multis seculis in Canonem
               rece<lb ed="#A" n="17" break="no"/>ptum non fuisse, aut posse iam eundem in hac
-              vlti<lb ed="#A" n="18" break="no"/>ma mundi aetate tam sero recipi.
+              vlti<lb ed="#A" n="18" break="no"/>ma mundi aetate tam sero recipi.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2uzw1-Dd1e740">
@@ -453,7 +453,7 @@
               <lb ed="#A" n="7"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2uzw1-d1e897">
-              <lb ed="#A" n="8"/><milestone ed="#A" unit="p" rend="indent"/> Clementis vero constitutiones quorundam etiam 7
+              <lb ed="#A" n="8"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2uzw1-Qd1e940" source="http://scta.info/resource/wWpoi1-e22005-d1e422">Clementis vero constitutiones quorundam etiam 7
               <lb ed="#A" n="9"/>Conciliorum iudicio? damnatae sunt, vt supra
               pa<lb ed="#A" n="10" break="no"/>ter. Indignae ergo prorsus visae sunt, quae numerum
               <lb ed="#A" n="11"/>vllum aut locum in Canonicis scripturis obtine
@@ -461,7 +461,7 @@
               nun<lb ed="#A" n="13" break="no"/>quam possunt. Non enim potest Ecclesia ex libris
               <lb ed="#A" n="14"/>non Canonicis Canonicos facere; sed efficit tantum
               <lb ed="#A" n="15"/>vt ij libri pro Canonicis recipiantur, qui re vera &amp;
-              <lb ed="#A" n="16"/>in se sunt Canonici.
+              <lb ed="#A" n="16"/>in se sunt Canonici.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2uzw1-Dd1e921">
@@ -529,7 +529,7 @@
               <lb ed="#A" n="23"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2uzw1-d1e1045">
-              <lb ed="#A" n="24"/><milestone ed="#A" unit="p" rend="indent"/> August. certe adeo non est opinatus posse hunc
+              <lb ed="#A" n="24"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2uzw1-Qd1e1094" source="http://scta.info/resource/wWpoi1-e22005-d1e438@1-74">August. certe adeo non est opinatus posse hunc
               <lb ed="#A" n="25"/>augustissimum Canonem mutari, aut noua
               ali<lb ed="#A" n="26" break="no"/>qua librorum accessione augeri, vt in sermone 129.
               <lb ed="#A" n="27"/>de tempore, non dubitarit illis omnibus
@@ -540,7 +540,7 @@
               recipe<lb ed="#A" n="32" break="no"/>ret, contra fidem ipsam faceret, &amp; maximam
               repre<lb ed="#A" n="33" break="no"/>hensionem, imo execrationem mereretur. Posse
               <lb ed="#A" n="34"/>vero Stapletonus audacter disputat. Vnde
-              quan<lb ed="#A" n="35" break="no"/>tam Ecclesiae iniuriam faciat, satis liquet.
+              quan<lb ed="#A" n="35" break="no"/>tam Ecclesiae iniuriam faciat, satis liquet.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2uzw1-Dd1e1076">
@@ -645,8 +645,8 @@
               <lb ed="#A" n="8"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2uzw1-d1e1281">
-              <lb ed="#A" n="9"/>Sedde Scapletuoni argumentis im ati mua,
-              <lb ed="#A" n="10"/>respondimus.
+              <lb ed="#A" n="9"/><quote xml:id="tstaed-a2uzw1-Qd1e1333" source="http://scta.info/resource/wWpoi1-e22005-d1e438@75-82">Sedde Scapletuoni argumentis im ati mua,
+              <lb ed="#A" n="10"/>respondimus.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2uzw1-Dd1e1289">

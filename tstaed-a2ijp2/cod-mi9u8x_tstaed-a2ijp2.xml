@@ -70,7 +70,7 @@
               <lb ed="#A" n="6"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2ijp2-d1e133">
-              <lb ed="#A" n="7"/>SED hic duae obiectiones remouendae sunt, quae
+              <lb ed="#A" n="7"/><quote xml:id="tstaed-a2ijp2-Qd1e139" source="http://scta.info/resource/wWpoi1-e18902-d1e896">SED hic duae obiectiones remouendae sunt, quae
               <lb ed="#A" n="8"/>* a Stapletono proponuntur; quarum prior est
               <lb ed="#A" n="9"/>contra posteriorem hanc nostram responsionem,
               <lb ed="#A" n="10"/>secunda contra priorem. Obiectio prima
@@ -80,7 +80,7 @@
               <lb ed="#A" n="14"/>Caluinistisdissentiunt Lutherani, quia vos quosdam
               <lb ed="#A" n="15"/>libros recipitis quos illi reijciunt. Ergo aut vos
               <lb ed="#A" n="16"/>Spiritu sancto caretis, aut illi. Sic Campianus, sic
-              <lb ed="#A" n="17"/>alij obijciunt.
+              <lb ed="#A" n="17"/>alij obijciunt.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2ijp2-Dd1e160">
@@ -108,7 +108,7 @@
               <lb ed="#A" n="27"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2ijp2-d1e205">
-              <lb ed="#A" n="28"/><milestone ed="#A" unit="p" rend="indent"/> Respondeo primum. Non sequitur vel illos carere
+              <lb ed="#A" n="28"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2ijp2-Qd1e218" source="http://scta.info/resource/wWpoi1-e18902-d1e1035">Respondeo primum. Non sequitur vel illos carere
               <lb ed="#A" n="29"/>Spiritu sancto, qui hos libros reijciunt, vel nos qui
               <lb ed="#A" n="30"/>recipimus. Nullum enim salutare dogma cognosci
               <lb ed="#A" n="31"/>potest sine Spiritu sancto. Exempli gratia,
@@ -119,7 +119,7 @@
               di<lb ed="#A" n="3" break="no"/>dicerunt, in omnibus alijs fidei capitibus
               con<lb ed="#A" n="4" break="no"/>sentiant. Nec sequitur continuo eos Spiritu
               ca<lb ed="#A" n="5" break="no"/>rere, qui errant, quia omnes errores non sunt
-              ca<lb ed="#A" n="6" break="no"/>pitales.
+              ca<lb ed="#A" n="6" break="no"/>pitales.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2ijp2-Dd1e236">
@@ -207,12 +207,12 @@
               <lb ed="#A" n="31"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2ijp2-d1e402">
-              <lb ed="#A" n="32"/><milestone ed="#A" unit="p" rend="indent"/> Ratio vero cur omnes qui Spiritum S.
+              <lb ed="#A" n="32"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2ijp2-Qd1e420" source="http://scta.info/resource/wWpoi1-e18902-d1e1058">Ratio vero cur omnes qui Spiritum S.
               ha<lb ed="#A" n="33" break="no"/>bent, non perinde ac similiter sentiunt de
               omni<lb ed="#A" n="34" break="no"/>bus rebus quae ad religionem pertinent, ea est, quod
               <lb ed="#A" n="35"/>non sit ex aequo &amp; similiter eadem mensura
               Spi<pb ed="#A" n="214"/><lb ed="#A" n="1" break="no"/>ritus sancti in omnibus. Alioqui summa esset in
-              <lb ed="#A" n="2"/>rebus omnibus consensio.
+              <lb ed="#A" n="2"/>rebus omnibus consensio.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2ijp2-Dd1e421">
@@ -274,7 +274,7 @@
               <lb ed="#A" n="8"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2ijp2-d1e537">
-              <lb ed="#A" n="9"/><milestone ed="#A" unit="p" rend="indent"/> Secundo &amp; nos qui recipimus quosdam libros
+              <lb ed="#A" n="9"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2ijp2-Qd1e560" source="http://scta.info/resource/wWpoi1-e18902-d1e1069">Secundo &amp; nos qui recipimus quosdam libros
               <lb ed="#A" n="10"/>a lutheranis non receptos, exempla habemus ve
               <lb ed="#A" n="11"/>terum quarundam Ecclesiarum, &amp; lutherani etiam
               <lb ed="#A" n="12"/>qui hos libros reijciunt. Fuerunt enim Ecclesa
@@ -282,7 +282,7 @@
               <lb ed="#A" n="14"/>licet Iudae, secundam epistolam Petri, &amp; secundam
               <lb ed="#A" n="15"/>ac tertiam Ioannis) fuerunt etiam quae eos
               reiece<lb ed="#A" n="16" break="no"/>rint: &amp; tamen omnes interim Dei Ecclesiae
-              fue<lb ed="#A" n="17" break="no"/>runt.
+              fue<lb ed="#A" n="17" break="no"/>runt.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2ijp2-Dd1e561">
@@ -320,14 +320,14 @@
               <lb ed="#A" n="3"/>VVhitakerus.
             </p>
             <p xml:id="tstaed-a2ijp2-d1e629">
-              <lb ed="#A" n="4"/><milestone ed="#A" unit="p" rend="indent"/> Tertio non omnes continuo Spiritum sanctum
+              <lb ed="#A" n="4"/><milestone ed="#A" unit="p" rend="indent"/> <quote xml:id="tstaed-a2ijp2-Qd1e658" source="http://scta.info/resource/wWpoi1-e18902-d1e1082">Tertio non omnes continuo Spiritum sanctum
               <lb ed="#A" n="5"/>habent qui se habere dicunt. Etsi multi ex Lutheranis
               <lb ed="#A" n="6"/>quos vocant) hos libros reijciunt, non tamen
               se<lb ed="#A" n="7" break="no"/>quitur communem hanc esse totius illius Ecclesiae
               <lb ed="#A" n="8"/>opinionem. Papistae quidem Ecclesiae nomine
               Epis<lb ed="#A" n="9" break="no"/>copos tantum &amp; doctores intelligunt ac significant.
               <lb ed="#A" n="10"/>At non est ex paucis, totius Ecclesiae sententia
-              aesti<lb ed="#A" n="11" break="no"/>manda.
+              aesti<lb ed="#A" n="11" break="no"/>manda.</quote>
             </p>
           </div>
           <div xml:id="tstaed-a2ijp2-Dd1e651">
