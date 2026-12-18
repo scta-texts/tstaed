@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 3, Caput 6</title>
+        <author ref="#per-aufuoz">Thomas Stapleton</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 3, Caput 6</title>
+          <date when="2026-12-18">Dec 18, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="A" n="cod-mi9u8x">Antwerp, 1592</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-18" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#A" n="609"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="tstaed-a31u56"><!-- l3c6 -->
+        <head xml:id="tstaed-a31u56-Hd1e99">Caput 6</head>
+        <head xml:id="tstaed-a31u56-Hd1e101" type="question-title">Responsio ad sextum argumentum</head>
+        <p xml:id="tstaed-a31u56-d1e104">
+          <lb ed="#A" n="15"/>RESPONSIO AD
+          <lb ed="#A" n="16"/>SEXTVM
+          ARGV<lb ed="#A" n="17" break="no"/>MENTVM.
+          <lb ed="#A" n="18"/>CAPVT. VI.
+        </p>
+        <div xml:id="tstaed-a31u56-Dd1e115">
+          <head xml:id="tstaed-a31u56-Hd1e117">Sectio 1</head>
+          <div xml:id="tstaed-a31u56-Dd1e119">
+            <head xml:id="tstaed-a31u56-Hd1e121">Whitakerus</head>
+            <p xml:id="tstaed-a31u56-d1e123">
+              <lb ed="#A" n="19"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a31u56-d1e128">
+              <lb ed="#A" n="20"/><milestone ed="#A" unit="p" rend="indent"/> SEXTVM nostrum argumentum ex eodem
+              ca<lb ed="#A" n="21" break="no"/>pite sumitur ver. 36. vbi Christus ait. Ego habeo
+              <lb ed="#A" n="22"/>testimonium maius quam fuit Ioannis illud. <foreign xml:lang="grc">ἐγὼ δὲ ἔχω δὲ
+              μαρτυ<lb ed="#A" n="23" break="no"/>ρίαν μείζω τοῦ Ἰωάννου</foreign>. &amp; tum tria recenset huiusmodi
+              <lb ed="#A" n="24"/>testimonia. Nimirum opera eius, testimonium Patris, &amp;
+              <lb ed="#A" n="25"/>scripturas. Hinc sic concludo. Si scripturae de
+              Chri<lb ed="#A" n="26" break="no"/>sto testimonium sit certius iudicio ac testimonio
+              Io<lb ed="#A" n="27" break="no"/>annis,? tum &amp; Ecclesiae iudicio ac testimonio cer
+              <lb ed="#A" n="28"/>tius multo ac validius est. Non eisim audent
+              Papi<lb ed="#A" n="29" break="no"/>stae dicere, Ecclesiae iudicium de scriptura certius
+              <pb ed="#A" n="610"/>
+              <lb ed="#A" n="1"/>esse, quam fuit testimonium illud Ioannis de Chri
+              <lb ed="#A" n="2"/>sto. At primum verum Christus enim testimonium
+              <lb ed="#A" n="3"/>scripturae Ioannis testimonio praeponit: ergo &amp; se
+              <lb ed="#A" n="4"/>candum. Quin &amp; scriptum etiam Dei verbum est
+              <lb ed="#A" n="5"/>diuina quidem reuelatione &amp; coelesti voce certius
+              <lb ed="#A" n="6"/>ac firmius. Sic enim legimus 2. Petr. 1. 19. Num
+              <lb ed="#A" n="7"/>Ecclesia plus audet suo iudicio, quam vocidiuinz
+              <lb ed="#A" n="8"/>ac caelesti reuelationi tribuere? Fuit Petrus cum
+              <lb ed="#A" n="9"/>Christo in monte, atque ibi Dei Patris vocem
+              au<lb ed="#A" n="10" break="no"/>diuit: &amp; tamen ait. Nos habemus <foreign xml:lang="grc">ββαέτερεν τεν τε
+              <lb ed="#A" n="11"/>ρυτὸν δεγει</foreign>. Si ergo diuinis &amp; coelo reuelationibus
+              <lb ed="#A" n="12"/>scriptura certior sit, multo magis Ecclesiae iudicio
+              <lb ed="#A" n="13"/>testimonioque certior sit necesse est. Vnde nullam
+              <lb ed="#A" n="14"/>posse cogitari omnino maiore aut certiorem, quam
+              <lb ed="#A" n="15"/>scripturae authoritatem, manifestum est. Beza
+              qui<lb ed="#A" n="16" break="no"/>dem transtulit, <foreign xml:lang="grc">βιβαύτιρον</foreign>, firmissimum: sed eodem
+              <lb ed="#A" n="17"/>recidit. Si enim propheticus sermo sit firmissimus,
+              <lb ed="#A" n="18"/>tum certe reuelationem quauis firmior est
+              summam<lb ed="#A" n="19" break="no"/>que in se firmitatem habet.
+            </p>
+          </div>
+          <div xml:id="tstaed-a31u56-Dd1e207">
+            <head xml:id="tstaed-a31u56-Hd1e209">Stapletonus</head>
+            <p xml:id="tstaed-a31u56-d1e211">
+              <lb ed="#A" n="20"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a31u56-d1e216">
+              <lb ed="#A" n="21"/><milestone ed="#A" unit="p" rend="indent"/> Duas probationes hoc tuum argumentum ad.
+              <lb ed="#A" n="22"/>fert, vnam ex verbis Christi lo3n. 5. alteram ex
+              ver<lb ed="#A" n="23" break="no"/>bis Petri. In priori probatione affirmas Christum
+              <lb ed="#A" n="24"/>tria recensere testimonia, quae testimonio Ioannis
+              <lb ed="#A" n="25"/>maiora essent, quorum vnum sit, ipsa scriptura.
+              Vn<lb ed="#A" n="26" break="no"/>de infers, si testimonium scripturae maius est
+              teli<lb ed="#A" n="27" break="no"/>monio Ioannis, ergo &amp; testimonio Ecclesiae maius
+              <lb ed="#A" n="28"/>erit. Neque enim Ecclesiae testimonium &amp;
+              iudici<lb ed="#A" n="29" break="no"/>um de scriptura majus esse testimonio Ioannis ae
+              <lb ed="#A" n="30"/>Christo) audere nos dicere affirmas. Respondeo
+              <lb ed="#A" n="31"/>primum non hoc loco quaeri, vtrum sit maius &amp;
+              <lb ed="#A" n="32"/>nobilius aut etiam certius testimonium, scriptura
+              <lb ed="#A" n="33"/>an Ecclesiae, respectu eorum quae credenda sunt,
+              <lb ed="#A" n="34"/>sed virum Ecclesia possit de ipsa scriptura testimo
+              <lb ed="#A" n="35"/>nium perhibere, &amp; ipsius scripturae fidem nobis
+              fa<pb ed="#A" n="611"/><lb ed="#A" n="1" break="no"/>cere. Quis enim dubitat Ioannem minorem fuisse
+              <lb ed="#A" n="2"/>Christo, testimonium quoque Ioannis minus fuisse
+              <lb ed="#A" n="3"/>testimonio Dei Patris de Christo? Nihilominus
+              te<lb ed="#A" n="4" break="no"/>stimonium Ioannis de Christo verum erat testimo
+              <lb ed="#A" n="5"/>nium, fide dignum; legitimum &amp; suo tempore
+              ne<lb ed="#A" n="6" break="no"/>cessarium; ideoque a prophetis praedictum, &amp; ab
+              <lb ed="#A" n="7"/>ipso Christo confirmatum. Nihil ergo contra
+              au<lb ed="#A" n="8" break="no"/>thoritatem Ecclesiae circa consignandas scripturas
+              <lb ed="#A" n="9"/>concludere potes, tametsi eius testimonium
+              testimo<lb ed="#A" n="10" break="no"/>nio scripturarum minus aliquid esse, minus inquam
+              <lb ed="#A" n="11"/>illostre aut minus cerrum &amp; firmum probare
+              pos<lb ed="#A" n="12" break="no"/>ses. Sic enim Apostoli quoque testimonium
+              perhi<lb ed="#A" n="13" break="no"/>buerunt de Christo, &amp; ab ipso Christo eis dicitur.
+              <lb ed="#A" n="14"/>Eritis mihi testes per omnem Iudaeam &amp; Samanam, &amp;
+              vs<lb ed="#A" n="15" break="no"/>que ad vtimum terrae. Eos tamen Christo minores
+              fu<lb ed="#A" n="16" break="no"/>isem, eorumque authoritatem &amp; testimonium
+              ipsi<lb ed="#A" n="17" break="no"/>us Christi de se, vel Patris de Christo testimonio
+              <lb ed="#A" n="18"/>mulio inferiora fuisse quis est qui ambigat? Sic
+              de<lb ed="#A" n="19" break="no"/>nique &amp; hodie nihil obstat quo minus Ecclesia
+              te<lb ed="#A" n="20" break="no"/>stimonium perhibeat, de scripturis, atque adeo
+              de<lb ed="#A" n="21" break="no"/>Christo, ac Deo trino &amp; vno, tametsi sicut Deo &amp;
+              <lb ed="#A" n="22"/>Christo ita &amp; scripturis inferius quid sit Ecclesia;
+              <lb ed="#A" n="23"/>iusque Ecclesiae iudicium scripturarum
+              testimo<lb ed="#A" n="24" break="no"/>nio inferius ellet. Tota igitur tua argumentatio ex
+              <lb ed="#A" n="25"/>hac priori sua parte, nihil de re proposita
+              conclude<lb ed="#A" n="26" break="no"/>ret, quamuis, totum quod de scripturarum certiori
+              <lb ed="#A" n="27"/>testimonio adfers concedatur.
+            </p>
+            <p xml:id="tstaed-a31u56-d1e312">
+              Deinde respondeo
+              <lb ed="#A" n="28"/>tametsi Ecclesiae iudicium non esset certius, quam
+              <lb ed="#A" n="29"/>illad testimonium Ioannis de Christo erat, non
+              ta<lb ed="#A" n="30" break="no"/>men propterea sequi (quod hic probare debes)
+              te<lb ed="#A" n="31" break="no"/>stimonium &amp; iudicium Ecclesiae de scripturis esse
+              <lb ed="#A" n="32"/>incertum, vel non esse necessarium aut non admit
+              <lb ed="#A" n="33"/>tendum: tum quia certum esse potest Ecclesiae
+              iu<lb ed="#A" n="34" break="no"/>dicium; adeoque in suo nunc genere certissimum
+              <lb ed="#A" n="35"/>etsi testimonio Ioannis non fuerit certius; tum
+              <pb ed="#A" n="612"/>
+              <lb ed="#A" n="1"/>maxime quia etsi perinde certum non esset, tamen
+              <lb ed="#A" n="2"/>magis necessarium nobis est Ecclesiae testimonium
+              <lb ed="#A" n="3"/>de scripturis, quam fuit Christo necessarium
+              Ioan<lb ed="#A" n="4" break="no"/>nis testimonium de illo. Christus enim habuit
+              ma<lb ed="#A" n="5" break="no"/>iora testimonia testimonio Ioannis, a Patre, abope
+              <lb ed="#A" n="6"/>ribus, &amp; vt tu ais, a scripturis. Scriptura non habet
+              <lb ed="#A" n="7"/>maiora testimonia quam Ecclesiae, loquendo de
+              <lb ed="#A" n="8"/>externis testimonijs. Neque enim sibi ipsi
+              testimo<lb ed="#A" n="9" break="no"/>nium praebere, aut per seipsam probari &amp;
+              sufficien<lb ed="#A" n="10" break="no"/>ter commendari potest, vt contra opinionem hac
+              <lb ed="#A" n="11"/>in re tuam, copiose in praecedentibus disputatum
+              <lb ed="#A" n="12"/>est.
+            </p>
+            <p xml:id="tstaed-a31u56-d1e360">
+              Rursum respondeo non propterea testimonium
+              <lb ed="#A" n="13"/>Ecclesiae minus certum esse scripturarum
+              testimo<lb ed="#A" n="14" break="no"/>nio, in re proposita id est in approbandis scripturis
+              <lb ed="#A" n="15"/>quia Ioannis testimonium, vt tu arguis, eo minus
+              <lb ed="#A" n="16"/>erat in manifestando Christo. Ioannis enim
+              testi<lb ed="#A" n="17" break="no"/>monium potuit esse testimonio scripturarum hac
+              <lb ed="#A" n="18"/>in parte minus certum, &amp; in seipso minus, quia
+              <lb ed="#A" n="19"/>clarius &amp; frequentius scripturae de Christo
+              testi<lb ed="#A" n="20" break="no"/>monium perhibebant, vniusque hominis
+              testimo<lb ed="#A" n="21" break="no"/>nio merito praeferendae erant.
+            </p>
+            <p xml:id="tstaed-a31u56-d1e383">
+              Ecclesiae vero
+              testi<lb ed="#A" n="22" break="no"/>monium de scripturis &amp; maxime de alijs fidei
+              do<lb ed="#A" n="23" break="no"/>gmatibus, id circo ipsarum scripturarum
+              testimo<lb ed="#A" n="24" break="no"/>nio certius esse potest, quia Ecclesiam Christas vt
+              <lb ed="#A" n="25"/>perpetuam veritatis magistram in mundum misit,
+              <lb ed="#A" n="26"/>vt omni veritati pariter cum suo diuino spiritu
+              co<lb ed="#A" n="27" break="no"/>operante testimonium perhiberet, ideoque
+              scri<lb ed="#A" n="28" break="no"/>pturas ipsas (quum sit rnum ex illis quae credi
+              de<lb ed="#A" n="29" break="no"/>bent) suo quoque testimonio promulgaret &amp;
+              ap<lb ed="#A" n="30" break="no"/>probaret, Ioannes quidem missus eratvt Christi
+              <lb ed="#A" n="31"/>personam ostenderet, eiusque aduentum testifica.
+              <lb ed="#A" n="32"/>retur: sed non erat missus vt omnia quae de Christo
+              <lb ed="#A" n="33"/>credenda erant, suo testimonio confirmaret.
+            </p>
+            <p xml:id="tstaed-a31u56-d1e412">
+              Hac
+              <lb ed="#A" n="34"/>igitur in parte, quatenus magis late pater testimo
+              <lb ed="#A" n="35"/>nium Ecclesiae quam Ioannis, non sequitur tametsi
+              <pb ed="#A" n="613"/>
+              <lb ed="#A" n="1"/>huius testimonium minus erat scripturarum testi
+              <lb ed="#A" n="2"/>monio; idcirco &amp; Ecclesiae testimonium eodem
+              <lb ed="#A" n="3"/>minus erit.: Ioannis enim testimonium de Christo
+              <lb ed="#A" n="4"/>ideo scripturarum testimonio minus esse potuit,
+              <lb ed="#A" n="5"/>non quia minus certum aut minus verum erat (nec
+              <lb ed="#A" n="6"/>in eo comparationem Christus ponit) sed tum quia
+              <lb ed="#A" n="7"/>nobilius &amp; excellentius testimonium scripturarum
+              <lb ed="#A" n="8"/>erat; maxime opinione Iudaeorum ad quos
+              loqui<lb ed="#A" n="9" break="no"/>tur, qui suas scripturas magis quam Ioannem aut
+              <lb ed="#A" n="10"/>quemlibet prophetam venerabantur: tum etiam
+              <lb ed="#A" n="11"/>quia euidentius &amp; vberius de Christo scripturae
+              te<lb ed="#A" n="12" break="no"/>stificabantur quam Ioannes, qui personam quidem
+              <lb ed="#A" n="13"/>designauit, sed notas &amp; argumenta quibus persona
+              <lb ed="#A" n="14"/>illa cognosceretur, non ita docuit vt scriptura. Ec
+              <lb ed="#A" n="15"/>clesiae autem testimonium de scripturis ideo ipsa
+              <lb ed="#A" n="16"/>rum scripturarum testimonio minus non erit, quia
+              <lb ed="#A" n="17"/>ad ipsas quoque scripturas; sicut ad omnem aliam
+              <lb ed="#A" n="18"/>veritatem sacram testificandam, Ecclesia a Christo
+              <lb ed="#A" n="19"/>in mundum missa est; quum Ioannes non nisi vt de
+              <lb ed="#A" n="20"/>Christi persona testificaretur, &amp; ad eum
+              recipien<lb ed="#A" n="21" break="no"/>dum viam praepararet; missus fuerit Rursum &amp;
+              <lb ed="#A" n="22"/>ideo minus non erit, quia nullo modo nobilius
+              ali<lb ed="#A" n="23" break="no"/>quid est scriptura quam Ecclesia: quum haec vox
+              <lb ed="#A" n="24"/>Dei sit, Spiritu sancto animata, &amp; infallibiliter
+              in<lb ed="#A" n="25" break="no"/>stracta; illa verbum quidem Dei sit, non
+              simplici<lb ed="#A" n="26" break="no"/>ter quatenus est litera scripta, sed pie ac sane
+              intel<lb ed="#A" n="27" break="no"/>lectum, id est ab ipsa Dei Ecclesia explicatum.
+            </p>
+            <p xml:id="tstaed-a31u56-d1e480">
+              Io<lb ed="#A" n="28" break="no"/>annis ergo testimonium minus esse potuit testimo.
+              <lb ed="#A" n="29"/>nio scripturarum, quia circa illas approbandas vel
+              <lb ed="#A" n="30"/>exponendas, nullam ille authoritatem habuit, nec
+              <lb ed="#A" n="31"/>ad hoc missus erit. Ecclesiae testimonium
+              scriptura<lb ed="#A" n="32" break="no"/>rum testimonio non est necesse minus esse, quia
+              <lb ed="#A" n="33"/>circa ipsas scripturas testificandi potestatem
+              Ec<lb ed="#A" n="34" break="no"/>clesia habet, quod tute ipse non negas. sed in hac
+              <lb ed="#A" n="35"/>disputatione saepius confessus es.
+            </p>
+            <p xml:id="tstaed-a31u56-d1e500">
+              Postremo
+              respon<pb ed="#A" n="614"/><lb ed="#A" n="1" break="no"/>deo Christum ibi non docere scripturae testimonium
+              <lb ed="#A" n="2"/>majus esse autcertius testimonio soannis; quia hoc
+              <lb ed="#A" n="3"/>testimonium non accumulauit vt ostenderet se
+              ha<lb ed="#A" n="4" break="no"/>bere majus testimonium testimonio Ioannis. Hoc
+              <lb ed="#A" n="5"/>enim iam ostenderat prius in testimonio paterno
+              <lb ed="#A" n="6"/>per opera de quo dixit. Ego malus testimonium habae.
+              <lb ed="#A" n="7"/>&amp;c. Non dicit, maiora. Sed hoc testimonium
+              scri<lb ed="#A" n="8" break="no"/>pturarum adiecit magis ex opinione Iudaeorum,
+              <lb ed="#A" n="9"/>quam ex re ipsa. Ait enim. Vos sicrutamini scriptura.
+              <lb ed="#A" n="10"/>(Indicatiuum enim id verbum est, non imperatiua,
+              <lb ed="#A" n="11"/>vt Cyrillus lib. 3. c. 4. in loan. notauit) qui a putatis in
+              <lb ed="#A" n="12"/>ipsis vitam habere. Et sane illae sunt quae testimonim
+              per<lb ed="#A" n="13" break="no"/>hubent de me, sed vos frustra illas scrutami ni, quia non
+              <lb ed="#A" n="14"/>vultis venire ad me. Haec enim verba manifeste
+              osten<lb ed="#A" n="15" break="no"/>dunt, eos de facto scrutatos esse scripturas, sed
+              pro<lb ed="#A" n="16" break="no"/>pter malitiam illis nolle credere, vt in illis Christum
+              <lb ed="#A" n="17"/>agnoscerent. Sic iste locus Iudaeorum malitiam
+              cir<lb ed="#A" n="18" break="no"/>ca scripturarum lectionem, non illarum
+              testimo<lb ed="#A" n="19" break="no"/>nium majus esse Ioannis testimonio probat: nec
+              <lb ed="#A" n="20"/>hoc scripturarum testimonium, testimonio
+              pater<lb ed="#A" n="21" break="no"/>no &amp; operum Christus accumulat, vt eius in se
+              ex<lb ed="#A" n="22" break="no"/>cellentiam doceat, sed &amp; Iudaeorum peruersitatem
+              <lb ed="#A" n="23"/>demonstret, qui vt opera Christi &amp; patris vocem, sic
+              <lb ed="#A" n="24"/>ipsarum quoque scripturarum testimonium respuc
+              <lb ed="#A" n="25"/>bant, non volentes ad Christum venire. Atque hoc
+              <lb ed="#A" n="26"/>de prima tua probatione, quae quam nihil conra
+              <lb ed="#A" n="27"/>Ecclesiae authoritatem in approbandis scripturis
+              <lb ed="#A" n="28"/>faciat, satis iam ostensum est.
+            </p>
+            <p xml:id="tstaed-a31u56-d1e564">
+              <lb ed="#A" n="29"/><milestone ed="#A" unit="p" rend="indent"/> Altera tua probatio adhuc minus probat.
+              Ta<lb ed="#A" n="30" break="no"/>metsi enim probare posses scriptum Dei verbum,
+              <lb ed="#A" n="31"/>certius esse Ecclesiae iudicio ac testimonio,
+              nonta<lb ed="#A" n="32" break="no"/>men inde conficeres falsum vel absurdum esse, quod
+              <lb ed="#A" n="33"/>per Ecclesiae iudicium &amp; testimonium scriptum Dei
+              <lb ed="#A" n="34"/>verbum authoritatem apud nos obtineret, sicuti in
+              <lb ed="#A" n="35"/>ptioris tuae probationis examine diximus. Nunc
+              <pb ed="#A" n="615"/>
+              <lb ed="#A" n="1"/>autem locus quem vrges, &amp; verba D. Petri quae
+              pre<lb ed="#A" n="2" break="no"/>mis, nihil huiusmodi probant. Non probant inquam
+              <lb ed="#A" n="3"/>certius esse scripti verbi iudicium, quam Ecclesiae.
+              <lb ed="#A" n="4"/>Quod enim D. Petrus dicit propheticum sermonem
+              <lb ed="#A" n="5"/><foreign xml:lang="grc">βιβαίoτιρον</foreign> firmiorem esse, reuelatione illaquam in monte
+              <lb ed="#A" n="6"/>Thabor praesente Christo accepit, non ideo dicit
+              <lb ed="#A" n="7"/>quod propheticus sermo, id est. veteres prophetiae
+              <lb ed="#A" n="8"/>de Christo; fuerint aut veriores aut clariores, aut
+              <lb ed="#A" n="9"/>maioris authoritatis, quam fuit illa reuelatio in
+              <lb ed="#A" n="10"/>monte facta (quid enim aut verius Dei patris voce,
+              <lb ed="#A" n="11"/>Ipsum audite, aut clarius illa nobilissima
+              transfigura<lb ed="#A" n="12" break="no"/>tione, aut maioris authoritatis quam Dei vox
+              <lb ed="#A" n="13"/>coelo loquentis esse potuit?) sed ideo hoc dicit, quia
+              <lb ed="#A" n="14"/>prophericus sermo firmior, id est, magis firmatus
+              <lb ed="#A" n="15"/>magis receptus ac roboratus erat in mentibus
+              ho<lb ed="#A" n="16" break="no"/>minum, iam tot antea seculis in summa
+              authorita<lb ed="#A" n="17" break="no"/>te habirus, quam adhuc esse potuit illa reuelatio
+              <lb ed="#A" n="18"/>nouiter accepta. Nam &amp; hac de causa tum Petrus
+              <lb ed="#A" n="19"/>in primis suis concionibus, tum Paulus in suis
+              epi<lb ed="#A" n="20" break="no"/>stolis, veteris scripturae prophetias &amp; sententias
+              fre<lb ed="#A" n="21" break="no"/>quenter proferunt: Christi verba in Euangelijs
+              com<lb ed="#A" n="22" break="no"/>prehensa nunquam proferunt: non quia illa vetera
+              <lb ed="#A" n="23"/>aut veriora, aut clariora, aut maioris authoritatis
+              <lb ed="#A" n="24"/>essent, sed quia firmiora, firmius &amp; altius eorum
+              <lb ed="#A" n="25"/>mentibus impressa quibus loquebantur. Sic &amp;
+              mi<lb ed="#A" n="26" break="no"/>racula per Apostolos ac primos praedicatores facta,
+              <lb ed="#A" n="27"/>firmiora erant ad persuadendum media, quam ipsa
+              nu<lb ed="#A" n="28" break="no"/>da doctrina, iuxta illud D. Marci Domino cooperante
+              <lb ed="#A" n="29"/>&amp; sermonem confirmante <foreign xml:lang="grc">Biβaërτοoς</foreign> se quentibus signis.
+              <lb ed="#A" n="30"/>Eodam verbo Mareus vtitur cuius coniugato hic
+              <lb ed="#A" n="31"/>Petrus.
+            </p>
+            <p xml:id="tstaed-a31u56-d1e657">
+              Deinde firmiorem propheticum sermonem
+              <lb ed="#A" n="32"/>Petrus dicic, non quia simpliciter firmior erat
+              ser<lb ed="#A" n="33" break="no"/>mone Apostolorum (qui haud dubie firmissimus
+              <lb ed="#A" n="34"/>in se etat) sed quia ipsis Iudaeis quos Petrus
+              alloqui<lb ed="#A" n="35" break="no"/>atur, firmiorerat. An vero vt hic Ecclesae iudicium,
+              <pb ed="#A" n="616"/>
+              <lb ed="#A" n="1"/>sic etiam Apostolorum praedicationem &amp; doctrini
+              <lb ed="#A" n="2"/>ab ipso Christo acceptam, prophetico sermone
+              in<lb ed="#A" n="3" break="no"/>feriorem esse dices? Hoc quidem recte dici non
+              po<lb ed="#A" n="4" break="no"/>test, quum diserte Paulus Apostolos prophetis
+              an<lb ed="#A" n="5" break="no"/>teponat, dicens nos superadificatos esse super
+              funda<lb ed="#A" n="6" break="no"/>menta Apostolorum &amp; prophetarum, id est, veterum
+              pro<lb ed="#A" n="7" break="no"/>phetarum, vt tu in sequentibus fortissime sustines.
+              <lb ed="#A" n="8"/>Nec quisquam dubitate potest saltem parem fuisse
+              <lb ed="#A" n="9"/>Apostolicae praedicationis ac prophetici sermonis
+              <lb ed="#A" n="10"/>certitudinem, veritatem, ac firmitatem: nisi
+              veli<lb ed="#A" n="11" break="no"/>mus cum impio Arrio aut Eunomio Christum
+              e<lb ed="#A" n="12" break="no"/>iusque doctrinam Deo Patre minorem facere, aut
+              <lb ed="#A" n="13"/>id cogitare, quod per ora Apostolorum Deus aeque
+              <lb ed="#A" n="14"/>locutus non fuerit quam per ora prophetarum.
+              Di<lb ed="#A" n="15" break="no"/>cit ergo Petrus propheticum sermonem illa
+              reue<lb ed="#A" n="16" break="no"/>latione suaque de ea testificatione firmiorem esse,
+              <lb ed="#A" n="17"/>non quia simpliciter firmior erat, sed quia quoad
+              il<lb ed="#A" n="18" break="no"/>los firmior videbatur. Maxime quia prophetarum
+              <lb ed="#A" n="19"/>scripta iam in omnium manibus versabantur, visio
+              <lb ed="#A" n="20"/>illa atque reuelatio quam Petrus proferebat, in
+              se<lb ed="#A" n="21" break="no"/>creto facta fuerat, tribus tantummodo praesentibus
+              <lb ed="#A" n="22"/>quorum ipse vnus erat: ideoque suum ea de re
+              testi<lb ed="#A" n="23" break="no"/>monium extenuare potius modeste voluit, quam
+              <lb ed="#A" n="24"/>importune vrgere aut amplificare.
+            </p>
+            <p xml:id="tstaed-a31u56-d1e723">
+              <lb ed="#A" n="25"/><milestone ed="#A" unit="p" rend="indent"/> Quod igitur ex hoc loco probare contendis,
+              <lb ed="#A" n="26"/>scriptum Dei verbum ipsa diuina reuelatione, &amp;
+              <lb ed="#A" n="27"/>coelesti voce, &amp; multo magis Ecclesiae iudicio ac
+              <lb ed="#A" n="28"/>testimonio certius ac firmius esse, dupliciter
+              fal<lb ed="#A" n="29" break="no"/>sum est.
+            </p>
+            <p xml:id="tstaed-a31u56-d1e737">
+              Primum quia ille locus nullam maiorem
+              <lb ed="#A" n="30"/>certitudinem aut claritatem aut veritatem in vno
+              <lb ed="#A" n="31"/>quam in altero docet, sed solum firmitatem
+              re<lb ed="#A" n="32" break="no"/>spectu quorundam, vt iam ostensum est.
+              Secun<lb ed="#A" n="33" break="no"/>do tametsi reuelatione aliqua particulari (qualis
+              <lb ed="#A" n="34"/>ista erat quam hic D. Petrus commemorat)
+              scrip<lb ed="#A" n="35" break="no"/>tura quoad nos magis haud dubie firma ac
+              rece<pb ed="#A" n="617"/><lb ed="#A" n="1" break="no"/>pia sit, non tamen sequitur, vt multa magis Eccle.
+              <lb ed="#A" n="2"/>siaeiudicio ac testimonio eadem firmipr sit, sicuti
+              <lb ed="#A" n="3"/>tu ineptissime concludis. Ecclesiae enim iudicium
+              <lb ed="#A" n="4"/>ac testimonium, non est reuelatio diuina
+              particu<lb ed="#A" n="5" break="no"/>laris, aut vox de coelo extra ordinem, &amp; coram
+              pau<lb ed="#A" n="6" break="no"/>cis delapsa, sed est iudicium ac testimonium
+              ma<lb ed="#A" n="7" break="no"/>xime publicum, ordinarium, notissimum, ideoc
+              <lb ed="#A" n="8"/>firmissimum, id est, receptissimum: adeo sane
+              fir<lb ed="#A" n="9" break="no"/>mum, vt sit totius veritatis reuelatae firmamentum,
+              <lb ed="#A" n="10"/>ut Paulus scripsit. Quare &amp; totum hoc tuum
+              ar<lb ed="#A" n="11" break="no"/>gumentum a fundamentis coruit. Videamus
+              se<lb ed="#A" n="12" break="no"/>quentia.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

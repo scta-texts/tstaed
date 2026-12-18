@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Emblemata</title>
+        <author ref="#per-aufuoz">Thomas Stapleton</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Emblemata</title>
+          <date when="2026-12-18">Dec 18, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="A" n="cod-mi9u8x">Antwerp, 1592</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-18" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#A" n="25"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="tstaed-a22b49"><!-- embl -->
+        <head xml:id="tstaed-a22b49-Hd1e99">Emblemata</head>
+        <head xml:id="tstaed-a22b49-Hd1e101" type="question-title">Guilielmi Whitakeri emblemata in hac una disputationis suae quaestione tertia contra Ecclesiae auctoritatem in Sacris Scripturis approbandis</head>
+        <p xml:id="tstaed-a22b49-d1e104">
+          <pb ed="#A" n="25"/>
+          <lb ed="#A" n="1"/>GVILIELMI
+          VVHI<lb ed="#A" n="2" break="no"/>TAKERI EMBLEMATA IN
+          <lb ed="#A" n="3"/>HAC VNA DISPVTATIONIS SVAE
+          <lb ed="#A" n="4"/>Quaestione tertia, contra Ecclesiae Authoritatem
+          <lb ed="#A" n="5"/>in S. Scripturis approbandis.
+        </p>
+        <p xml:id="tstaed-a22b49-d1e120">
+          <lb ed="#A" n="6"/>IGNORANTIA Doctoris indocti, libr. 1. cap. 1. sect. 2.
+          <lb ed="#A" n="7"/>cap. 2. sect. 4. cap. 4. ad sect. 2. cap. 8. ad sect. 1. cap. 9. sect. 13.
+          <lb ed="#A" n="8"/>cap. 13. sect. 5. cap. 14. sect. 7. lib. 2. capit. 1. sect. 4. &amp; 6. capit. 6.
+          <lb ed="#A" n="9"/>sect. 2. cap. 10. sect. 2, &amp; 9. lib. 3. cap. 4. sect. 1. &amp; 2. cap. 5. sect. 1.
+          <lb ed="#A" n="10"/>cap. 12. sect. 12. cap. 14. sect. 4. &amp; 5. cap. 17. sect. 5.
+        </p>
+        <p xml:id="tstaed-a22b49-d1e133">
+          <lb ed="#A" n="11"/><milestone ed="#A" unit="p" rend="indent"/> Stupiditas varia, lib. I. cap. 7. sect. 6. lib. 2. cap. 1. sect. 3. cap
+          <lb ed="#A" n="12"/>7. sect. 8. c. 10. sect. 12 &amp; 11. lib. 3. c. 1. sect. 7. c. 2. fect. 1. c. 3. c.
+          <lb ed="#A" n="13"/>14. sect. 5. capit. 15. sect. 14. cap. 16. sect. 7. cap. 19. sect. 11
+        </p>
+        <p xml:id="tstaed-a22b49-d1e144">
+          <lb ed="#A" n="14"/><milestone ed="#A" unit="p" rend="indent"/> Contradictiones manifestae, lib. 1. cap. 1. sect. 3. &amp; 9. cap. 9.
+          <lb ed="#A" n="15"/>sect. 8. lib. 2. cap. 4. sect. 4. &amp; 9, cap. 5. ad sect. 5. capit. 8. sect. 13.
+          <lb ed="#A" n="16"/>cap. 9. sect. 4. lib. 3. cap. 12. sect 7. &amp; ad sect. S, cap. 14. sect. 3. 8.
+          <lb ed="#A" n="17"/>4, cap. 16 sect. 13.
+        </p>
+        <p xml:id="tstaed-a22b49-d1e156">
+          <lb ed="#A" n="18"/><milestone ed="#A" unit="p" rend="indent"/> Inepte &amp; ridicule falsa, lib. 2. cap. 1. sect. 10. &amp; 11. e4. sect
+          <lb ed="#A" n="19"/>5. &amp; 7. &amp; 10. c. 5. sect. 2. &amp; 4. &amp; 7. &amp; 8. &amp; 12. &amp; 13. c. 6. sect. 3.
+          <lb ed="#A" n="20"/>c 7. sect. 8. cap. 9. sect. 3. ad sect. 4. &amp; 15. capit. 10. sect. 13. lib. 3.
+          <lb ed="#A" n="21"/>c.I. sect. 6. cap. 8. cap. 10. sect. I. c. 13. sect. 1. cap. 14. sect. 2. c. 15.
+          <lb ed="#A" n="22"/>sect. 3. cap. 16. sect9
+        </p>
+        <p xml:id="tstaed-a22b49-d1e170">
+          <lb ed="#A" n="23"/><milestone ed="#A" unit="p" rend="indent"/> Mendacia mera. lib. 1. c. 2. sect. 3. &amp; 5. &amp; 6. c. 6. sect 3. cap. 7
+          <lb ed="#A" n="24"/>sect. 1. c. 9. sect. 2. &amp; 12. c. 12. sect. 1. &amp; 3. c. 13. sect. 4. &amp; 9. c. 14
+          <lb ed="#A" n="25"/>sect. 1. &amp; 6. &amp; 9. &amp; 11. &amp; 12. &amp; 13. lib. 2. c. 1. sect. 9. c. 2. sect 2
+          <lb ed="#A" n="26"/>c. 3. sect 1. &amp; 2. &amp; 3. &amp; 5. c4. sect. 1. &amp; 3. Tria pariter, &amp; sect. 6
+          <lb ed="#A" n="27"/>&amp; 7. &amp; 8. &amp; 10. &amp; 14. c. 5. sect. 1&amp; 8. &amp; 10. cap. 6. sect. 2. cap. 7
+          <lb ed="#A" n="28"/>sct 1. &amp; 2. &amp; 4. &amp; 8. c. 8. sect. 1. &amp; 4. &amp; 9. c. 9. sect. 2. &amp; 5. &amp; 9
+          <lb ed="#A" n="29"/>&amp; 12. &amp; 13. &amp;. 14. &amp; 15. bis. cap. 20. sect. 1. &amp; 3. &amp; 9. &amp; 12. &amp;
+          <lb ed="#A" n="30"/>15. c. 11. sect. 4. ter. &amp; sect. 5. &amp; 7. lib. 3. c. 1. sect. 1. cap. 3. cap. 7
+          <lb ed="#A" n="31"/>sct 2. &amp; 5. cap. 12. sect. 2. &amp; 3. &amp; 6. &amp; 8. &amp; 13. cap. 13. sect. 1. 8
+          <lb ed="#A" n="32"/>46 14. sect. 1. &amp; 5. &amp; 3. &amp; 9. &amp; 12. cap. 15. sect. 8. &amp; 10. &amp; 14
+          <lb ed="#A" n="33"/>&amp; 15, cap. 16. sect. 7. &amp; 8. c. 17. ad sect. 2. &amp; 3. cap. 18. bis. c. 15
+          <lb ed="#A" n="34"/>set 1. &amp; 12. &amp; 13.
+        </p>
+        <p xml:id="tstaed-a22b49-d1e200">
+          <lb ed="#A" n="35"/><milestone ed="#A" unit="p" rend="indent"/> Absurde dicta, lib. 1. c. 1. sect. 10. c. 2. sect. 4. &amp; 5. cap. 5. cap
+          <lb ed="#A" n="36"/>8. ad ect 1. &amp; sect. 2. cap. 9. sect. 9. cap. 10. sect. 8. cap. 11. sect. 4
+          <lb ed="#A" n="37"/>&amp; 5. cip. 12. sect. 2. sex simul. cap. 13. sect. 8. cap. 14. ad sect 6. S
+          <lb ed="#A" n="38"/>ad sect. 10. lib. 2. cap. 3. sect. 4. cap. 4. sect. 4. &amp; 17. cap. 6. sect. 2
+          <lb ed="#A" n="39"/>&amp; 3. quats, cap 7. sect. 8. &amp; 16. lib. 3. cap. 1. sect. 6 &amp; 7. capit. 2
+          <lb ed="#A" n="40"/>sect. 1. cap. 4. sect. 6. cap. 5. sect. 1. cap. 8, cap. 15. sect. 5. &amp; 18.c
+          <lb ed="#A" n="41"/>l6 sectc. 12. &amp; 13.
+        </p>
+        <p xml:id="tstaed-a22b49-d1e219">
+          <pb ed="#A" n="26"/>
+          <lb ed="#A" n="1"/><milestone ed="#A" unit="p" rend="indent"/> Impudenter dicta, lib. I. c. 1. sect. 12. c. 2. sect. §. c. 10 ad sect.
+          <lb ed="#A" n="2"/>4. lib. 2. c. 19 sect. 6. c. 11. sect. 4 libr. 3. 6 7. sect. 3. c. 12. sect. 16
+          <lb ed="#A" n="3"/>c. 14. sect. 3. c. 15. sect. 9. &amp; 11.c. 17. sect. 9.
+        </p>
+        <p xml:id="tstaed-a22b49-d1e231">
+          <lb ed="#A" n="4"/><milestone ed="#A" unit="p" rend="indent"/> Paralogismi, seu argumenta putida, &amp; collectiones vitiosa
+          <lb ed="#A" n="5"/>lib. I. c. I. sect. 11. c. 8. iect. 3. c. 9. sect. 7. cap. 10. sect. 6. &amp; 7. cap.
+          <lb ed="#A" n="6"/>13. sect 6. &amp; 8. &amp; 10. c. 14. sect. 9. &amp; 10. lib. 2. c. 1. sect. 6. &amp; 9. c
+          <lb ed="#A" n="7"/>4. sect. 3. &amp; 16. &amp; 18, &amp; 23. cap. 6 sect. 3. cap. 10 sect. 8. &amp; 9. 8
+          <lb ed="#A" n="8"/>15. c. 11. sect. 8. lib. 3. c. 1. sect. 1. &amp; 4. c. 5. sect. 1. &amp; 2. c6. cap. 7.
+          <lb ed="#A" n="9"/>sect. 1. &amp; 4. c. 8. c. 10. sect. 2. c. 12. sect. 11. cap. 15. sect. 6. &amp; 7. &amp;
+          <lb ed="#A" n="10"/>12. c. 16. sect. 11
+        </p>
+        <p xml:id="tstaed-a22b49-d1e251">
+          <lb ed="#A" n="11"/><milestone ed="#A" unit="p" rend="indent"/> Conclusiones confictae vt refutandi materiam haberet
+          <lb ed="#A" n="12"/>lib. I. c. 8 sect. 6. &amp; 7. c. 9. sect. 1. &amp; 3. lib. 2. cap. I. sect. 1. &amp; §. .
+          <lb ed="#A" n="13"/>10. sect. 1. &amp; 7
+        </p>
+        <p xml:id="tstaed-a22b49-d1e261">
+          <lb ed="#A" n="14"/><milestone ed="#A" unit="p" rend="indent"/> Sui ipsius refutatio frequens: vt qui nescit neque quae lo
+          <lb ed="#A" n="15"/>quitur, neque de quibus affirmat. lib. 1. c. 1. sect. 3. c. 7. ad sect
+          <lb ed="#A" n="16"/>3. &amp; 8. &amp; 9. c. 14. sect. 5. lib. 2. c. 1. sect. 2. &amp; 3. c. 3. ad sect. 4. c. 4
+          <lb ed="#A" n="17"/>sect. 9. &amp; 14. c. 5. sect. 5. c. 6. sect. 3. bis, cap. 8. sect. 5. &amp; 6. &amp; 7. &amp;
+          <lb ed="#A" n="18"/>15. &amp; 18. c. 9. sect. 3. &amp; 4. &amp; 7. &amp; 16. cap. 19. sect. 2. &amp; 5. &amp; 14
+          <lb ed="#A" n="19"/>cap. 11. sect. 8. lib. 3. cap. 8. cap. 12. sect. 4. &amp; 6. &amp; 18. c. 15. fect
+          <lb ed="#A" n="20"/>17. c. 16. sect. 3.
+        </p>
+        <p xml:id="tstaed-a22b49-d1e280">
+          <lb ed="#A" n="21"/><milestone ed="#A" unit="p" rend="indent"/> Effugium perpetuum vt argumentum quod soluere non
+          <lb ed="#A" n="22"/>potest, eludat. lib. 4. c. 4. sect. 2. c. 13. sect. 2. &amp; 13. lib. 2. capit. 3
+          <lb ed="#A" n="23"/>sect. 4. c. 4. sect. 4. &amp; 13. c. 5. sect. 3. &amp; 6. &amp; ad 8. sect. &amp; sect. 10
+          <lb ed="#A" n="24"/>&amp; 11. &amp; 12. c. 8. sect. 10. &amp; 18. cap. 9. sect. 1. &amp; 4. &amp; 7. &amp; 11. &amp;
+          <lb ed="#A" n="25"/>14. &amp; 15. lib. 3. c. 12. sect. ). &amp; 17
+        </p>
+        <p xml:id="tstaed-a22b49-d1e294">
+          <lb ed="#A" n="26"/><milestone ed="#A" unit="p" rend="indent"/> Responsiones prorsus impertinentes, quia quod ad rem
+          <lb ed="#A" n="27"/>responderet, nihil habuit. lib. 1. cap. 7. sect. 3. &amp; 4. c. 9. sect. 11
+          <lb ed="#A" n="28"/>c. 10. sect. 2. &amp; 5. c. 12. sect. 4. c. 14. sect. 3. &amp; 6. &amp; 8. lib. 2. cap. 1.
+          <lb ed="#A" n="29"/>sect. 2. c. 4. sect. 12. &amp; 16. c. 8. scc. 4. &amp; 7. &amp; 9. &amp; 11. &amp; 12. &amp; 16.
+          <lb ed="#A" n="30"/>&amp; 18c. 10. sect. 10 &amp; 12. lib. 3c. sect. 3. cap. 6. c. 12. sect. s. c. 13.
+          <lb ed="#A" n="31"/>sect. 2. c. 17. sect. 5. c. 19 sect
+        </p>
+        <p xml:id="tstaed-a22b49-d1e311">
+          <lb ed="#A" n="32"/><milestone ed="#A" unit="p" rend="indent"/> Ignaui &amp; imbellis aduersarij argumenta dissimulantis o
+          <lb ed="#A" n="33"/>praetermittentis ea quae impugnare debebat. lib. 1. capit. 2. ac
+          <lb ed="#A" n="34"/>sect. 5. &amp; 11. c. 9. ad sect. 4. &amp; 6. lib. 2. c. 1. sect. 3. c. 5. ad sect. 1. 8
+          <lb ed="#A" n="35"/>ad 8. c. 11. sect. 1. lib. 3. c. 12. ad sect. 1. c. 15. ad sect. 2. &amp; 6, cap
+          <lb ed="#A" n="36"/>16. sect. 1. c. 17. sect. 1. &amp; 7.
+        </p>
+        <p xml:id="tstaed-a22b49-d1e325">
+          <lb ed="#A" n="37"/><milestone ed="#A" unit="p" rend="indent"/> Perfidiae exempla in mutilando &amp; deprauando Authore
+          <lb ed="#A" n="38"/>quos allegat, atque ipsas adeo S. Scripturas. lib. I. c. 2. ad sect
+          <lb ed="#A" n="39"/>6. c. 6. ad sect. 1. c. 9. ad sect. 3. c. 13. sect. 1. libr. 2. c. 2. sect. 17. c
+          <lb ed="#A" n="40"/>7. sect. 6. &amp; 7. c. 8. sect. 4. &amp; 8. &amp; 17. c. 9 sect. 5. &amp; 13. lib. 3. c. 7.
+          <lb ed="#A" n="41"/>sect. 5. 3. 11. sect. 1. &amp; 2.c. 12. sect. 9. c. 19. sct. 4. &amp; 5.
+          <pb ed="#A" n="27"/>
+          <lb ed="#A" n="1"/>WHITAKERI ALIA
+          FACINO<lb ed="#A" n="2" break="no"/>ra, quae ad certas Emblematum species reduci
+          <lb ed="#A" n="3"/>non poterant.
+        </p>
+        <p xml:id="tstaed-a22b49-d1e349"><lb ed="#A" n="4"/>STVPOREM obijcit ipse stupidissimus, lib. 1. c. 7. sect. 6.
+          <lb ed="#A" n="5"/>Sophisma suum alteri imputat, lib. 1. cap. 8. sect. 1.
+          <lb ed="#A" n="6"/>Blasphemat contra Christi sapientiam lib. 1. cap. 2. sect. 6, cap.
+        </p>
+        <p xml:id="tstaed-a22b49-d1e357">
+          <lb ed="#A" n="7"/><milestone ed="#A" unit="p" rend="indent"/> 9. sect. 9. lib. 2. c. 4. sact. 4. lib. 3. c. 12. sect. 16. c. 11. sect 10
+          <lb ed="#A" n="8"/>Agit fatuum rusticum, lib. 1. c. 13. sect. 4.
+          <lb ed="#A" n="9"/>Eius fides Manichaea fides, lib. 1. capit. 13. ad section. 13. lib. 2
+        </p>
+        <p xml:id="tstaed-a22b49-d1e367">
+          <lb ed="#A" n="10"/>cap. 3. sect.4
+          <lb ed="#A" n="11"/>Obiectionem alienam proponit, solutionem dissimulat, libr.
+        </p>
+        <p xml:id="tstaed-a22b49-d1e374">
+          <lb ed="#A" n="12"/><milestone ed="#A" unit="p" rend="indent"/> 1. cap. 14. sect8
+          <lb ed="#A" n="13"/>Sophistice arguit, lib. 1. c. 14. ad sect. 9.
+          <lb ed="#A" n="14"/>Quouis tyrone Theologico ineptior, lib. 2. c. 1. ad sect. 1.
+          <lb ed="#A" n="15"/>Stupide quaerit quod ante oculos inuentum iacet, lib. 2. capit
+        </p>
+        <p xml:id="tstaed-a22b49-d1e386">
+          <lb ed="#A" n="16"/>1. sect. 3.
+          <lb ed="#A" n="17"/>Illud quaerit quod pro ipso nihil, contra illum multum facit.
+        </p>
+        <p xml:id="tstaed-a22b49-d1e393">
+          <lb ed="#A" n="18"/><milestone ed="#A" unit="p" rend="indent"/> ibidem.
+          <lb ed="#A" n="19"/>Eius ignorantia audar &amp; audacia mendax. Ibid
+          fect<lb ed="#A" n="20" break="no"/>Ridicule argumentatur, lib. 2. cap. s. sect. a, cap. 8 sect. 7. cap. 9
+        </p>
+        <p xml:id="tstaed-a22b49-d1e404">
+          <lb ed="#A" n="21"/>ad sect. 4
+          <lb ed="#A" n="22"/>S. Scripturam falsi arguit. lib. 2. c. 1. ad sect. 9.
+          <lb ed="#A" n="23"/>Probari perit quod luculenter probatum fuit. Ibid. sect. 11.
+          <lb ed="#A" n="24"/>Ridiculus accusator. Ibid. &amp; c. 5. sect. 8. c. 9. sect. 15.
+          <lb ed="#A" n="25"/>Eius mala fides. lib. 2. c. 1. ad sect. 11
+          <lb ed="#A" n="26"/>Posuit mendacium spem suam. lib. 2. c. 3. ad sect. 1. c. 8. sect. 17
+        </p>
+        <p xml:id="tstaed-a22b49-d1e420">
+          <lb ed="#A" n="27"/>c. 9. sect. 14. c. 10. sect. 1. &amp; 13. lib. 3. c. 14. sect. 12
+          <lb ed="#A" n="28"/>Thrasonem agit. lib. 2. c. 3. ad sect. 2. c. 5. sect. 4
+          <lb ed="#A" n="29"/>Voces haereticas profert. lib. 2c. sect. 4
+          <lb ed="#A" n="30"/>Veritatem quam impugnat confitetur. lib. 2. capit. 4. sect. 4 &amp;
+        </p>
+        <p xml:id="tstaed-a22b49-d1e431">
+          <lb ed="#A" n="31"/>9,. cap. 5. lect. 2. &amp; 5. cap. 8. sect. 18. cap. 9 sect. 4.lib. 3. capit.
+          <lb ed="#A" n="32"/>14 sect. 3.
+          <lb ed="#A" n="33"/>Eus hypocrisis lib. 2. c. 9. sect 2 &amp; 5. &amp; ad sect 6.
+          <lb ed="#A" n="34"/>Scam Scabiem alij affricat. lib. 2 C 4. sect. 7. lib. 3. c. 13. sect. 4
+        </p>
+        <p xml:id="tstaed-a22b49-d1e442">
+          <lb ed="#A" n="35"/>g. 14. sect. 8.
+          <lb ed="#A" n="36"/>Su argumentis se suosque condemnat. lib. 2. c. 6. sect 3 &amp; c.
+        </p>
+        <p xml:id="tstaed-a22b49-d1e449">
+          <lb ed="#A" n="37"/><milestone ed="#A" unit="p" rend="indent"/> 11 ad sect. 6.
+          <lb ed="#A" n="38"/>Non imelligit quod impugnat. lib. 2.c. 10. sect. 11.
+          <lb ed="#A" n="39"/>Argumento suo ipse respondet. lib. 2. c. 10. ad sect. 8.
+          <lb ed="#A" n="40"/>Augustinum non intelligit. lib. 2. c. 7. sect. 6. &amp; sect. 7. &amp;. ca. 8
+          <lb ed="#A" n="41"/>ad sect. 9. &amp; 11
+          <lb ed="#A" n="42"/>Bonus anticaluinista. lib. 2. c 8. sect. 1.
+          <pb ed="#A" n="28"/>
+          <lb ed="#A" n="1"/>Eius conclusio anathema dicit Paulo. lib. 2. c. 8. ad sect. 17.
+          <lb ed="#A" n="2"/>Suam vanitatem prodit. lib. 2. c. 9. sect. 7. &amp; 10. &amp; 16
+          <lb ed="#A" n="3"/>Eius disputatio disciplinam Ecclesiasticam &amp; pauli doctrinam
+        </p>
+        <p xml:id="tstaed-a22b49-d1e474">
+          <lb ed="#A" n="4"/>de firmamento Ecclesiae subuertit. lib. 3. c. 1. sect. 6. Iudai
+          <lb ed="#A" n="5"/>santibus &amp; omnibus haereticis contra concilia suffragatur
+          <lb ed="#A" n="6"/>Ibidem. sect. 7
+          <lb ed="#A" n="7"/>Christi in terris praedicationem omni authoritate spoliat, &amp;
+        </p>
+        <p xml:id="tstaed-a22b49-d1e486">
+          <lb ed="#A" n="8"/>propitiationem per eum factam euacuat. lib. eod. c. 2.
+          <lb ed="#A" n="9"/>Christo contradicit. lib. 3. c. 4. sect. 1.
+          <lb ed="#A" n="10"/>D. Petri verbis abutitur. lib. 3. c. 4. sect. 1
+          <lb ed="#A" n="11"/>In Pauli verbis bis peccat. Ibid. sect. 2
+          <lb ed="#A" n="12"/>In D. Lucae verbis bis peccat. Ibid. sect. 3
+          <lb ed="#A" n="13"/>Pauli verbis abutitur. Ibid. sect. 4. &amp; alijs Scripturis. sect. 5.
+          <lb ed="#A" n="14"/>Pelagianismum docet. lib. 3. c4. sect. 6
+          <lb ed="#A" n="15"/>Scripturas non intelligit. lib. 3. c. 5. sect. 1
+          <lb ed="#A" n="16"/>Pauli authoritatem petulanter &amp; ignoranter impugnat. lib
+        </p>
+        <p xml:id="tstaed-a22b49-d1e508">
+          <lb ed="#A" n="17"/>3. c. 7. sect. 4
+          <lb ed="#A" n="18"/>Docet absurdissime legi naturali nos credere lib. 3. c. 8
+          <lb ed="#A" n="19"/>Christi verbis foede abutitur. lib. 3. c. 11. sect.1
+          <lb ed="#A" n="20"/>Scripta Moysaica Christi verbis anteponit. Ibid. sect. 13.
+          <lb ed="#A" n="21"/>S. Scriptura nequiter abutitur. lib. I. c. 12. sect. 9
+          <lb ed="#A" n="22"/>Ciuilem potestatem non secus quam Ecclesiasticam subuer
+        </p>
+        <p xml:id="tstaed-a22b49-d1e524">
+          <lb ed="#A" n="23"/>tit. lib. 3. c. 13. sect. 5
+          <lb ed="#A" n="24"/>Quaestionis statum ignoranter immutat. lib. 3. c. 14. sect. 4.
+          <lb ed="#A" n="25"/>Suis verbis refutatur. Ibid
+          <lb ed="#A" n="26"/>Ab vna quaestione in alteram transit. Ibid
+          <lb ed="#A" n="27"/>Professor indignus propositiones suas non intelligit. Ibi. sect. 5.
+          <lb ed="#A" n="28"/>Scripturas citat quae contra seipsum militant. Ibid
+          <lb ed="#A" n="29"/>Aperte id dicit quod dicere se negat. Ibid. sect 9.
+          <lb ed="#A" n="30"/>Scripturae verba inuertit. lib. 3. c. 15. sect. 1.
+          <lb ed="#A" n="31"/>Similibus a seipso prolatis refutatur. lib. 3. c. 16. sect. 17
+          <lb ed="#A" n="32"/>Seipsum haereticum confitetur. lib. 3. c. 17. sect. 6
+          <lb ed="#A" n="33"/>S. Scripturae authoritati derogat. lib. 3. c. 17. sect. 9
+          <lb ed="#A" n="34"/>D. Ambrosij verba alienissima glossa peruertit. lib. 3. cap. 15.
+        </p>
+        <p xml:id="tstaed-a22b49-d1e553">
+          <lb ed="#A" n="35"/><milestone ed="#A" unit="p" rend="indent"/> sect. 5.
+          <lb ed="#A" n="36"/>Barbarus scriptor. lib. 3. c. 19. sect. 13.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 3, Caput 9</title>
+        <author ref="#per-aufuoz">Thomas Stapleton</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 3, Caput 9</title>
+          <date when="2026-12-18">Dec 18, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="A" n="cod-mi9u8x">Antwerp, 1592</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-18" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#A" n="639"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="tstaed-a369g5"><!-- l3c9 -->
+        <head xml:id="tstaed-a369g5-Hd1e99">Caput 9</head>
+        <head xml:id="tstaed-a369g5-Hd1e101" type="question-title">Responsio ad nonum argumentum</head>
+        <p xml:id="tstaed-a369g5-d1e104">
+          <pb ed="#A" n="639"/>
+          <lb ed="#A" n="1"/>RESPONSIO AD
+          <lb ed="#A" n="2"/>ARGVMENTVM NONVM.
+          <lb ed="#A" n="3"/>CAPVT. IX.
+        </p>
+        <div xml:id="tstaed-a369g5-Dd1e115">
+          <head xml:id="tstaed-a369g5-Hd1e117">Sectio 1</head>
+          <div xml:id="tstaed-a369g5-Dd1e119">
+            <head xml:id="tstaed-a369g5-Hd1e121">Whitakerus</head>
+            <p xml:id="tstaed-a369g5-d1e123">
+              <lb ed="#A" n="4"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a369g5-d1e128">
+              <lb ed="#A" n="5"/><milestone ed="#A" unit="p" rend="indent"/> NONVM nostrum argumentum ex 1.
+              Ioan<lb ed="#A" n="6" break="no"/>nis 5. 6. sumitur, vbi haec verba
+              reperiun<lb ed="#A" n="7" break="no"/>tur. <foreign xml:lang="grc">τὸ πνεῦμά ἐστι τὸ μαρτυροῦν ὅτι τὸ πνεῦμά ἐστιν ἡ ἀλήθεια</foreign>.
+              <lb ed="#A" n="8"/>Spiritus est qui testatur spiritum esse veritatem,
+              <lb ed="#A" n="9"/>hoc est, metonymice, doctrinam a spiritu traditam
+              <lb ed="#A" n="10"/>esse veram. Vetus interpres paulo aliter. Spiritus est
+              <lb ed="#A" n="11"/>qui testatur quoniam Christus est veritas. Sed
+              eo<lb ed="#A" n="12" break="no"/>dem plane tecidit. Sensus enim manifestus est,
+              spi<lb ed="#A" n="13" break="no"/>ritum esse qui testetur de spiritum, haec est coelesti
+              do<lb ed="#A" n="14" break="no"/>ctrina cuius magister est, &amp; de Christo. Vbi
+              spiri<lb ed="#A" n="15" break="no"/>tus testimonium in doctrina confirmanda
+              stabi<lb ed="#A" n="16" break="no"/>litur.
+            </p>
+          </div>
+          <div xml:id="tstaed-a369g5-Dd1e162">
+            <head xml:id="tstaed-a369g5-Hd1e164">Stapletonus</head>
+            <p xml:id="tstaed-a369g5-d1e166">
+              <lb ed="#A" n="17"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a369g5-d1e171">
+              <lb ed="#A" n="18"/><milestone ed="#A" unit="p" rend="indent"/> Hoc argumentum nihil ad thombum est.
+              Con<lb ed="#A" n="19" break="no"/>cludis spiritus testimonium in doctrina
+              confirman<lb ed="#A" n="20" break="no"/>manda ex his verbis D. Ioannis stabiliri. Vide nunc
+              <lb ed="#A" n="21"/>an aliquid contra Ecclesiae authoritatem in
+              consi<lb ed="#A" n="22" break="no"/>gnandis scripturis concludas. Quum Ecclesiae
+              au<lb ed="#A" n="23" break="no"/>thoritas consignat scripturas, spiritus quoque testi
+              <lb ed="#A" n="24"/>monium easdem consignat, quia quod Ecclesiae
+              te<lb ed="#A" n="25" break="no"/>stimonium foris docet, spiritus intus docet. Rur
+              <lb ed="#A" n="26"/>sum quum Ecclesiae authoritas scripturas consi
+              <lb ed="#A" n="27"/>gnat, ipsa Ecclesia a Spiritu S. edocta, &amp; a Spiritu S
+              <lb ed="#A" n="28"/>per Christum ad hoc in mundum missa, illud facit:
+              <lb ed="#A" n="29"/>ergo &amp; hac ratione Spiritus sancti testimonium per
+              <lb ed="#A" n="30"/>Ecclesiae testimonium non excluditur, sed
+              manife<lb ed="#A" n="31" break="no"/>ste includitur.
+            </p>
+            <p xml:id="tstaed-a369g5-d1e205">
+              Praeterea hic spiritus qui testatur
+              spi<pb ed="#A" n="640"/><lb ed="#A" n="1" break="no"/>ritum id est doctrinam spiritus, vel Christum id est
+              <lb ed="#A" n="2"/>doctrinam de Christo esse veritatem, loquitur per
+              <lb ed="#A" n="3"/>os &amp; vocem &amp; ministerium Ecclesiae, nisi forte
+              en<lb ed="#A" n="4" break="no"/>thusiasmos &amp; priuatos afflatus per spiritum hic
+              <lb ed="#A" n="5"/>intelligere velis. Ergo iterum contra Ecclesiae
+              testi<lb ed="#A" n="6" break="no"/>monium nihil conclusisti. Nunc vide an non
+              ali<lb ed="#A" n="7" break="no"/>quid contra te ipsum concluseris. Si enim spiritus
+              <lb ed="#A" n="8"/>testimonium in doctrina confirmanda necessarium,
+              <lb ed="#A" n="9"/>ex his D. Ioannis verbis ita velis concludere, vt id
+              <lb ed="#A" n="10"/>solum testimonium sufficere arbitreris, reliquaque
+              <lb ed="#A" n="11"/>vt superflua excludat, eodem argumento
+              scriptura<lb ed="#A" n="12" break="no"/>rum testimonium remouebis. Neque enim
+              scri<lb ed="#A" n="13" break="no"/>ptura spiritus ipse est, aut internum testimonium
+              <lb ed="#A" n="14"/>spiritus, quantamcunque in ea vim &amp; energiam
+              <lb ed="#A" n="15"/>ponas. Alioqui scripturarum codicem vide vt
+              sup<lb ed="#A" n="16" break="no"/>plex adores, quia Spiritus S. vbi ipsemet in persona
+              <lb ed="#A" n="17"/>est, vbique andorandus est. Qui autem intus corda
+              <lb ed="#A" n="18"/>mouet ad credendum, qui intus operatur vt
+              cre<lb ed="#A" n="19" break="no"/>damus &amp; bene operemur, ipsemet Spiritus S. est
+              <lb ed="#A" n="20"/>quem Christus suis precibus Ecclesiae suae
+              magi<lb ed="#A" n="21" break="no"/>strum esse impetrauit.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

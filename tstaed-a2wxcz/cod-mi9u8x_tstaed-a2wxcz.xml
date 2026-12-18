@@ -1,0 +1,837 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 3, Caput 1</title>
+        <author ref="#per-aufuoz">Thomas Stapleton</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 3, Caput 1</title>
+          <date when="2026-12-18">Dec 18, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="A" n="cod-mi9u8x">Antwerp, 1592</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-18" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#A" n="556"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="tstaed-a2wxcz"><!-- l3c1 -->
+        <head xml:id="tstaed-a2wxcz-Hd1e99">Caput 1</head>
+        <head xml:id="tstaed-a2wxcz-Hd1e101" type="question-title">Responsio ad primum argumentum</head>
+        <p xml:id="tstaed-a2wxcz-d1e104">
+          <pb ed="#A" n="556"/>
+          <lb ed="#A" n="1"/>RESPONSIO AD
+          <lb ed="#A" n="2"/>PRIMVM ARGVMENTVM.
+          <lb ed="#A" n="3"/>CAP. I.
+        </p>
+        <div xml:id="tstaed-a2wxcz-Dd1e115">
+          <head xml:id="tstaed-a2wxcz-Hd1e117">Sectio 1</head>
+          <div xml:id="tstaed-a2wxcz-Dd1e119">
+            <head xml:id="tstaed-a2wxcz-Hd1e121">Whitakerus</head>
+            <p xml:id="tstaed-a2wxcz-d1e123">
+              <lb ed="#A" n="4"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e128">
+              <lb ed="#A" n="5"/><milestone ed="#A" unit="p" rend="indent"/> PRIMVM vero argumentum nostrum in hunc
+              <lb ed="#A" n="6"/>modum sese habet. Si scriptura diuinam
+              au<lb ed="#A" n="7" break="no"/>thoritatem habuit ante publicum aliquod
+              Eccle<lb ed="#A" n="8" break="no"/>siae iudicium, tum ex se, * quoad nos authoritatem
+              <lb ed="#A" n="9"/>Canonicam habet, &amp; eius authoritas ab Ecclesia
+              <lb ed="#A" n="10"/>non pendet. Sed primum verum est: ergo &amp;
+              secun<lb ed="#A" n="11" break="no"/>dum. Maior propositio manifesta est. Minor vero
+              <lb ed="#A" n="12"/>quatuor rationibus confirmatur.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2wxcz-Dd1e150">
+            <head xml:id="tstaed-a2wxcz-Hd1e152">Stapletonus</head>
+            <p xml:id="tstaed-a2wxcz-d1e154">
+              <lb ed="#A" n="13"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e159">
+              <lb ed="#A" n="14"/><milestone ed="#A" unit="p" rend="indent"/> In hoc syllogismo tuo hypothetico, Maiorem
+              <lb ed="#A" n="15"/>propositionem per se manifestam asseris. Minorem
+              <lb ed="#A" n="16"/>quatuor te rationibus confirmaturum ais. In
+              vtro<lb ed="#A" n="17" break="no"/>que mentiris. Nam sola maior tua propositio est,
+              <lb ed="#A" n="18"/>quam in sequentibus probare contendis, quia illa
+              <lb ed="#A" n="19"/>sola probatione opus habebat, quum aperte falsa
+              <lb ed="#A" n="20"/>sit. Tametsi enim verum sit, quod scriptura diuinam
+              <lb ed="#A" n="21"/>authoritatem habet ante publicum aliquod Ecclesiae
+              <lb ed="#A" n="22"/>iudicium, non tamen inde sequitur; ergo quoad
+              <lb ed="#A" n="23"/>nos authoritatem Canonicam habet. Deinde hanc
+              <lb ed="#A" n="24"/>ipsam consequentiam hypotheticam, seu maiorem
+              <lb ed="#A" n="25"/>tuam propositionem non quatuor rationibus, sed
+              <lb ed="#A" n="26"/>vna tantum probare conatus es: quum reliquae
+              tre<lb ed="#A" n="27" break="no"/>probationes quas vocas, noua potius argumenta
+              <lb ed="#A" n="28"/>sint, quam huius tui argumenti aliqua probatio.
+              <lb ed="#A" n="29"/>Ita nec quid sit quod probare contendis satis
+              aduer<lb ed="#A" n="30" break="no"/>tis; vt minus mirum sit, im probationes ipsae penitus
+              <lb ed="#A" n="31"/>deiciant.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2wxcz-Dd1e204">
+          <head xml:id="tstaed-a2wxcz-Hd1e206">Sectio 2</head>
+          <div xml:id="tstaed-a2wxcz-Dd1e208">
+            <head xml:id="tstaed-a2wxcz-Hd1e210">Whitakerus</head>
+            <p xml:id="tstaed-a2wxcz-d1e212">
+              <pb ed="#A" n="557"/>
+              <lb ed="#A" n="1"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e219">
+              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> Prima. Ipsi Papistae fatentur Ecclesiam non
+              <lb ed="#A" n="3"/>facere scripturam authenticam sed tantum
+              de<lb ed="#A" n="4" break="no"/>clarare.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2wxcz-Dd1e230">
+            <head xml:id="tstaed-a2wxcz-Hd1e232">Stapletonus</head>
+            <p xml:id="tstaed-a2wxcz-d1e234">
+              <lb ed="#A" n="5"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e239">
+              <lb ed="#A" n="6"/><milestone ed="#A" unit="p" rend="indent"/> Quia er hac proposuione iota hae tua primi
+              <lb ed="#A" n="7"/>probatio dependet, eam storsim examinabo. Plane
+              <lb ed="#A" n="8"/>verborum ambiguitate teipsum &amp; lectorem fallis,
+              <lb ed="#A" n="9"/>Faremut sane nos scripturas, diuinam authoritatem
+              <lb ed="#A" n="10"/>habere ante publicum aliquod Ecclesiae iudicium,
+              <lb ed="#A" n="11"/>quia ex authore suo Spiritu S. habent, quod sint
+              di<lb ed="#A" n="12" break="no"/>uinae literae; fatemur quoque quod Ecclesia hanc
+              <lb ed="#A" n="13"/>illarum authoritatem diuinam non facit sed
+              decla<lb ed="#A" n="14" break="no"/>rat. Non tamen fatemur quod Ecclesia scripturam
+              <lb ed="#A" n="15"/>non facit authenticam sed tantum declaret. Imo
+              <lb ed="#A" n="16"/>asserimus per Ecclesiam fieri scripturam
+              authenti<lb ed="#A" n="17" break="no"/>cam, id est per Ecclesiam approbari scripturas,
+              vi<lb ed="#A" n="18" break="no"/>delicet quoad nos. Authenticum quum sit vox
+              grae<lb ed="#A" n="19" break="no"/>ca, a latinis vsurpatur, pro eo quod comprobatum
+              <lb ed="#A" n="20"/>est a pluribus quasi dicas, authoratum. Ludis ergo
+              <lb ed="#A" n="21"/>plane pueriliter in voce, Authentico.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e277">
+              Ais nos fateri
+              <lb ed="#A" n="22"/>quod scriptura per se sit authentica. At illud in mea
+              <lb ed="#A" n="23"/>disputatione non inuenies. Si alibi inuenisti,
+              au<lb ed="#A" n="24" break="no"/>thorem proferre debuisti. Scriptura est per se &amp; ex
+              <lb ed="#A" n="25"/>se, sacra, diuina, summaque authoritate digna; sed
+              <lb ed="#A" n="26"/>authentica id est publice comprobata &amp; vt sic
+              lo<lb ed="#A" n="27" break="no"/>quamur authorata non est nisi per Ecclesiam. An
+              <lb ed="#A" n="28"/>non hoc illud est quod toto lib. 9. quem frustra
+              im<lb ed="#A" n="29" break="no"/>pugnasti, confirmare studuimus? Et qua fronte
+              <lb ed="#A" n="30"/>nunc dicis, fateri nos contrarium? Hinc etiam ap
+              <lb ed="#A" n="31"/>paret quomodo in antecedente tua propositione
+              <lb ed="#A" n="32"/>quam maiorem vocas, in aequiuoco ludis: Illic
+              <lb ed="#A" n="33"/>enim dicis: Si scriptura diuinam authoritatem habui
+              <lb ed="#A" n="34"/>&amp;c. moxque infers, tum ex se authoritatem Canonicam
+              <lb ed="#A" n="35"/>habet quo ad nos. Atqui authoritas diuina &amp;
+              authori<pb ed="#A" n="558"/><lb ed="#A" n="1" break="no"/>tas Canonica plurimum differunt. Authoritas
+              di<lb ed="#A" n="2" break="no"/>uina eius rei est quae per se talis est. Authoritas
+              Ca<lb ed="#A" n="3" break="no"/>nonica eius rei est; quae certo Canone &amp; Regula ab
+              <lb ed="#A" n="4"/>Ecclesia declarata &amp; definita talis est. Vnde enim
+              <lb ed="#A" n="5"/>Canonica, nisi a Canone? &amp; vnde Canon nisi ab
+              <lb ed="#A" n="6"/>Ecclesia? Sed vt tu hanc consequentiam
+              proba<lb ed="#A" n="7" break="no"/>res, ab authoritate transis ad authenticum: &amp; quia
+              <lb ed="#A" n="8"/>authoritatem diuinam literis diuinis per se inesse
+              <lb ed="#A" n="9"/>fatemur, idcirco &amp; authenticas esse diuinas literas
+              <lb ed="#A" n="10"/>ex se, a nobis concedi afiimas: Ita &amp; in prima tua
+              <lb ed="#A" n="11"/>consequentia male collegisti; &amp; in eius hac primi
+              <lb ed="#A" n="12"/>probatione falsum posuisti:
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2wxcz-Dd1e340">
+          <head xml:id="tstaed-a2wxcz-Hd1e342">Sectio 3</head>
+          <div xml:id="tstaed-a2wxcz-Dd1e344">
+            <head xml:id="tstaed-a2wxcz-Hd1e346">Whitakerus</head>
+            <p xml:id="tstaed-a2wxcz-d1e348">
+              <lb ed="#A" n="13"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e353">
+              <lb ed="#A" n="14"/><milestone ed="#A" unit="p" rend="indent"/> Quod si scriptura sit prius authentica ex se, rum
+              <lb ed="#A" n="15"/>certe necesse est, vt nobis quoque authentica sit.
+              <lb ed="#A" n="16"/>Authent. cum enim dici nihil potest, quod nulli
+              <lb ed="#A" n="17"/>authenticum videatur. Illud enim authenticum
+              <lb ed="#A" n="18"/>dicitur quod sibi sufficit, quod se commendat
+              su<lb ed="#A" n="19" break="no"/>stinet, probat: &amp; ex se fidem ac authoritatem habet,
+              <lb ed="#A" n="20"/>cui contrariatur <foreign xml:lang="grc">ἀέσποτον</foreign> &amp; <foreign xml:lang="grc">ἄκυρον</foreign>, quod scilicet
+              <lb ed="#A" n="21"/>incertum est, &amp; nullam ex se authoritatem habet.
+              <lb ed="#A" n="22"/>Ergo si scripturae in se authenticae fuerunt,
+              prius<lb ed="#A" n="23" break="no"/>quam Ecclesia authenticas eas esse declarauit, &amp;
+              <lb ed="#A" n="24"/>nobis quoque fuerunt authenticae: alioqui
+              declata<lb ed="#A" n="25" break="no"/>ri authenticae non pouerunt.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2wxcz-Dd1e390">
+            <head xml:id="tstaed-a2wxcz-Hd1e392">Stapletonus</head>
+            <p xml:id="tstaed-a2wxcz-d1e394">
+              <lb ed="#A" n="26"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e399">
+              <lb ed="#A" n="27"/><milestone ed="#A" unit="p" rend="indent"/> Tota haec tua collectio quia falsio
+              praesupposi<lb ed="#A" n="28" break="no"/>to nititur; vt in praecedenti sectione ostendimus,
+              <lb ed="#A" n="29"/>propterea per se corruit, &amp; falsa conuincitur. Quod
+              <lb ed="#A" n="30"/>autem definis; authenticum illud esse, quod sibi
+              <lb ed="#A" n="31"/>sufficit, quod se commendet, sustinet, &amp; probat;
+              ta<lb ed="#A" n="32" break="no"/>metsi hunc sensum vox illa habere potest; vt ab
+              <lb ed="#A" n="33"/><foreign xml:lang="grc">ἀυνευτια</foreign> deriuatum quod dominati: seu
+              potesta<lb ed="#A" n="34" break="no"/>tem ex se habere significat, (quo forte sensu
+              Authen<lb ed="#A" n="35" break="no"/>rca ab aliquibus Catholicis dicta fuit) tamen in
+              <pb ed="#A" n="559"/>
+              <lb ed="#A" n="1"/>communi nunc latinorum vsu, authenticum illud
+              <lb ed="#A" n="2"/>dicitur non quod se ipsum probat, sed quod ab alijs
+              <lb ed="#A" n="3"/>probetur, &amp; aliorum testimonio corroboretur.
+              Vl<lb ed="#A" n="4" break="no"/>tima hominis voluntas quam testator scripsit,
+              de<lb ed="#A" n="5" break="no"/>cretum aliquod in comitijs regni aut Reipub.
+              con<lb ed="#A" n="6" break="no"/>clusum, narratio rei gestae fideliter conscripta,
+              mul<lb ed="#A" n="7" break="no"/>taque huiusmodi tum primum authentica
+              vocan<lb ed="#A" n="8" break="no"/>tur, quando testimonio aliquo publico
+              consignan<lb ed="#A" n="9" break="no"/>tut; non quia seipsa commendant, sustinent &amp;
+              pro<lb ed="#A" n="10" break="no"/>bant; tametsi antequam authentica fierent talia
+              pror<lb ed="#A" n="11" break="no"/>sus erant qualia postea declarantur, nec alioqui
+              de<lb ed="#A" n="12" break="no"/>clarari authentica potuerunt. Sic omnino
+              scriptu<lb ed="#A" n="13" break="no"/>rarum sacrarum libri vtcunque in se &amp; ex se
+              veri<lb ed="#A" n="14" break="no"/>tatem diuinam complectantur, sibique plane quoad
+              <lb ed="#A" n="15"/>ipsam rerum in se veritatem sufficiat, se ipsos
+              com<lb ed="#A" n="16" break="no"/>mendent, sustentent &amp; probent; authentici tamen,
+              <lb ed="#A" n="17"/>id est, publicae authoritatis testimonio non prius
+              <lb ed="#A" n="18"/>confirmati sunt quam per Ecclesiam approbentar.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e465">
+              <lb ed="#A" n="19"/>Denique tota haec tua argumentatio; quam sit
+              <lb ed="#A" n="20"/>infirma, fallax, ac vana, ex praecedenti disputatione
+              <lb ed="#A" n="21"/>facile deprehendere lector potest, vbi ostensum est,
+              <lb ed="#A" n="22"/>quantum haec inter se differant; Ex Ecclesiae indicio
+              <lb ed="#A" n="23"/>pendet quanta Reuerentia scripturae debeatur; &amp;
+              <lb ed="#A" n="24"/>Ex Ecclesiae iudicio pendet, qui libri in Caponem
+              <lb ed="#A" n="25"/>recipiendi sunt.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2wxcz-Dd1e485">
+          <head xml:id="tstaed-a2wxcz-Hd1e487">Sectio 4</head>
+          <div xml:id="tstaed-a2wxcz-Dd1e489">
+            <head xml:id="tstaed-a2wxcz-Hd1e491">Whitakerus</head>
+            <p xml:id="tstaed-a2wxcz-d1e493">
+              <lb ed="#A" n="26"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e498">
+              <lb ed="#A" n="27"/><milestone ed="#A" unit="p" rend="indent"/> Secunda. Patrum, Conciliorum &amp; Ecclesiaere.
+              <lb ed="#A" n="28"/>cios est iudicium, si scripturae antiquicatem spe
+              <lb ed="#A" n="29"/>ctemus. Si ergo scripturae authoritas ex Ecclesia
+              <lb ed="#A" n="30"/>iudicio publico pendeatur, tum multis certe seculis
+              <lb ed="#A" n="31"/>nullus fuigcertas scripturae Canon.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2wxcz-Dd1e513">
+            <head xml:id="tstaed-a2wxcz-Hd1e515">Stapletonus</head>
+            <p xml:id="tstaed-a2wxcz-d1e517">
+              <lb ed="#A" n="32"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e522">
+              <lb ed="#A" n="33"/><milestone ed="#A" unit="p" rend="indent"/> Certis scripuiam Canon ab eigrdio nascentis
+              <lb ed="#A" n="34"/>Ecclesiae, propagato semel per varias gentes Euangelio
+              <lb ed="#A" n="35"/>aliquis semper fuit, tum quoad vetere scriptura tum
+              <pb ed="#A" n="560"/>
+              <lb ed="#A" n="1"/>quoad nouam. Nam neque de Moysis Pentateucho,
+              <lb ed="#A" n="2"/>de psalmis &amp; Prophetis, alijsque Regum &amp;
+              Iudi<lb ed="#A" n="3" break="no"/>cum libris; nec de 4. Euangelijs, Actis Apostolicis,
+              <lb ed="#A" n="4"/>&amp; plaerisque Epistolis Apostolicis, ita vnquam
+              du<lb ed="#A" n="5" break="no"/>bitatum fuit vt non pro certo Canonicis
+              agnosce<lb ed="#A" n="6" break="no"/>rentur, idque Ecclesiae iudicio &amp; authoritate quae a
+              <lb ed="#A" n="7"/>principio huiusmodi libros pros Canonicis
+              pro<lb ed="#A" n="8" break="no"/>mulgauit. Atqui non multis vt tu affirmas, sed
+              ali<lb ed="#A" n="9" break="no"/>quot sane seculis plenus &amp; consummatus scripturae
+              <lb ed="#A" n="10"/>Canon, qualis postea fuit, constitutus non erat.
+              Ne<lb ed="#A" n="11" break="no"/>que hoc absurdum esse, in praecedentibus
+              ostendi<lb ed="#A" n="12" break="no"/>mus. Certus Canon nullis seculis defuic. Plenus
+              <lb ed="#A" n="13"/>canon aliquot seculis deesse potuit.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e562">
+              Quare
+              Eccle<lb ed="#A" n="14" break="no"/>siae iudicium hac in re recens non est, sed ipsis
+              scri<lb ed="#A" n="15" break="no"/>pturis infra primum a Christo seculum
+              contempo<lb ed="#A" n="16" break="no"/>raneum. Interim haec secunda probatio nec
+              ma<lb ed="#A" n="17" break="no"/>iorem nec minorem tui syllogismi hypothetici
+              <lb ed="#A" n="18"/>pobat.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2wxcz-Dd1e577">
+          <head xml:id="tstaed-a2wxcz-Hd1e579">Sectio 5</head>
+          <div xml:id="tstaed-a2wxcz-Dd1e581">
+            <head xml:id="tstaed-a2wxcz-Hd1e583">Whitakerus</head>
+            <p xml:id="tstaed-a2wxcz-d1e585">
+              <lb ed="#A" n="19"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e590">
+              <lb ed="#A" n="20"/><milestone ed="#A" unit="p" rend="indent"/> atres reuera, &amp; Concilia libros Canonicos
+              <lb ed="#A" n="21"/>recensent; sed illi tamen prius authentici &amp;
+              Cano<lb ed="#A" n="22" break="no"/>nici, &amp; sacri, &amp; erant &amp; habiti sunt, vt ex ipsis
+              Patri<lb ed="#A" n="23" break="no"/>bus &amp; Concilijs patet. Proferant illi publicum
+              ali<lb ed="#A" n="24" break="no"/>quod Eccle iae iudicium, &amp; facile constabit
+              scriptu<lb ed="#A" n="25" break="no"/>ras ante illud iudicium Canonicas iudicatas fuisse.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2wxcz-Dd1e608">
+            <head xml:id="tstaed-a2wxcz-Hd1e610">Stapletonus</head>
+            <p xml:id="tstaed-a2wxcz-d1e612">
+              <lb ed="#A" n="26"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e617">
+              <lb ed="#A" n="27"/><milestone ed="#A" unit="p" rend="indent"/> Dici solet. Dolosus versatur in generalibus.
+              <lb ed="#A" n="28"/>Tu multa generaliter affirmas; sed nihil in specis
+              <lb ed="#A" n="29"/>&amp; particulari profers. Quare eadem generalitate
+              <lb ed="#A" n="30"/>tibi respondetur. Patres &amp; Concilia libros
+              Cano<lb ed="#A" n="31" break="no"/>nicos recensent; nec recensent modo, sed &amp; tales
+              <lb ed="#A" n="32"/>esse suo iudicio declarant atque definiunt. Et illi
+              <lb ed="#A" n="33"/>sane libri sacri haud dubie prius erant, sed
+              authen<lb ed="#A" n="34" break="no"/>tici &amp; Canonici vel omnino non fuerunt, vel
+              cet<lb ed="#A" n="35" break="no"/>te ab illis populis ac in illis locis, pro authenticis
+              <pb ed="#A" n="561"/>
+              <lb ed="#A" n="1"/>adhuc &amp; certo Canonicis habiti non fuerunt, vel
+              <lb ed="#A" n="2"/>denique praecedentem maiorum suorum fidem suis
+              de<lb ed="#A" n="3" break="no"/>cretis &amp; testimonijs roborarunt. Iubes proferm
+              ali<lb ed="#A" n="4" break="no"/>quod publicum Ecclesiae iudicium.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e651">
+              Nos vero hoc lib.
+              <lb ed="#A" n="5"/>9. tam multa protulimus. Cur non eorum aliqua
+              de<lb ed="#A" n="6" break="no"/>legisti, vt ostenderes, quod hic affirmas, ante
+              huius<lb ed="#A" n="7" break="no"/>modi Ecclesiae iudicia scripturas illas Canonicas
+              iu<lb ed="#A" n="8" break="no"/>dicatas fuisse? Hoc non est (quod hic te facere
+              pro<lb ed="#A" n="9" break="no"/>fiteris) certa ratione institutum tuum probare, sed
+              <lb ed="#A" n="10"/>tentando &amp; palpando magis incertam veritatem
+              red<lb ed="#A" n="11" break="no"/>dere.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e669">
+              Deinde quid hoc totum ad illam maiorem
+              pro<lb ed="#A" n="12" break="no"/>positionem probandam. Si scriptura ante publicum
+              <lb ed="#A" n="13"/>Ecclesiae iudicium diuinam authoritatem habet; tum
+              <lb ed="#A" n="14"/>&amp; quoad nos Canonicam authoritatem ante idem
+              <lb ed="#A" n="15"/>iudicium habet? Prorsus nihil.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2wxcz-Dd1e682">
+          <head xml:id="tstaed-a2wxcz-Hd1e684">Sectio 6</head>
+          <div xml:id="tstaed-a2wxcz-Dd1e686">
+            <head xml:id="tstaed-a2wxcz-Hd1e688">Whitakerus</head>
+            <p xml:id="tstaed-a2wxcz-d1e690">
+              <lb ed="#A" n="16"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e695">
+              <lb ed="#A" n="17"/><milestone ed="#A" unit="p" rend="indent"/> Tertia. Quaero, quodnam sit hoc Ecclesiae
+              iudi<lb ed="#A" n="18" break="no"/>cium, aut vbi tandem reperiri possit. Si respondeant
+              <lb ed="#A" n="19"/>in Patrum libris &amp; decretis conciliorum, quaero vnde
+              <lb ed="#A" n="20"/>certius nobis constet de authoritate Patrum &amp;
+              Conci<lb ed="#A" n="21" break="no"/>liorum, quam de scriptura? Exempli gratia: vnde
+              cer<lb ed="#A" n="22" break="no"/>tius constat hos esse August. libros, illos Hieronymi,
+              <lb ed="#A" n="23"/>quam hos esse libros Moysis, illos Pauli? hoc esse
+              hu<lb ed="#A" n="24" break="no"/>ius aut illius Concilij decretum, quam hoc esse
+              Euange<lb ed="#A" n="25" break="no"/>lium Matthaei, illud Marci? Si vrgebunt necessariam ess.
+              <lb ed="#A" n="26"/>viuam Ecclesiae vocem, tum praesidium illud quod in ve
+              <lb ed="#A" n="27"/>teris Ecclesiae authoritate ponere solent, relinquant
+              <lb ed="#A" n="28"/>necesse est. Si dicant hoc ex Ecclesiae voce quae nunc
+              <lb ed="#A" n="29"/>est, constare; rursum quaero? quomodo constet hanc
+              <lb ed="#A" n="30"/>esse verae Ecclesiae vocem: Id vero ex scriptura probent
+              <lb ed="#A" n="31"/>necesse est. Vera enim Ecclesia* non potest nisi ex
+              <lb ed="#A" n="32"/>scripturae authoritate probari. Atqui inde sequitur
+              <lb ed="#A" n="33"/>certiorem esse scripturae quam Ecclesiae authoritatem.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2wxcz-Dd1e736">
+            <head xml:id="tstaed-a2wxcz-Hd1e738">Stapletonus</head>
+            <p xml:id="tstaed-a2wxcz-d1e740">
+              <lb ed="#A" n="34"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e745">
+              <lb ed="#A" n="35"/><milestone ed="#A" unit="p" rend="indent"/> Tota haec tua Academica incertitudo &amp; quaestio.
+              <pb ed="#A" n="562"/>
+              <lb ed="#A" n="1"/>num multiplicitas quam sit vana &amp; impia, quanque
+              <lb ed="#A" n="2"/>suum atheon &amp; ethnicum redoleat, vno atque
+              alte<lb ed="#A" n="3" break="no"/>ro simili explicabitur. Dicit Christus in
+              Euan<lb ed="#A" n="4" break="no"/>gelio. Si Ecclesiam non audierit, sit tibi sicut ethmicus &amp;
+              <lb ed="#A" n="5"/>publicanus. Hoc Christi praeceptum per omnes
+              aeta<lb ed="#A" n="6" break="no"/>tes, per omnia tempora militat. Est ergo hodie
+              fra<lb ed="#A" n="7" break="no"/>ter aliquis, qui de peccato aliquo inter me &amp;
+              ip<lb ed="#A" n="8" break="no"/>sum solum posteaque adhibito adhuc vno aut duob.
+              <lb ed="#A" n="9"/>etiam testibus correptus, nec me, nec illos audit.
+              <lb ed="#A" n="10"/>Iuxta Christi praeceptum volo hunc fratem Ecclesiae
+              <lb ed="#A" n="11"/>denuntiare, vt illius iudicio ac disciplina
+              corripra<lb ed="#A" n="12" break="no"/>tur. Dicat nunc tecum VVhitakere hic frater
+              im<lb ed="#A" n="13" break="no"/>probus ac proteruus, &amp; quaerat. Quodnam est hoc
+              Ec<lb ed="#A" n="14" break="no"/>clesic iudicium ad quod me vocas? aut vbi tandem
+              repe<lb ed="#A" n="15" break="no"/>riri potest? Si ad antiquam Ecclesiam me remittis,
+              <lb ed="#A" n="16"/>&amp; in Patrum libris ac decretis Conciliorum facti huius
+              <lb ed="#A" n="17"/>mei condemnationem contineri respondes, quaero vnde
+              <lb ed="#A" n="18"/>certius mihi constet de authoritate Patrum &amp; Conciliorum
+              <lb ed="#A" n="19"/>quam de scripturae?
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e794">
+              Quare ego solam scripturam iudicem
+              <lb ed="#A" n="20"/>agnosco, quae me libertatem docuit, &amp; ab omni
+              le<lb ed="#A" n="21" break="no"/>gum humanarum obedientia absoluit. Vbi enim
+              spi<lb ed="#A" n="22" break="no"/>ritus, ibi libertas: ait Paulus. Et iterum: Nolite fieri
+              ser<lb ed="#A" n="23" break="no"/>ui hominum. Et rursum: State &amp; nolite iterum iugo
+              serui<lb ed="#A" n="24" break="no"/>tutis contineri. Ex his enim scripturis vir Dei
+              Calui<lb ed="#A" n="25" break="no"/>nus, me ab omni legum humanarum vinculo
+              so<lb ed="#A" n="26" break="no"/>lutum esse, sapienter docuit. Si viges necessariam esse
+              <lb ed="#A" n="27"/>viuam Ecclesiae vocem, quae mihi has scripturas
+              expo<lb ed="#A" n="28" break="no"/>nat, &amp; cuius disciplina ac legibus contineri debeam,
+              <lb ed="#A" n="29"/>tum praesidium illud quod in veteris Ecclesiae authoritate
+              po<lb ed="#A" n="30" break="no"/>suisti, relinquas necesse est. Si dicas hoc ex Ecclesiae voce quae
+              <lb ed="#A" n="31"/>nunc est, constare, &amp; me Ecclesiam quae nunc est
+              au<lb ed="#A" n="32" break="no"/>dire debere, eiusque iudicio stare &amp; disciplina
+              cor<lb ed="#A" n="33" break="no"/>ripi, Rursum quaero quomodo constet hanc esse verae Ecclesia
+              <lb ed="#A" n="34"/>vocem? hoc esse verae Ecclesiae iudicium?
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e829">
+              Denique
+              <lb ed="#A" n="35"/>hanc esse veram Ecclesiam, ad cuius iudicium me vocas?
+              <pb ed="#A" n="563"/>
+              <lb ed="#A" n="1"/>Id vero ex scripturis probes, necesse est? Vera enim Ecclesia
+              <lb ed="#A" n="2"/>non potest nisi ex scriptura authoritate probari Atqui
+              in<lb ed="#A" n="3" break="no"/>de sequetur certiorem scriptura esse quam Ecclesiae
+              authorita<lb ed="#A" n="4" break="no"/>tem.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e846">
+              Quare ad scripturam ego appello, eiusque
+              <lb ed="#A" n="5"/>iudicium tanquam hac in re certius: An non
+              vi<lb ed="#A" n="6" break="no"/>des disputator absurde, vt ethnicismum &amp;
+              atheis<lb ed="#A" n="7" break="no"/>mum doceas? vt omnem Ecclesiae disciplinam hac
+              <lb ed="#A" n="8"/>tua ratiocinatione subuertas e vt denique
+              proter<lb ed="#A" n="9" break="no"/>uos ac rebelles instruas, atque informes, ne
+              Eccle<lb ed="#A" n="10" break="no"/>siam audiant, eiusue iudicio aut disciplinae sese
+              <lb ed="#A" n="11"/>subijciant? An non istae tuae quaestiones contra
+              om<lb ed="#A" n="12" break="no"/>nem Ecclesiae authoritatem perinde valent, quam
+              <lb ed="#A" n="13"/>aduersus hoc vnum authoritatis Ecclesiasticae
+              ob<lb ed="#A" n="14" break="no"/>iectum de approbandis &amp; consignandis S.
+              Scriptu<lb ed="#A" n="15" break="no"/>rarum libris?
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e872">
+              Denique an non aeque concludunt,
+              <lb ed="#A" n="16"/>Ecclesiae vocem omnino non esse audiendam, sed
+              <lb ed="#A" n="17"/>solas scripturas tanquam illis certiores, quam in
+              scri<lb ed="#A" n="18" break="no"/>pturarum approbatione non esse audiendam?
+              Pul<lb ed="#A" n="19" break="no"/>chre igitur contra Christi praeceptum conclusisti,
+              <lb ed="#A" n="20"/>dicentis. Dic Ecclesiae. Qui Ecclesiam non audierit sit tibi
+              <lb ed="#A" n="21"/>sicut ethnicus &amp; publicanus.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e888">
+              <lb ed="#A" n="22"/><milestone ed="#A" unit="p" rend="indent"/> Sed nunc in doctrinae materia aliud exemplum
+              <lb ed="#A" n="23"/>accipe, sicuti in disciplina Ecclesiastica iam
+              acce<lb ed="#A" n="24" break="no"/>pisti. Pauli doctrina est, ad suum Timotheum. Haec
+              <lb ed="#A" n="25"/>tibi scribo vt scias quomodo oporteat te in domo Dei
+              con<lb ed="#A" n="26" break="no"/>nersari, quae est Ecclesia Dei viui, columna &amp;
+              firmamen<lb ed="#A" n="27" break="no"/>tum veritatis. Ostendens causam cur tam multa &amp;
+              <lb ed="#A" n="28"/>praeclara praecepta ei in praecedentibus dederat, vi
+              <lb ed="#A" n="29"/>delicet vt recte &amp; laudabiliter in domo Dei con
+              <lb ed="#A" n="30"/>uersaretur, &amp; explicans quae sit haec domus Dei, sub
+              <lb ed="#A" n="31"/>iungit eius commendationem longe maximam, vt ir
+              <lb ed="#A" n="32"/>ea eiusque vnitate tanto sollicitius Timotheus per
+              <lb ed="#A" n="33"/>seueret, quae est (inquit) columna &amp; firmamentum
+              veri<lb ed="#A" n="34" break="no"/>tatis. In hac te conuersari, huic te adhaerere oportet
+              <lb ed="#A" n="35"/>quia haec est ipsius veritatis columna, id est, in ea
+              veri<pb ed="#A" n="564"/><lb ed="#A" n="1" break="no"/>tas ipsa firmissime imuemtur &amp; tenetur: est quoque
+              <lb ed="#A" n="2"/>firmamentum quia per eam eiusque certissimam ve.
+              <lb ed="#A" n="3"/>ritatis cognitionem alij firmantur? &amp; vt ad
+              Ephe<lb ed="#A" n="4" break="no"/>sios idem Paul. scripsit, huius Ecclesiae pastores ac
+              <lb ed="#A" n="5"/>doctores dedit Christus ad consummationem sanctorum,
+              <lb ed="#A" n="6"/><foreign xml:lang="grc">τρο τὲν κυταρτισμιν</foreign>, id est, ad confirmationem &amp;
+              <lb ed="#A" n="7"/>corroborationem fidelium, ne sint sicut parunsim
+              flu<lb ed="#A" n="8" break="no"/>ctuantes; &amp; circumferantur omni vento doctrina, &amp;c.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e943">
+              <lb ed="#A" n="9"/>Nunc vero qui contra hanc Ecclesiae firmitatem &amp;
+              <lb ed="#A" n="10"/>alios confirmandi potestatem obgannire velit,
+              e<lb ed="#A" n="11" break="no"/>iusque in doctrina fidei iudicium &amp; sapientiam con
+              <lb ed="#A" n="12"/>temnere; verbi causa, Anabaptista aliquis
+              paruu<lb ed="#A" n="13" break="no"/>lorum baptismum ab Ecclesia per omnes aetates
+              <lb ed="#A" n="14"/>receptum &amp; vsitatum, sed in scripturis mihus
+              expres<lb ed="#A" n="15" break="no"/>sum, reijcere volens, per istas tuas Whitakere
+              quae<lb ed="#A" n="16" break="no"/>stiones instructus ita ratiocinabitur. Quid mihi
+              ec<lb ed="#A" n="17" break="no"/>clesi ae firmitatem &amp; confirmandi potestatem
+              ob<lb ed="#A" n="18" break="no"/>trud is? Quaero, quaenam est haec Ecclesiae firmitas, quae
+              <lb ed="#A" n="19"/>confirmandi potestas, vt propter illam paruulorum
+              <lb ed="#A" n="20"/>baptismum admittam ac probem; Si respondes in
+              Pa<lb ed="#A" n="21" break="no"/>trum libris &amp; decretis Conciliorum, quaero vnde certius
+              mi<lb ed="#A" n="22" break="no"/>hi constet de authoritate Patrum &amp; Conciliorum quam de
+              <lb ed="#A" n="23"/>scripturae? Si vrges necessariam esse viuam Ecclesiae vocem,
+              <lb ed="#A" n="24"/>quia illa est columna &amp; firmamentum veritatis, &amp;
+              <lb ed="#A" n="25"/>per eius pastores ac doctores confirmari debemus,
+              <lb ed="#A" n="26"/>tum praesidium illud quod in veteris Ecclesiae authorit dte, &amp;
+              <lb ed="#A" n="27"/>antiquitatis testimonijs pro hoc baptismo
+              paruu<lb ed="#A" n="28" break="no"/>lorum ponere soles, relinquas necesse est. Si dicas, Hoc ex
+              Ec<lb ed="#A" n="29" break="no"/>clesiae voce quae nunc est constare, rursum quaero, quomodo
+              <lb ed="#A" n="30"/>constet hanc esse Ecclesi ae vocem? Id vero ex scriptura mihi
+              <lb ed="#A" n="31"/>probes necesse est. Vera enim Ecclesia non potest nisi ex
+              <lb ed="#A" n="32"/>scripturae authoritate probari. Atqui inde sequetur
+              cer<lb ed="#A" n="33" break="no"/>tiorem esse scripturae quam Ecclesiae authoritatem:
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e1000">
+              Quare
+              <lb ed="#A" n="34"/>ego ad scripturam me teneo, quae paruulorum
+              <lb ed="#A" n="35"/>baptismum non solum nusquam docet, verum
+              <pb ed="#A" n="565"/>
+              <lb ed="#A" n="1"/>etiam manifesta ratione excludit, quum in
+              ea<lb ed="#A" n="2" break="no"/>Christus dicit. Qui credideruu &amp; baptizatus fuerit,
+              <lb ed="#A" n="3"/>aluns erit. Hic enim vult Christus vt fides
+              baptis<lb ed="#A" n="4" break="no"/>mum praecedat, quae quum in paruulis nulla sit,
+              <lb ed="#A" n="5"/>nec ad baptismum recipi debent. Quid tu
+              VVhi<lb ed="#A" n="6" break="no"/>takere ad hunc Anabaptistam, quid ad proteruum
+              <lb ed="#A" n="7"/>illum &amp; libertinum fratrem respondebis, vt
+              Ec<lb ed="#A" n="8" break="no"/>clesiae hac in re necessariam authoritatem apud
+              v<lb ed="#A" n="9" break="no"/>trumque defendas?
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e1029">
+              Sane nisi in vtraque causa
+              su<lb ed="#A" n="10" break="no"/>prema &amp; infallibilis Ecclesiae authoritas
+              defenda<lb ed="#A" n="11" break="no"/>tar, nec contra Libertinos Ecclesiastica disciplina,
+              <lb ed="#A" n="12"/>nec contra Anabaptistas baptismus paruulorum
+              de<lb ed="#A" n="13" break="no"/>fendi poterit. Nisi enim Ecclesiae iudicium &amp;
+              inter<lb ed="#A" n="14" break="no"/>pretatio audiatur, tum quod illa Christi verba, Dic
+              <lb ed="#A" n="15"/>Ecclesiae, &amp;c. omnium temporum praeceptum sit, tum
+              <lb ed="#A" n="16"/>quod illa Pauli loca de spirituali quadam libertate
+              <lb ed="#A" n="17"/>loquantur, quae legibus obtemperare non recusat,
+              <lb ed="#A" n="18"/>Libertinus temporaneum fuisse mandatum
+              Chri<lb ed="#A" n="19" break="no"/>sti docebit &amp; solis credentibus Iudaeis proprium,
+              a<lb ed="#A" n="20" break="no"/>pud quos illa forma iudicij erat, ad quam Christus
+              <lb ed="#A" n="21"/>hic alludit, &amp; ad alias de libertate sententias iuxta
+              <lb ed="#A" n="22"/>sensum Caluini exponendas se tenebit.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e1061">
+              Rursum
+              <lb ed="#A" n="23"/>nisi Ecclesiae iudicium &amp; interpretatio audiatur,
+              <lb ed="#A" n="24"/>quae illa Christi verba, Qui crediderit &amp; baptizatus
+              <lb ed="#A" n="25"/>fuerit, vel de solis adultis exponit, vel etiam ad
+              par<lb ed="#A" n="26" break="no"/>uulos propter fidem Ecclesiae &amp; parentum in qua
+              <lb ed="#A" n="27"/>credunt pertinere ostendit, Anabaptistae nunquam
+              <lb ed="#A" n="28"/>persuadebitur, paruulos esse baptizandos.
+              Quic<lb ed="#A" n="29" break="no"/>quid igitur ad Ecclesiae authoritatem ruendam in
+              <lb ed="#A" n="30"/>his duobus exemplis, atque in vniuersum in omni
+              <lb ed="#A" n="31"/>doctrina quae per Ecclesiae ministerium accipienda
+              <lb ed="#A" n="32"/>est, his tuis quaestionibus tute ipse VVhitakere
+              re<lb ed="#A" n="33" break="no"/>sponderes, idem tibi in hac causa quam tractas
+              re<lb ed="#A" n="34" break="no"/>sponsum putato.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e1090">
+              <lb ed="#A" n="35"/><milestone ed="#A" unit="p" rend="indent"/> Itane vero? Adeo a scripturis approbandis
+              Ec<pb ed="#A" n="566"/><lb ed="#A" n="1" break="no"/>clesiae authoritatem remouete contendis, vt tius
+              <lb ed="#A" n="2"/>vocem, iudicium, ministerium, authoritatem,
+              pe<lb ed="#A" n="3" break="no"/>nitus &amp; in omnibus similiter explodas? An ita in
+              <lb ed="#A" n="4"/>hac vna causa Ecclesiae authoritatem persequeris &amp;
+              <lb ed="#A" n="5"/>eaturbas; vt etiam in omni causa ac loco eandem
+              <lb ed="#A" n="6"/>cupias exturbare?
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e1110">
+              Sane talia sunt tua
+              argumen<lb ed="#A" n="7" break="no"/>ta, vt non solum in praesenti causa, sed etiam
+              <lb ed="#A" n="8"/>in vniuersum totam prorsus Ecclesiae
+              authorita<lb ed="#A" n="9" break="no"/>tem, imo &amp; ipsum quoque Ecclesiae nomen,
+              peni<lb ed="#A" n="10" break="no"/>tus exturbarent; si firma &amp; valida essent. Hoc
+              igi<lb ed="#A" n="11" break="no"/>tur in loco vel totius Ecclesiae totiusque
+              authorita<lb ed="#A" n="12" break="no"/>tis Ecclesiasticae hostem iuratum agis, &amp; <foreign xml:lang="grc">ἄθον</foreign> te
+              <lb ed="#A" n="13"/>atque ethnicum proclamas; vel vnam huius
+              au<lb ed="#A" n="14" break="no"/>thoritatis partioulam dum conuellis, totum
+              aedifi<lb ed="#A" n="15" break="no"/>cium in ruinam trahis, &amp; disputatorem te
+              ineptis<lb ed="#A" n="16" break="no"/>simum &amp; praeposterum praebes: ac si vel malus
+              me<lb ed="#A" n="17" break="no"/>dicus dum vnum corporis prauum humorem
+              ex<lb ed="#A" n="18" break="no"/>pellit, torum hominem occideret, vel stultus
+              archi<lb ed="#A" n="19" break="no"/>tectus dum vni parieti ruinam minanti
+              occur<lb ed="#A" n="20" break="no"/>rere vult, totum aedificium a fundamentis
+              sub<lb ed="#A" n="21" break="no"/>nerit.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e1148">
+              <lb ed="#A" n="22"/><milestone ed="#A" unit="p" rend="indent"/> Quaestionum igitur tuarum impietate
+              demon<lb ed="#A" n="23" break="no"/>strata, nunc ad eas breuiter respondeo, Ecclesiae
+              iu<lb ed="#A" n="24" break="no"/>dicium &amp; authoritas tum in veteri Ecclesia est, eiusque
+              <lb ed="#A" n="25"/>testimonijs, tum in praesenti Ecclesia eiusque viua
+              <lb ed="#A" n="26"/>uoce. Quod igitur quaeris vnde certius tibi constet
+              <lb ed="#A" n="27"/>de authoritate Patrum &amp; Conciliorum quam de
+              scri<lb ed="#A" n="28" break="no"/>pturae, V. G. hos esse Augustini vel Hieronymi
+              li<lb ed="#A" n="29" break="no"/>bros, quam hoc esse Euangelium Matthaei vel
+              Mar<lb ed="#A" n="30" break="no"/>ci, facile respondetur vtrumque tibi constare per
+              <lb ed="#A" n="31"/>praesentem Ecclesiam, eiusque viuam vocem, quae
+              <lb ed="#A" n="32"/>tibi vtrumque attestatur.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e1175">
+              Quod autem ex hac
+              re<lb ed="#A" n="33" break="no"/>sponsione infers, tum praesidium veteris Ecclesiae
+              re<lb ed="#A" n="34" break="no"/>linquendum est, perridicule infers. Vtrumque enim
+              <lb ed="#A" n="35"/>necessarium est: viua vox prae sentis Ecclesiae mittit
+              <pb ed="#A" n="567"/>
+              <lb ed="#A" n="1"/>nos ad veterem, tum vt ex ea veritatem
+              disca<lb ed="#A" n="2" break="no"/>mus, tum vt vtriusque conformitas appareat. Quid
+              <lb ed="#A" n="3"/>ridiculum caput? An quia noui Testamenti
+              scriptu<lb ed="#A" n="4" break="no"/>ris vtimur, veteris scripturae praesidium relinquendum
+              <lb ed="#A" n="5"/>esse clamabis, &amp; Christo contradices, dicenti. Bonus
+              <lb ed="#A" n="6"/>paterfamilias profert de thesauro suo vetera &amp; noua
+              <lb ed="#A" n="7"/>Rursum. Aneadem consequentia inferes ?
+              Vi<lb ed="#A" n="8" break="no"/>ua vox Ecclenae praesentis docet nos Christum
+              <lb ed="#A" n="9"/>haec &amp; illa docuisse; praecepisse, ordinasse:
+              (Ne<lb ed="#A" n="10" break="no"/>que enim omnes qui in Christum credunt,
+              scri<lb ed="#A" n="11" break="no"/>pturas legere norunt; aut si legunt, intelligere
+              <lb ed="#A" n="12"/>possunt, vt statim respondeas haec ex
+              scriptu<lb ed="#A" n="13" break="no"/>ris ipsis peti posse:) ergo Christi docentis &amp;
+              prae<lb ed="#A" n="14" break="no"/>cipientis authoritas relinquenda est, &amp; sola
+              suf<lb ed="#A" n="15" break="no"/>ficit viua vox praesentis Ecclesiae? Dicam
+              a<lb ed="#A" n="16" break="no"/>Liud magis familiare, vt tuae tarditati tam multa
+              <lb ed="#A" n="17"/>quaerenti &amp; dubitanti succurram. Magistri &amp; prae
+              <lb ed="#A" n="18"/>ceptores in scholis viua voce docent quid veteres
+              <lb ed="#A" n="19"/>grammatici &amp; veteres philosophi de vtraque illa
+              <lb ed="#A" n="20"/>scientia tradiderint. An idcirco inferes? Ergo
+              prae<lb ed="#A" n="21" break="no"/>sidium quod in veteribus istis philosophis ac gram
+              <lb ed="#A" n="22"/>maticis vos magistri &amp; praeceptores ponitis, vt
+              re<lb ed="#A" n="23" break="no"/>linquatis necesse est? Tam absurdum disputatorem
+              <lb ed="#A" n="24"/>an non omnes grammaticorum &amp; philosophorum
+              <lb ed="#A" n="25"/>scholae exsibilabunt?
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e1240">
+              <lb ed="#A" n="26"/><milestone ed="#A" unit="p" rend="indent"/> Deinde quaeris quomodo condet hanc esse verae
+              <lb ed="#A" n="27"/>Ecclesiae vocem quam praesentem audimus? Et
+              <lb ed="#A" n="28"/>quis hoc quaerat nisi qui Christianus non est? Quid
+              <lb ed="#A" n="29"/>enim? Christianus es, &amp; in symbolo profiteris
+              <lb ed="#A" n="30"/>Credo Ecclesiam Catholicam, &amp; adhuc nescis quae sit
+              <lb ed="#A" n="31"/>vera Ecclesia? An quae Catholica Ecclesia est, vera
+              <lb ed="#A" n="32"/>Ecclesia non est? aut in symbolo aliam credimus
+              Eccle<lb ed="#A" n="33" break="no"/>siam quam quae vera est? Quomodo igitur de vera
+              Ec<lb ed="#A" n="34" break="no"/>clesia quaeris tu, si Christianus tu es? An cum debea
+              <lb ed="#A" n="35"/>magistr ise pioper tempus, ino te Magitum ac
+              <pb ed="#A" n="568"/>
+              <lb ed="#A" n="1"/>professorem Regium scribis, rursum indiges vt
+              docca<lb ed="#A" n="2" break="no"/>ris quae sint elementa exordij sermonum Dei? Quid enim
+              <lb ed="#A" n="3"/>magis inter elementa exordij sermonum Dei est, quam
+              <lb ed="#A" n="4"/>Symbolum fidei quod etiam pueri didicimus, &amp; quo
+              <lb ed="#A" n="5"/>ante omnia docemur credere Ecclesiam Catholicam?
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e1279">
+              <lb ed="#A" n="6"/>Deinde an ille discipulus in schola ferendus esset,
+              <lb ed="#A" n="7"/>qui viuam praeceptoris sui vocem audire iussus, quaerat
+              <lb ed="#A" n="8"/>statim, &amp; quomodo mihi constat huius hominis
+              vo<lb ed="#A" n="9" break="no"/>cem esse veri praeceptoris mei vocem? An non qui talis
+              <lb ed="#A" n="10"/>se scholae discipulum profitetur, eius scholae
+              praece<lb ed="#A" n="11" break="no"/>ptorem ante omnia scire &amp; cognoscere debet? Quanto
+              <lb ed="#A" n="12"/>magis qui Christianum se profitetur, &amp; in schola
+              Chri<lb ed="#A" n="13" break="no"/>sti discipulum, pastores illos &amp; doctores cognoscere
+              <lb ed="#A" n="14"/>debet, quos ad confirmandos &amp; erudiendos discipulos
+              <lb ed="#A" n="15"/>suos Christus dedit? Vides ergo quam haec tua quaestio
+              <lb ed="#A" n="16"/>non absurda modo sed &amp; impia sit, planeque
+              huius<lb ed="#A" n="17" break="no"/>modi quae te adhuc minime Christianum probet,
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e1308">
+              <lb ed="#A" n="18"/><milestone ed="#A" unit="p" rend="indent"/> Sed tu scilicet huic tuae quaestioni respondes, Id
+              <lb ed="#A" n="19"/>vero ex scripturis probent necesse est. Moxque infers,
+              <lb ed="#A" n="20"/>ergo certior est scripturae quam Ecclesiae authoritas.
+              Cae<lb ed="#A" n="21" break="no"/>terum nec responsio tua apta est, &amp; illatio tua
+              infir<lb ed="#A" n="22" break="no"/>ma est. Responsio apta non est, quia tametsi quae
+              <lb ed="#A" n="23"/>sit vera Ecclesia contra hae reticos etiam ab Ecclesia
+              <lb ed="#A" n="24"/>alienos, huiusmodi tamen qui adhuc scripturas
+              ve<lb ed="#A" n="25" break="no"/>nerantur, ex scripturis dem onstrari potest, quod olim
+              <lb ed="#A" n="26"/>S. August. contra Donatistas fecit, nosque eum
+              imi<lb ed="#A" n="27" break="no"/>tati in huius operis quod impugnas, quatuor
+              pri<lb ed="#A" n="28" break="no"/>mis libris contra huius temporis haereticos, studios e
+              <lb ed="#A" n="29"/>fecimus; tamen homini Christiano &amp; Catholico
+              <lb ed="#A" n="30"/>iamque e fidelium at credentium numero huiusmodi
+              <lb ed="#A" n="31"/>probatio necessaria non est, nec qui verus
+              Christia<lb ed="#A" n="32" break="no"/>nus est veram Christi Ecclesiam ignorare potest, non
+              <lb ed="#A" n="33"/>magis quam qui verus ciuis, aut discipulus, aut
+              fi<lb ed="#A" n="34" break="no"/>lius est, suae ciuitatis magistratus, suae scholae
+              magi<lb ed="#A" n="35" break="no"/>stros, aut suum denique verum parentem potest
+              <pb ed="#A" n="569"/>
+              <lb ed="#A" n="1"/>ignorare.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e1355">
+              Quod si te Whitakere haereticum
+              profi<lb ed="#A" n="2" break="no"/>teris, huiusmo di tamenqui adhuc scripturas
+              vene<lb ed="#A" n="3" break="no"/>ratur, etsi tanquam haereticus atque haereticorum
+              <lb ed="#A" n="4"/>nomine has quaestiones proposuisti, responsio tua
+              <lb ed="#A" n="5"/>an rem certe erit; sed parum profecto ad rem tuam.
+              <lb ed="#A" n="6"/>in qua videlicet te haereticum esse &amp; haereticorum
+              <lb ed="#A" n="7"/>causam agere diserte profiteris.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e1371">
+              Caeterum homini
+              <lb ed="#A" n="8"/>Christiano vereque Catholico illa responsio vt iam
+              <lb ed="#A" n="9"/>ostendi, apta non est. Ad illationem tuam quod
+              at<lb ed="#A" n="10" break="no"/>tinet; quantum illa valeat, in tertio tuo
+              argumen<lb ed="#A" n="11" break="no"/>to, vbi illam repetis &amp; premis magis ostendetur.
+              <lb ed="#A" n="12"/>Atque haec de tua 3. probatione hactenus.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2wxcz-Dd1e1386">
+          <head xml:id="tstaed-a2wxcz-Hd1e1388">Sectio 7</head>
+          <div xml:id="tstaed-a2wxcz-Dd1e1390">
+            <head xml:id="tstaed-a2wxcz-Hd1e1392">Whitakerus</head>
+            <p xml:id="tstaed-a2wxcz-d1e1394">
+              <lb ed="#A" n="13"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e1399">
+              <lb ed="#A" n="14"/><milestone ed="#A" unit="p" rend="indent"/> Quarta. Si Ecclesia congregatur ad scripturae
+              <lb ed="#A" n="15"/>Canonem consignandum, aliqua authoritate id
+              <lb ed="#A" n="16"/>faciat necesse est. Quaero ergo qua authoritate
+              com<lb ed="#A" n="17" break="no"/>gregetur? Si respondeant, interno aliquo instinctu a
+              <lb ed="#A" n="18"/>aut reuelatione, nos huiusmodi reuelationes qua
+              <lb ed="#A" n="19"/>extra verbum sunt, prorsus respuimus, vt
+              fanati<lb ed="#A" n="20" break="no"/>cas, &amp; Anabaptisticas, &amp; prorsus haeteticas. Si di
+              <lb ed="#A" n="21"/>cant authoritate scripturae congregari, tum id
+              con<lb ed="#A" n="22" break="no"/>cedunt quod nos postulamus. Inde enim sequetur,
+              <lb ed="#A" n="23"/>scripturam antea Canonicam authoritatem
+              habu<lb ed="#A" n="24" break="no"/>isse, quam Ecclesiae iudicio confirmata fuit. Si hanc
+              <lb ed="#A" n="25"/>tantum partem scripturae Canonicum prius fuisse
+              <lb ed="#A" n="26"/>concedant quae hanc Ecclesiae authoritatem
+              tri<lb ed="#A" n="27" break="no"/>buit, reliquam vero negent, nulla certe ratione hoc
+              <lb ed="#A" n="28"/>faciunt. Atque haec de primo argumento dixisse
+              <lb ed="#A" n="29"/>sufficiat.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2wxcz-Dd1e1438">
+            <head xml:id="tstaed-a2wxcz-Hd1e1440">Stapletonus</head>
+            <p xml:id="tstaed-a2wxcz-d1e1442">
+              <lb ed="#A" n="30"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e1447">
+              <lb ed="#A" n="31"/><milestone ed="#A" unit="p" rend="indent"/> Ad hanc tuam quartam probationem vno
+              quo<lb ed="#A" n="32" break="no"/>que simili respondeo, vt in eo quasi in speculo tuam
+              <lb ed="#A" n="33"/>ipse stupiditatem &amp; nouam adhuc impietatem
+              vi<lb ed="#A" n="34" break="no"/>deas. Apostolorum tempore facta fuit Ecclesiae
+              <lb ed="#A" n="35"/>congregatio, circa legalium ceremoniarum
+              obser<pb ed="#A" n="570"/><lb ed="#A" n="1" break="no"/>uationem; quam etiam a gentibus ad fidem
+              con<lb ed="#A" n="2" break="no"/>uersis retinendam esse multi acerrime docuerunt.
+              <lb ed="#A" n="3"/>Quum enim Antiochiae facta esset hac de re sed tio
+              <lb ed="#A" n="4"/>non minima Paulo &amp; Barnabae aduersus alios, quumque in
+              <lb ed="#A" n="5"/>ipsis Hierosolymis, surrexissent quidam de haeresi
+              Phari<lb ed="#A" n="6" break="no"/>seorum qui crediderunt, dicentes, quoniam oportet circuncidi
+              <lb ed="#A" n="7"/>eos, praecipere quoque seruare legem Moysi, propter has
+              <lb ed="#A" n="8"/>turbas &amp; difficultates. Conuenerunt Apostoli &amp;
+              Senio<lb ed="#A" n="9" break="no"/>res videre de verbo hoc. Cum autem conquisitio magna
+              fie<lb ed="#A" n="10" break="no"/>ret surgens Petrus &amp;c. Quaerat nunc tecum
+              VVhita<lb ed="#A" n="11" break="no"/>kere aliquis adhuc Iudaisans, quales innumeri
+              <lb ed="#A" n="12"/>etiam post hoc Concilium fuerant, contra quos
+              <lb ed="#A" n="13"/>suos &amp; Corinthios &amp; Galatas &amp; Ephesios &amp;
+              Phi<lb ed="#A" n="14" break="no"/>Ippenses &amp; Collossenses, Paulus per Epistolas
+              ad<lb ed="#A" n="15" break="no"/>monere &amp; confirmare debuit, quaerat inquam &amp;
+              <lb ed="#A" n="16"/>dicat. Isti Apostoli &amp; Seniores ad hanc quaestionem
+              <lb ed="#A" n="17"/>terminandam congregati sunt. Aliqua authoritate
+              <lb ed="#A" n="18"/>id fecerint necesse est. Si respondeant, interno aliquo
+              <lb ed="#A" n="19"/>instinctu aut reuelatione, nos huiusmodi prorsus
+              <lb ed="#A" n="20"/>respuimus Si dicant authoritate scripturae
+              congre<lb ed="#A" n="21" break="no"/>gatos se fuisse, tumid concedunt quod nos
+              postula<lb ed="#A" n="22" break="no"/>mus. Nam tota scriptura vetus has legales
+              obserua<lb ed="#A" n="23" break="no"/>tiones manifeste commendat. Si hanc
+              tantumquae<lb ed="#A" n="24" break="no"/>stionem in veteri scriptura terminatam non fuisse
+              <lb ed="#A" n="25"/>dicant, etsi reliqua illic doceantur nulla certe
+              ra<lb ed="#A" n="26" break="no"/>tione hoc faciunt. Quid tu VVhitakere
+              huiusmo<lb ed="#A" n="27" break="no"/>di Iudaisantibus (quales etiam hodie non desunt)
+              <lb ed="#A" n="28"/>respondebis, vt Concilium Apostolicum defendas?
+              <lb ed="#A" n="29"/>Quicquid illud sit quod respondendum putaueris,
+              <lb ed="#A" n="30"/>idem tuis quaestionibus respondendum existima.
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e1528">
+              <lb ed="#A" n="31"/><milestone ed="#A" unit="p" rend="indent"/> Rursum contra Arianos Christi diuinam
+              natu<lb ed="#A" n="32" break="no"/>rum negantes Concilium Nicenum primum
+              congrega<lb ed="#A" n="33" break="no"/>tum est, contra Eutichetistas negantes duas in
+              Chri<lb ed="#A" n="34" break="no"/>sto naturas Chalcedonense. Surgant nunc Atiani
+              <lb ed="#A" n="35"/>moderni, quorum in Polonia &amp; Transsiluania
+              maxi<pb ed="#A" n="571"/><lb ed="#A" n="1" break="no"/>mus numerus est, surgant. Eutychitistae moderni
+              <lb ed="#A" n="2"/>(quales vbiquitarios &amp; brentianos esse Caluinistae
+              <lb ed="#A" n="3"/>&amp; alij lutherani scriptis libris demonstrant) &amp; u
+              <lb ed="#A" n="4"/>authore quaerant. Si Ecclesia contra horum dogmatum
+              <lb ed="#A" n="5"/>assertores congregata fuit. aliqua authori: ate id fecerit ne
+              <lb ed="#A" n="6"/>cesse est. Quaero igitur qua authoritate
+              congrege<lb ed="#A" n="7" break="no"/>tur? Si respondeant; interno aliquo spiritus instin
+              <lb ed="#A" n="8"/>ctu aut reuelatione, nos huiusmodi reuelationes
+              <lb ed="#A" n="9"/>quae extra verbum sunt prorsus respuimus vt fana
+              <lb ed="#A" n="10"/>ticas &amp;c. Si dicant authoritate scripturae
+              congrega<lb ed="#A" n="11" break="no"/>ri, tum id concedunt quod nos postulamus. Inde
+              <lb ed="#A" n="12"/>enim sequetur nostra dogmata veritati esse
+              consen<lb ed="#A" n="13" break="no"/>tanea. Nos enim ex scripturis omnia nostra
+              proba<lb ed="#A" n="14" break="no"/>mus &amp; probari volumus, quicquid Concilia
+              doce<lb ed="#A" n="15" break="no"/>ant aut definiant. Si in his tantum dogmatibus
+              Con<lb ed="#A" n="16" break="no"/>silia vetera audiri volunt, in reliquis solam scriptura,
+              <lb ed="#A" n="17"/>nulla certe ratione hoc faciunt. Quid tu iam
+              Whi<lb ed="#A" n="18" break="no"/>takere istis hominibus tuo etiam iudicio haereticis
+              <lb ed="#A" n="19"/>respondendum iudicabis, vt veterum Consiliorum
+              <lb ed="#A" n="20"/>authoritatem saluberrimam (vt Augustinus loquitur,
+              <lb ed="#A" n="21"/>tuearis? Quicquid illud sit quod respondendum
+              <lb ed="#A" n="22"/>putares idem tuis quaestionibus, respondendum
+              existi<lb ed="#A" n="23" break="no"/>ma. An non rursum vides, quomodo iterum ad aliud
+              <lb ed="#A" n="24"/>insigne impietatis praecipitium tua te haec disputatio
+              <lb ed="#A" n="25"/>pertraxit? Quid? An ita circa scripturarum
+              approba<lb ed="#A" n="26" break="no"/>tionem Conciliorum authoritatem exagitas, vt omnem
+              <lb ed="#A" n="27"/>prorsus omnium conciliorum authoritatem
+              salubenrri<lb ed="#A" n="28" break="no"/>mam pessundatam velis? Quid? Nec ipsi Concilio
+              <lb ed="#A" n="29"/>Apostolico parces?
+            </p>
+            <p xml:id="tstaed-a2wxcz-d1e1606">
+              <lb ed="#A" n="30"/><milestone ed="#A" unit="p" rend="indent"/> Ego vero tuae quaestioni, qua queris, quae
+              authori<lb ed="#A" n="31" break="no"/>tate congregetur Ecclesia, breuissime respondeo illa
+              <lb ed="#A" n="32"/>authoritate &amp; potestate quam Christus eis dedit
+              di<lb ed="#A" n="33" break="no"/>cens. Euntes docete omnes gentes &amp; rursum. Sicut misi
+              <lb ed="#A" n="34"/>me Pater &amp; ego misi vos in mundum. Et iterum quia
+              da<lb ed="#A" n="35" break="no"/>ti sunt a Christo Apostoli Pastores &amp; doctores, ad
+              consum<pb ed="#A" n="572"/><lb ed="#A" n="1" break="no"/>mationem sanctorum, id est ad confirmandos &amp;
+              re<lb ed="#A" n="2" break="no"/>dintegrandos fideles (vt illa vox Pauli <foreign xml:lang="grc">κvταρτιστι</foreign>
+              <lb ed="#A" n="3"/>&amp; <foreign xml:lang="grc">ταταρτιξων</foreign> proprie significat) ne sint fluctuantes
+              si<lb ed="#A" n="4" break="no"/>cut paruuli. Haec potestas Ecclesiae data, &amp; huius
+              po<lb ed="#A" n="5" break="no"/>testatis finis, illa authoritas est, qua freta, ad dubia
+              <lb ed="#A" n="6"/>de fide terminanda, congregatur Ecclesia, &amp; contra
+              <lb ed="#A" n="7"/>omnes haereticos ac maleferatos homine per omnes
+              <lb ed="#A" n="8"/>aetates conglegari semper solita est. Tu
+              VVhitake<lb ed="#A" n="9" break="no"/>re hanc potestatem Ecclesiae datam ignorasti? Aut
+              <lb ed="#A" n="10"/>certe eam turpiter ignorasti Doctor indoctus, aut
+              <lb ed="#A" n="11"/>nequiter dissimulasti professor infidus, &amp; veritatis
+              <lb ed="#A" n="12"/>quam profiteris praeuaricator perfidus. Nec
+              priua<lb ed="#A" n="13" break="no"/>tis reuelationibus, nec scripturae authoritate vt
+              Con<lb ed="#A" n="14" break="no"/>cilia congregentur opus est. Pastores Ecclesiarum
+              <lb ed="#A" n="15"/>sunt; sua hac in re authoritate, &amp; Apostolorum
+              ex<lb ed="#A" n="16" break="no"/>emplo vtuntur. Quid? An de tua hic laicocephalia
+              <lb ed="#A" n="17"/>somniasti, &amp; quia Concilia vetera a nullis laicis
+              <lb ed="#A" n="18"/>principibus congregata, nec vlla illorum
+              authori<lb ed="#A" n="19" break="no"/>tate collecta sunt, idcirco omni illa authoritate
+              ca<lb ed="#A" n="20" break="no"/>ruisse dices? Sed Regem aut Reginam in causis
+              Eccle<lb ed="#A" n="21" break="no"/>siasticis supremam authoritatem habere veteribus
+              Con<lb ed="#A" n="22" break="no"/>cilijs in auditum fuit. Atque haec de primo tuo
+              argu<lb ed="#A" n="23" break="no"/>mento, in quo quam multa absurde &amp; impie
+              dixe<lb ed="#A" n="24" break="no"/>ris, iudicet lector.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

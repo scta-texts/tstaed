@@ -1,0 +1,613 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 3, Caput 4</title>
+        <author ref="#per-aufuoz">Thomas Stapleton</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 3, Caput 4</title>
+          <date when="2026-12-18">Dec 18, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="A" n="cod-mi9u8x">Antwerp, 1592</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-18" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#A" n="591"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="tstaed-a2yt3c"><!-- l3c4 -->
+        <head xml:id="tstaed-a2yt3c-Hd1e99">Caput 4</head>
+        <head xml:id="tstaed-a2yt3c-Hd1e101" type="question-title">Responsio ad quartum argumentum</head>
+        <p xml:id="tstaed-a2yt3c-d1e104">
+          <lb ed="#A" n="8"/>RESPONSIO AD
+          <lb ed="#A" n="9"/>QVARTVM
+          ARGV<lb ed="#A" n="10" break="no"/>MENTVM.
+          <lb ed="#A" n="11"/>CAPVT. IIII.
+        </p>
+        <div xml:id="tstaed-a2yt3c-Dd1e115">
+          <head xml:id="tstaed-a2yt3c-Hd1e117">Sectio 1</head>
+          <div xml:id="tstaed-a2yt3c-Dd1e119">
+            <head xml:id="tstaed-a2yt3c-Hd1e121">Whitakerus</head>
+            <p xml:id="tstaed-a2yt3c-d1e123">
+              <lb ed="#A" n="12"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e128">
+              <lb ed="#A" n="13"/><milestone ed="#A" unit="p" rend="indent"/> QVARTVM nostrum Argumentum
+              huiusmo<lb ed="#A" n="14" break="no"/>di est. Si scriptura tantam in se vim ac
+              virtu<lb ed="#A" n="15" break="no"/>tem habeat, vt mentes nostras ad se rapiat, vt nobis
+              <lb ed="#A" n="16"/>penitus persuadeat, vt fidem nobis per se faciat, tum
+              <lb ed="#A" n="17"/>eam certum est per se <foreign xml:lang="grc">ἀυτόπιστον</foreign>, Canonicam &amp;
+              au<lb ed="#A" n="18" break="no"/>thenticam nobis esse. At primum verum (ergo &amp;
+              <lb ed="#A" n="19"/>secundum. De maiore nulla controuersia. Minor
+              <lb ed="#A" n="20"/>vero, scripturae testimonijs confirmari potest. Luc.
+              <lb ed="#A" n="21"/>8. 11. verbum Dei semini, compatatur: &amp; 1. Petr.
+              <lb ed="#A" n="22"/>1. 23. vocatur semen immortale. Iam vero vt semen
+              <lb ed="#A" n="23"/>sese ostendit, atque prodit tandem, fiuctumque
+              tem<lb ed="#A" n="24" break="no"/>pore suo profert; sic naturam se minis verbum,
+              di<lb ed="#A" n="25" break="no"/>uinum imitatur, seseque effert, &amp; erumpit, &amp; suam
+              <lb ed="#A" n="26"/><foreign xml:lang="grc">τὶ κργείας</foreign> declarat.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2yt3c-Dd1e168">
+            <head xml:id="tstaed-a2yt3c-Hd1e170">Stapletonus</head>
+            <p xml:id="tstaed-a2yt3c-d1e172">
+              <lb ed="#A" n="27"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e177">
+              <lb ed="#A" n="28"/><milestone ed="#A" unit="p" rend="indent"/> Egregia vero probatuo quae si fima &amp; valida
+              <lb ed="#A" n="29"/>esset, contra te maxime faceret, &amp; Ecclesiasticae
+              <pb ed="#A" n="592"/>
+              <lb ed="#A" n="1"/>praedicationis vim atque virtutem talem esse
+              pro<lb ed="#A" n="2" break="no"/>baret, qualem tu hic scripturis tribuere maximo
+              <lb ed="#A" n="3"/>conatu sed inani contendis. Semen enim de quo
+              <lb ed="#A" n="4"/>Christus loquitur Luc. 8. non est scriptura aut
+              ver<lb ed="#A" n="5" break="no"/>bum Dei scriptum, sed verbum praedicatum, quod
+              <lb ed="#A" n="6"/>auditu accipitur, vt in Promptuario nostro
+              Catho<lb ed="#A" n="7" break="no"/>lico olim ostendimus, quibus hic pauca addemus.
+              <lb ed="#A" n="8"/>Ait Christus. Exijt seminator seminare semen suum.
+              <lb ed="#A" n="9"/>Quid est hoc aliud quam exijt Deus per
+              praedica<lb ed="#A" n="10" break="no"/>tores quos misit praedicare verbum suum? Hanc
+              <lb ed="#A" n="11"/>interpretationem non recipis? Vide ergo quae
+              sequun<lb ed="#A" n="12" break="no"/>tur. Semen (ait Christus hanc parabolam
+              expo<lb ed="#A" n="13" break="no"/>nens) est verbum Dei.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e215">
+              Quod autem secus viam, hi sunt qui
+              <lb ed="#A" n="14"/>audiuut &amp;c. Rursum: Quod supra petram, hi sunt qui
+              <lb ed="#A" n="15"/>cum audierint, &amp;c. Et iterum. Quod autem in spinas
+              ce<lb ed="#A" n="16" break="no"/>cidit, hi sunt qui audierunt. At postremo. Quod autem in
+              <lb ed="#A" n="17"/>terram bonam, hi sunt qui in corde bono &amp; optimo
+              audien<lb ed="#A" n="18" break="no"/>tes &amp;c. An non vniuersa parabola, semen exponit.
+              <lb ed="#A" n="19"/>verbum Dei auditum? At quomodo audient sine
+              praedi<lb ed="#A" n="20" break="no"/>cante? ait Apostolus. Agit ergo Christus de verbo Dei
+              <lb ed="#A" n="21"/>per praedicationem audito, idque per Ecclesiae
+              prae<lb ed="#A" n="22" break="no"/>dicationem audito. Quomodo enim praedicabunt nisi
+              <lb ed="#A" n="23"/>mittantur? Quis nunc nisi stultus aut pertinax,
+              se<lb ed="#A" n="24" break="no"/>men, de quo Christus hic loquitur, verbum Dei per
+              <lb ed="#A" n="25"/>Ecclesiae ministerium perpetuo praedicandum,
+              in<lb ed="#A" n="26" break="no"/>telligi, negare volet? Quis nisi stultus aut pertinax,
+              <lb ed="#A" n="27"/>Seminis vocabulo, scripturas intelligi affirmabit!
+              <lb ed="#A" n="28"/>An non tota haec parabola de audienda verbi
+              prae<lb ed="#A" n="29" break="no"/>dicatione nos informat? &amp; quam pauci audito Dei
+              <lb ed="#A" n="30"/>verbo fructum afferunt demonstrat; idque ita vi
+              <lb ed="#A" n="31"/>rix quarta pars seminis fructificare soleat?
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e257">
+              <lb ed="#A" n="32"/><milestone ed="#A" unit="p" rend="indent"/> Qu in Icco altera tua stultitia plane puerilis
+              <lb ed="#A" n="33"/>vel dementia potius demonstratur, qui id hoc loco
+              <lb ed="#A" n="34"/>conaris ostendere, semen de quo Christus hic
+              lo<lb ed="#A" n="35" break="no"/>quitur eam vim ac virtutem habere vt mentes nostras al
+              <pb ed="#A" n="593"/>
+              <lb ed="#A" n="1"/>se rapiat vt nobis penitus persuadeat, &amp;c. Itane
+              superbe<lb ed="#A" n="2" break="no"/>haeretice etiam Christo audes contradicere? Christu.
+              <lb ed="#A" n="3"/>docet disertissime hoc semen, hoc verbum Dei,
+              vt<lb ed="#A" n="4" break="no"/>cunque seminatum &amp; praedicatum; vix ex quarta
+              <lb ed="#A" n="5"/>sua parte fructum afferre, &amp; cur id fiat, causas &amp;
+              ra<lb ed="#A" n="6" break="no"/>tiones explicat. Tu contra affirmas hoc semen,
+              <lb ed="#A" n="7"/>hoc verbum Dei de quo Christus hic loquitur, vi ac
+              <lb ed="#A" n="8"/>virtute sua mentes nostras ad se rapere, nobis penitus
+              per<lb ed="#A" n="9" break="no"/>suadere &amp;c. Posteaque adhuc disertius concludis, id
+              <lb ed="#A" n="10"/>est apeitius Christo contradicis, dicens.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e294">
+              Ex his loci
+              <lb ed="#A" n="11"/>intelligimus diuinam quandam vim, virtutem,
+              efficacita<lb ed="#A" n="12" break="no"/>tem in scripturis inesse, quae non ad aures modo perueniat,
+              <lb ed="#A" n="13"/>sed ad ipsum vsque animum, &amp; ad intimos cordis recessus
+              <lb ed="#A" n="14"/>penetret, &amp; scripturarum certissimam diuinitatem compro
+              <lb ed="#A" n="15"/>bet. Haec tu. Quis autem qui vel primis labris
+              theo<lb ed="#A" n="16" break="no"/>logiam attigerit, te non prorsus hic infanire &amp;
+              fu<lb ed="#A" n="17" break="no"/>rere dixerit? Sed de re tota plura postea. Nunc vt
+              <lb ed="#A" n="18"/>Christo contradicas, aduertendum est. Christus
+              di<lb ed="#A" n="19" break="no"/>cit verbum Dei &amp; semen istud, de quotu loqueris non
+              <lb ed="#A" n="20"/>fructificare nisi in terra bona &amp; optima, id est in corde
+              <lb ed="#A" n="21"/>bono beneque disposito, ac praeparato, a plurimis
+              <lb ed="#A" n="22"/>vero audiri, sed vel in animum non recipi, quia
+              dia<lb ed="#A" n="23" break="no"/>bolus statim ex corde aufert; vel ad tempus recipi
+              <lb ed="#A" n="24"/>moxque iterum eijci quia radices non habet; vel
+              <lb ed="#A" n="25"/>denique receptum cito suffocari. Tu contra,
+              diui<lb ed="#A" n="26" break="no"/>nam vim &amp; virtutem &amp; efficacitatem huic semini
+              <lb ed="#A" n="27"/>tribuis, vt non ad aures modo, sed ad ipsum vsque
+              <lb ed="#A" n="28"/>animum, &amp; ad intimos cordis recessus penerret, vt
+              <lb ed="#A" n="29"/>mentes nostras ad se rapiat, &amp; penitus nobis
+              per<lb ed="#A" n="30" break="no"/>suadeat. Talis enim efficacitas huic semini si inest,
+              <lb ed="#A" n="31"/>in omni terra fructificat. Si ad intimos cordis
+              re<lb ed="#A" n="32" break="no"/>cessus penetrat, a corde illud diabolus auferre non
+              <lb ed="#A" n="33"/>potest. Si mentes nostras ad se rapit, nobisque
+              <lb ed="#A" n="34"/>penicus persuadet, profecto radices habet &amp;
+              suf<lb ed="#A" n="35" break="no"/>focari non potest. Sed de hac verbi Dei efficacitate
+              <pb ed="#A" n="594"/>
+              <lb ed="#A" n="1"/>quam fingis plura mox ad finem argumenti huius
+              <lb ed="#A" n="2"/>dicentur.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e357">
+              <lb ed="#A" n="3"/><milestone ed="#A" unit="p" rend="indent"/> Citas etiam ex D. Petro, vocatur semen immortale.
+              <lb ed="#A" n="4"/>Et hic rursum ineptissime ad scriptam literam
+              tra<lb ed="#A" n="5" break="no"/>his quod de verbo Dei praedicato diserte Petrus
+              <lb ed="#A" n="6"/>dixit. Quum enim dixisset, Renati estis non ex semine
+              <lb ed="#A" n="7"/>corruptibili, humano scilicet, sed incorruptibili, diuino
+              <lb ed="#A" n="8"/>videlicet, &amp; hoc est semen gratiae, de quo Ioannes
+              <lb ed="#A" n="9"/>dixit, Omnis qui natus est ex Deo non peccat quoniam
+              se<lb ed="#A" n="10" break="no"/>men ipsius in eo manet: moxque modum addidisset,
+              <lb ed="#A" n="11"/>quo ad huius gratiae perceptionem venissent, dicens,
+              <lb ed="#A" n="12"/>per verbum Dei viui &amp; permanens in aeternum, quia per
+              <lb ed="#A" n="13"/>praedicationem verbi Dei ad Christi fidem &amp;
+              gra<lb ed="#A" n="14" break="no"/>tiam perducti fuere; ac deinde huius verbi Dei
+              fir<lb ed="#A" n="15" break="no"/>mitatem ac stabilitatem commendasset subiungens.
+              <lb ed="#A" n="16"/>Quia omnis caro vt fanum, &amp; omnis gloria eixs tanquam
+              <lb ed="#A" n="17"/>flos faeni, exaruit saenum &amp; flos eius decidit; (quibus
+              ver<lb ed="#A" n="18" break="no"/>bis omnem humanae doctrinae vanitatem &amp;
+              sterili<lb ed="#A" n="19" break="no"/>tatem sub metaphora describit) verbum autem
+              Domi<lb ed="#A" n="20" break="no"/>ni permanet in aeternum: statim seipsum exponit de
+              <lb ed="#A" n="21"/>quo verbo Dei loquatur: &amp; ait. Hoc est autem verbum
+              <lb ed="#A" n="22"/>quod euangelijatum est in vobis. Quis nunc nisi stultus
+              <lb ed="#A" n="23"/>&amp; pertinaxde scriptura vel de scripto verbo Perrum
+              <lb ed="#A" n="24"/>loqui dixerit. quando manifestissime addit, se de
+              <lb ed="#A" n="25"/>verbo euangelisato, de verbo praedicato loqui?
+              Ta<lb ed="#A" n="26" break="no"/>metsi enim e scripturis haud dubie Apostoli
+              praedi<lb ed="#A" n="27" break="no"/>cauerint, aliud tamen est ipsorum praedicatio viua
+              <lb ed="#A" n="28"/>voce facta, aliud scriptura. Neque enim vel solam
+              <lb ed="#A" n="29"/>scripturam veretem praedicauerunt, vel tota
+              scri<lb ed="#A" n="30" break="no"/>ptura noua adhuc in scriptis erat quum
+              praedica<lb ed="#A" n="31" break="no"/>tent, vel denique etiam ipsa scriptura praedicatous
+              <lb ed="#A" n="32"/>voce tradita &amp; explicata, scriptum iam Dei verbum,
+              <lb ed="#A" n="33"/>est, sed verbum praedicatum, &amp; vt Petrus hic
+              loqui<lb ed="#A" n="34" break="no"/>tur, verbum euangelisatum. Bis ergo disputator ab
+              <lb ed="#A" n="35"/>surde, in hoc vno Petri verbo peccasti.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e432">
+              Primum
+              <pb ed="#A" n="595"/>
+              <lb ed="#A" n="1"/>enim semen de quo Petrus loquitur non est ipsum
+              <lb ed="#A" n="2"/>Dei verbum, sed per Dei verbum in eo
+              renatisu<lb ed="#A" n="3" break="no"/>mus. Deinde illud verbum Dei per quod ad hoc
+              se<lb ed="#A" n="4" break="no"/>men gratiae in quo renascimur comparandum
+              per<lb ed="#A" n="5" break="no"/>uenitur, non est verbum scriptum, sed verbum,
+              <lb ed="#A" n="6"/>euangelisatum.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e450">
+              Quare quicquid de eo infers, ad
+              <lb ed="#A" n="7"/>praedicationis Ecclesiasticae vim atque energiam,
+              <lb ed="#A" n="8"/>non ad scripturae quam fingis efficacitatem valere
+              <lb ed="#A" n="9"/>debet. Sed alias nunc scripturas quas profers
+              vi<lb ed="#A" n="10" break="no"/>deamus.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2yt3c-Dd1e463">
+          <head xml:id="tstaed-a2yt3c-Hd1e465">Sectio 2</head>
+          <div xml:id="tstaed-a2yt3c-Dd1e467">
+            <head xml:id="tstaed-a2yt3c-Hd1e469">Whitakerus</head>
+            <p xml:id="tstaed-a2yt3c-d1e471">
+              <lb ed="#A" n="11"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e476">
+              <lb ed="#A" n="12"/><milestone ed="#A" unit="p" rend="indent"/> Praeterea 1. Cor. 2. 4. * Paulus ait. Oratio mea
+              <lb ed="#A" n="13"/>&amp; praedicatio mea non versata est in
+              persuasorijs<lb ed="#A" n="14" break="no"/>humanae sapientiae verbis <foreign xml:lang="grc">ἀλʼ ἐν ἀποδείξυ πεύματος.
+              <lb ed="#A" n="15"/>καὶ δυνάμεος</foreign>.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2yt3c-Dd1e492">
+            <head xml:id="tstaed-a2yt3c-Hd1e494">Stapletonus</head>
+            <p xml:id="tstaed-a2yt3c-d1e496">
+              <lb ed="#A" n="16"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e501">
+              <lb ed="#A" n="17"/><milestone ed="#A" unit="p" rend="indent"/> In hoc quoque Pauli verbo bis iterum
+              dispu<lb ed="#A" n="18" break="no"/>tator absurde peccasti. Primum enim haec Pauli
+              ora<lb ed="#A" n="19" break="no"/>tio &amp; praedicatio non erat ipsa scriptura, nec
+              Pau<lb ed="#A" n="20" break="no"/>lus ibi de libris Canonicis loquitur (de quibus hic
+              <lb ed="#A" n="21"/>disputatur) sed erat (vt ipsa verba sonant) eius
+              prae<lb ed="#A" n="22" break="no"/>dicatio viua voce ad Corinthios facta, &amp; de hac sua
+              <lb ed="#A" n="23"/>apud illos praedicatione Paulus loquitur. Cur
+              au<lb ed="#A" n="24" break="no"/>tem eius praedicatio non sit pro ipsa scriptura
+              ha<lb ed="#A" n="25" break="no"/>benda, iam iam ad verbum D. Petri diximus.
+              Alio<lb ed="#A" n="26" break="no"/>qui omnem Ecclesiasticam hodie praedicationem,
+              <lb ed="#A" n="27"/>pro scriptura Canonica VVhitakere habeto: &amp;
+              mi<lb ed="#A" n="28" break="no"/>nistrorum tuorum conciones verbum Dei quod
+              <lb ed="#A" n="29"/>non intelligunt crepantes, pro scripturi: Canonicis
+              <lb ed="#A" n="30"/>agnosci iubeto.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e535">
+              Deinde iterum in hoc Pauli verbo
+              <lb ed="#A" n="31"/>turpissime peccas, quod illa <foreign xml:lang="grc">ἀπόδαξι πνεύματος καὶ
+              <lb ed="#A" n="32"/>ἀυνάμεως</foreign>, illa ostensio spiritus &amp; virtutis, ad rem prae
+              <lb ed="#A" n="33"/>sentem nihil pertineat. Non enim illis verbis suae
+              <lb ed="#A" n="34"/>praedicationis vim &amp; efficaciam per se seorsim
+              sum<lb ed="#A" n="35" break="no"/>ptae Paulus declarat, sed adiunctam diuini spiritus
+              <pb ed="#A" n="596"/>
+              <lb ed="#A" n="1"/>cooperationem internam &amp; virtutem externam
+              <lb ed="#A" n="2"/>propter miracula &amp; prodigia per eum facta,
+              com<lb ed="#A" n="3" break="no"/>monstrat: nihilque aliud dicit, quam quod de
+              Apo<lb ed="#A" n="4" break="no"/>stolorum praedicatione Marcus scripsit. Ipsi autem
+              <lb ed="#A" n="5"/>profecti praedicauerunt Domino cooperante &amp; sermonem
+              <lb ed="#A" n="6"/>confirmante sequentibus signis. Vnde &amp; Apostolus
+              sub<lb ed="#A" n="7" break="no"/>iunxit statim. Vt fides vestra non sit in sapientia
+              homi<lb ed="#A" n="8" break="no"/>num sed in virtute Dei id est, vt fides vestra non
+              nitere<lb ed="#A" n="9" break="no"/>tur sapientia humana, neque ex sapientia humana
+              <lb ed="#A" n="10"/>ortum accipisse videretur, sed vt gratia ac potentia
+              <lb ed="#A" n="11"/>diuina niteretur, &amp; ab ea causam suam &amp;
+              principi<lb ed="#A" n="12" break="no"/>um accepisse videretur. Non enim tot populi
+              Apo<lb ed="#A" n="13" break="no"/>stolis praedicantibus ad fidem conuersi sunt propter
+              <lb ed="#A" n="14"/>Apostolorum sapientiam aut eloquentiam, neque
+              <lb ed="#A" n="15"/>etiam propter rerum ipsarum quas praedicabant
+              <lb ed="#A" n="16"/>admirabilem doctrinam (hoc enim sentire
+              pelagia<lb ed="#A" n="17" break="no"/>num esset vt mox latius dicemus) sed partim
+              pro<lb ed="#A" n="18" break="no"/>pter diuini spiritus internam cooperationem qua
+              <lb ed="#A" n="19"/>sua gratia corda tangebat, partim propter varia
+              <lb ed="#A" n="20"/>miracula diuina virtute facta, quae illorum verbis
+              <lb ed="#A" n="21"/>ac praedicationi authoritatem conciliabant;
+              ani<lb ed="#A" n="22" break="no"/>mosque audientium vt externum quoddam
+              me<lb ed="#A" n="23" break="no"/>dium vehementer commouebant, vt diuinae
+              gra<lb ed="#A" n="24" break="no"/>tiae ductum intus in corde operantis tanto suanius
+              <lb ed="#A" n="25"/>arque facilius sequerentur.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2yt3c-Dd1e611">
+          <head xml:id="tstaed-a2yt3c-Hd1e613">Sectio 3</head>
+          <div xml:id="tstaed-a2yt3c-Dd1e615">
+            <head xml:id="tstaed-a2yt3c-Hd1e617">Whitakerus</head>
+            <p xml:id="tstaed-a2yt3c-d1e619">
+              <lb ed="#A" n="26"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e624">
+              <lb ed="#A" n="27"/><milestone ed="#A" unit="p" rend="indent"/> Luc. 24. 32. Duo illi discipuli quibus
+              Emmi<lb ed="#A" n="28" break="no"/>nutem profecturis Christus in via apparuit, ita
+              in<lb ed="#A" n="29" break="no"/>ter se, postquam Christus ab eorum conspectu
+              abla<lb ed="#A" n="30" break="no"/>tus fuerat, collocuti sunt. Nonne cor nostrum
+              arde<lb ed="#A" n="31" break="no"/>bat in nobis. <foreign xml:lang="grc">κνιομένη ἂν τὶ ἡμῖν</foreign>, dum loque returnobis
+              <lb ed="#A" n="32"/>in via, &amp; cum adaperiret nobis Scripturas?
+            </p>
+          </div>
+          <div xml:id="tstaed-a2yt3c-Dd1e645">
+            <head xml:id="tstaed-a2yt3c-Hd1e647">Stapletonus</head>
+            <p xml:id="tstaed-a2yt3c-d1e649">
+              <lb ed="#A" n="33"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e654">
+              <lb ed="#A" n="34"/><milestone ed="#A" unit="p" rend="indent"/> Et hic quoque locus nihil ad rhombum: sed &amp;
+              <pb ed="#A" n="597"/>
+              <lb ed="#A" n="1"/>in eo quoque bis peccasti. Nam neque ex
+              audi<lb ed="#A" n="2" break="no"/>tis (mulco minus priuatim lectis vt tu ex his
+              lo<lb ed="#A" n="3" break="no"/>cis concludere vis) scripturis, sed ex scripturarum
+              <lb ed="#A" n="4"/>adapertione, explicatione, tractatione mirifica
+              <lb ed="#A" n="5"/>quam ipse Christus Dominus fecit, cor eorum ar
+              <lb ed="#A" n="6"/>debat in ipsis (aiunt enim cum loqueretur nobis &amp;
+              <lb ed="#A" n="7"/>aperiret Scripturas); neque etiam hic ardor cordis
+              <lb ed="#A" n="8"/>aut tam vehementes animi motus quos in seipus
+              <lb ed="#A" n="9"/>sentiebant, ab externa illa &amp; auribus percepta
+              scri<lb ed="#A" n="10" break="no"/>pturarum explicatione, sed ab ipsa Dei gratia intus
+              <lb ed="#A" n="11"/>cor mouente &amp; excitante, huicque externae
+              scri<lb ed="#A" n="12" break="no"/>pturarum tractationi sese inserente &amp; cooperante,
+              cau<lb ed="#A" n="13" break="no"/>sam proprie acceperunt. His igitur duabus de causis,
+              <lb ed="#A" n="14"/>nihil hic locus ad rem praesentem facit. Non
+              pro<lb ed="#A" n="15" break="no"/>bat inquam in ipsis scripturis (vt tu concludis)
+              il<lb ed="#A" n="16" break="no"/>lam vim &amp; energiam inesse, vt mentes nostras ad se
+              <lb ed="#A" n="17"/>rapiant penitusque persuadeant: sed si in externo
+              <lb ed="#A" n="18"/>aliquo haec vis &amp; energia praecise ponenda esset
+              <lb ed="#A" n="19"/>(quae sine manifesto pelagianismo poni non potest)
+              <lb ed="#A" n="20"/>in ipsa scripturarum praedicatione &amp; tractatione,
+              <lb ed="#A" n="21"/>non in ipsis scripturis ponenda esset.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2yt3c-Dd1e709">
+          <head xml:id="tstaed-a2yt3c-Hd1e711">Sectio 4</head>
+          <div xml:id="tstaed-a2yt3c-Dd1e713">
+            <head xml:id="tstaed-a2yt3c-Hd1e715">Whitakerus</head>
+            <p xml:id="tstaed-a2yt3c-d1e717">
+              <lb ed="#A" n="22"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e722">
+              <lb ed="#A" n="23"/><milestone ed="#A" unit="p" rend="indent"/> Heb. 4. 12. Verbum Dei (inquit Apostolus) vi¬4
+              <lb ed="#A" n="24"/>num est &amp; efficax, <foreign xml:lang="grc">ζῶν καὶ ἐνκργὴς</foreign>, &amp; quouis
+              gla<lb ed="#A" n="25" break="no"/>dio ancipiti penetrantius, ac pertingit vsque ad
+              di<lb ed="#A" n="26" break="no"/>uisionem animae simul ac spiritus, compagum
+              <lb ed="#A" n="27"/>que &amp; medullarum, &amp; dijudicat cogitationes &amp;
+              con<lb ed="#A" n="28" break="no"/>ceptiones cordis.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2yt3c-Dd1e743">
+            <head xml:id="tstaed-a2yt3c-Hd1e745">Stapletonus</head>
+            <p xml:id="tstaed-a2yt3c-d1e747">
+              <lb ed="#A" n="29"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e752">
+              <lb ed="#A" n="30"/><milestone ed="#A" unit="p" rend="indent"/> Hic vero locus omnium est a re proposita
+              alie<lb ed="#A" n="31" break="no"/>nissimus. Tametsi enim a quibusdam perfunctorie
+              <lb ed="#A" n="32"/>&amp; prima tantum facie verba Pauli spectantibus, de
+              <lb ed="#A" n="33"/>verbo Dei creato seu scripto seu praedicato haec
+              ver<lb ed="#A" n="34" break="no"/>ba intelligantur, tamen totum Pauli textum paulo
+              <lb ed="#A" n="35"/>diligentius intuentibus manifestissimum est,
+              eun<pb ed="#A" n="598"/><lb ed="#A" n="1" break="no"/>de verbo Dei increato, seu de filioDei loqui, quod
+              <lb ed="#A" n="2"/>vel verba statim subsequentia perspicue ostendunt,
+              <lb ed="#A" n="3"/>&amp; illorum tarditatem qui aliter acceperunt,
+              excu<lb ed="#A" n="4" break="no"/>tere debebant. Sequitur enim. Et non est vlla creatura
+              <lb ed="#A" n="5"/>inuisibilis in conspectu eius. omnia autem nuda &amp; aperta
+              <lb ed="#A" n="6"/>sunt oculis eius, ad quen nobis est sermo: id est, cui a
+              no<lb ed="#A" n="7" break="no"/>bis reddenda est ratio, vt textus Syriacus vertit, &amp;
+              <lb ed="#A" n="8"/>optimi interpretes exponunt.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e787">
+              Deinde ex his verbis
+              <lb ed="#A" n="9"/>infert Apostolus. Rabentes ergo pontificem magnum qui
+              <lb ed="#A" n="10"/>penetrauit coelos, Iesum filium Dei, teneamus spei nostrae
+              con<lb ed="#A" n="11" break="no"/>fessionem. De verbo Dei creato talis conclusio sequi
+              <lb ed="#A" n="12"/>non posset.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e798">
+              Deinde verbis ante citatis ea praemisit,
+              <lb ed="#A" n="13"/>quae verba subsequentia non nisi ad verbum Dei
+              <lb ed="#A" n="14"/>increatum, Christum ipsum, pertinere posse
+              de<lb ed="#A" n="15" break="no"/>monstrant. Dixerat enim: Festinemus ingredi in illam
+              <lb ed="#A" n="16"/>requem: id est, torporem omnem excutiamus: vt ne
+              <lb ed="#A" n="17"/>in id ipsum quis incidat incredulitatis exemplum, id est, ne
+              <lb ed="#A" n="18"/>idem patiamur quod increduli illi &amp; rebelles in
+              <lb ed="#A" n="19"/>veteri Testamento passi sunt: moxque subiungit vt
+              <lb ed="#A" n="20"/>iustam huius timoris causam variam &amp;
+              admirabi<lb ed="#A" n="21" break="no"/>lem potentiam Christi, per quem ingredi in illam
+              <lb ed="#A" n="22"/>requiem debemus, &amp; ad cuius iudicium &amp; tribunal
+              <lb ed="#A" n="23"/>omnes nos astare oportet. Sic hunc locum veteres
+              <lb ed="#A" n="24"/>omnes latini &amp; graeci exponunt: Nec alium sensum
+              <lb ed="#A" n="25"/>litera Apostolica penitius introspecta admittit.
+              <lb ed="#A" n="26"/>Quare hic locus nihil prorsus ad re praesentem facit.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e832">
+              <lb ed="#A" n="27"/><milestone ed="#A" unit="p" rend="indent"/> Sed etsi de verbo Dei creato locus
+              intelligere<lb ed="#A" n="28" break="no"/>tur, non tamen sequitur de verbo scripto siue de
+              <lb ed="#A" n="29"/>scriptura hoc intelligi debere, cum aeque ad verbum
+              <lb ed="#A" n="30"/>Dei sublimi authontate praedicatum ea referri
+              pos<lb ed="#A" n="31" break="no"/>sint ac debeant. Ac demum has admirabi les virtutes
+              <lb ed="#A" n="32"/>nec scriptum nec praedicatum Dei verbum sua
+              ali<lb ed="#A" n="33" break="no"/>qua vi &amp; energia habet, sed propter cooperantem
+              mi<lb ed="#A" n="34" break="no"/>nisterio verbi spiritum Dei, sine qua cooperatione
+              <lb ed="#A" n="35"/>interna, sermo Dei adeo corda non penetrat, vt a
+              <pb ed="#A" n="599"/>
+              <lb ed="#A" n="1"/>quam multis penitus despiciatur. Ita nulla ratione
+              <lb ed="#A" n="2"/>aut modo hic te locus iuuare, aut tuae absurditati
+              <lb ed="#A" n="3"/>patrocinari potest. Sequitur nunc adhuc aliud &amp;
+              <lb ed="#A" n="4"/>vltimum quod adfers testimonium.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2yt3c-Dd1e868">
+          <head xml:id="tstaed-a2yt3c-Hd1e870">Sectio 5</head>
+          <div xml:id="tstaed-a2yt3c-Dd1e872">
+            <head xml:id="tstaed-a2yt3c-Hd1e874">Whitakerus</head>
+            <p xml:id="tstaed-a2yt3c-d1e876">
+              <lb ed="#A" n="5"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e881">
+              <lb ed="#A" n="6"/><milestone ed="#A" unit="p" rend="indent"/> 1. Cor. 14. 24. 25. Si omnes prophetent (inquit
+              <lb ed="#A" n="7"/>Paulus) ingrediatur autem infidelis quispiam, aut)
+              <lb ed="#A" n="8"/>idiota, arguitur ab omnibus, dijudicatur ob omnibus
+              <lb ed="#A" n="9"/>&amp; ita occulta cordis eius manifesta fiunt, atque ita pro
+              <lb ed="#A" n="10"/>cidens in faciem adorabit Deum, renuncians Deun
+              <lb ed="#A" n="11"/>vere in vobis esse.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2yt3c-Dd1e899">
+            <head xml:id="tstaed-a2yt3c-Hd1e901">Stapletonus</head>
+            <p xml:id="tstaed-a2yt3c-d1e903">
+              <lb ed="#A" n="12"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e908"><lb ed="#A" n="13"/><milestone ed="#A" unit="p" rend="indent"/> Disputator ridicule. Vestras igitur hodie
+              pro<lb ed="#A" n="14" break="no"/>phetias, quas apud vos Puritani nequicquam
+              relu<lb ed="#A" n="15" break="no"/>ctantibus infulatis vestris ac laruatis episcopis,
+              exer<lb ed="#A" n="16" break="no"/>cere volunt, hoc verbum Dei esse vis, imo ipsas
+              Cano<lb ed="#A" n="17" break="no"/>nicas scripturas esse vis, quarum hic vim &amp; energiam
+              <lb ed="#A" n="18"/>efficacissimam nobis comprobare contendis? Quid?
+              <lb ed="#A" n="19"/>An vel illae prophetiae, de quibus ibi Paulus
+              loqui<lb ed="#A" n="20" break="no"/>tur, vel vestrae aut vestrorum hodie insanae voces quas
+              <lb ed="#A" n="21"/>prophetias quoque vocatis, scripturae Canonicae eramt?
+              <lb ed="#A" n="22"/>An oblitus es de scripturis Canonicis probare te velle,
+              <lb ed="#A" n="23"/>earum vim ac virtutem tantam esse, vt intimos animi
+              re<lb ed="#A" n="24" break="no"/>cessus penetrent, &amp;c. An donum illud prophetiae in
+              <lb ed="#A" n="25"/>prima Ecclesia datum, de cuius recto vsu Paulus
+              il<lb ed="#A" n="26" break="no"/>hic disputat, erat donum scribendi scripturas
+              Ca<lb ed="#A" n="27" break="no"/>nonicas? Aut scripturas illi tunc exponebant, ac
+              <lb ed="#A" n="28"/>non potius ea quae alij ex dono linguarum
+              dixe<lb ed="#A" n="29" break="no"/>rant?
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e947">An non erat temporarium &amp; extraordinarium
+              <lb ed="#A" n="30"/>ddnum ad neophytorum consolationem, &amp; ad
+              pri<lb ed="#A" n="31" break="no"/>uatas exhortationes institutum? Sed illa verba
+              ma<lb ed="#A" n="32" break="no"/>gis velle premere videris, quae &amp; ideo distincta
+              lite<lb ed="#A" n="33" break="no"/>ra notari voluisti; Occulta cordis eius manifesta Eunt.
+              <lb ed="#A" n="34"/>Et quid hoc ad rhombum? An vis vt scripturae
+              ho<lb ed="#A" n="35" break="no"/>die Canonicae occulta cordis auditorum vel
+              lecto<lb ed="#A" n="36" break="no"/>rum manifestent, sicuti tunc prophetae illi inter
+              pre<pb ed="#A" n="600"/><lb ed="#A" n="1" break="no"/>phetandum manifestabant? An vestri hodie
+              con<lb ed="#A" n="2" break="no"/>cionatores occulta cordis suorum reuelant? An
+              au<lb ed="#A" n="3" break="no"/>ditorum suorum vel scrupulos de fide, vel errores
+              <lb ed="#A" n="4"/>animo latentes, vel occultas cupiditates &amp; vatias
+              <lb ed="#A" n="5"/>imperfectiones astantibus publice manifestant?
+              <lb ed="#A" n="6"/>Talis enim erat illa occultorum manifestatio inter
+              <lb ed="#A" n="7"/>prophetandum, vt conuinceretur ab omnibus; vt
+              diju<lb ed="#A" n="8" break="no"/>dicaretur ab omnibus, id est, vt omnes praesentes eum
+              <lb ed="#A" n="9"/>de occultis erroribus aut malis affectibus per
+              pro<lb ed="#A" n="10" break="no"/>phetiam, non ad confusionem, sed ad emendationem
+              <lb ed="#A" n="11"/>reuelatis, conuincere &amp; dijudicare, qualisque esset
+              <lb ed="#A" n="12"/>manifeste cognoscere possent. Hoc enim aut
+              infi<lb ed="#A" n="13" break="no"/>deles aut idiotae tantum passi sunt. Infideles vt
+              con<lb ed="#A" n="14" break="no"/>uerterentur, idiotae vt instruerentur. Sed tu pro tua
+              <lb ed="#A" n="15"/>sapientia, nec verbum ipsum increatum, nec verbi
+              <lb ed="#A" n="16"/>praedicationem viua voce factam, nec prophetiam
+              <lb ed="#A" n="17"/>illam temporaneam, a scripturis Canonicis
+              distin<lb ed="#A" n="18" break="no"/>guere potes. Quod enim de illis dicitur, de istis dici
+              <lb ed="#A" n="19"/>arbitraris. Ita omnia tibi scripturas sonant,
+              quae<lb ed="#A" n="20" break="no"/>cunque in scipturis de verbo Dei dicuntur. Sed
+              <lb ed="#A" n="21"/>nunc quid ex his omnibus concludas,
+              considetan<lb ed="#A" n="22" break="no"/>dum est.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2yt3c-Dd1e1016">
+          <head xml:id="tstaed-a2yt3c-Hd1e1018">Sectio 6</head>
+          <div xml:id="tstaed-a2yt3c-Dd1e1020">
+            <head xml:id="tstaed-a2yt3c-Hd1e1022">Whitakerus</head>
+            <p xml:id="tstaed-a2yt3c-d1e1024">
+              <lb ed="#A" n="23"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e1029">
+              <lb ed="#A" n="24"/><milestone ed="#A" unit="p" rend="indent"/> Ex his omnibus locis intelligimus, diuinam
+              <lb ed="#A" n="25"/>quandam vim, virtutem, efficacitatem in scripturis
+              <lb ed="#A" n="26"/>inesse, quae non ad aures modo perueniat, sed ad
+              <lb ed="#A" n="27"/>ipsum vsque animum, &amp; ad intimos cordis recessus
+              <lb ed="#A" n="28"/>penetret, &amp; scripturarum certissimam diuinitatem
+              <lb ed="#A" n="29"/>comprobet. Scriptura ergo quae talem in se vim
+              <lb ed="#A" n="30"/>habet, quaeque tam palam se prodit, arguit,
+              confir<lb ed="#A" n="31" break="no"/>mat, nobis de sua veritate persuadet, omnino
+              Cano<lb ed="#A" n="32" break="no"/>nica per se &amp; authentica est.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2yt3c-Dd1e1053">
+            <head xml:id="tstaed-a2yt3c-Hd1e1055">Stapletonus</head>
+            <p xml:id="tstaed-a2yt3c-d1e1057">
+              <lb ed="#A" n="33"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e1062">
+              <lb ed="#A" n="34"/><milestone ed="#A" unit="p" rend="indent"/> Duplicem conclusionem facis, plusquam
+              dupli<lb ed="#A" n="35" break="no"/>ci errore &amp; absurditate faecundam. Primum enim
+              <pb ed="#A" n="601"/>
+              <lb ed="#A" n="1"/>non ex his locis vllam scripturarum vim ac
+              virtu<lb ed="#A" n="2" break="no"/>tem omnino intelligimus, quandoquidem ex his
+              <lb ed="#A" n="3"/>locis omnibus ne vnus quidem de scripturis
+              loqui<lb ed="#A" n="4" break="no"/>tur, vt iam in singulis ostensum est.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e1081">
+              Deinde si in
+              <lb ed="#A" n="5"/>scripturis ipsis tantam vim ponis, quid aget, quid
+              <lb ed="#A" n="6"/>efficiet diuini Spiritus interna operatio? Si scriptura
+              <lb ed="#A" n="7"/>persuadet penitus, si mentes nostras ad se rapit, si ad
+              <lb ed="#A" n="8"/>ipsum vsque animum &amp; intimos cordis recessus
+              <lb ed="#A" n="9"/>penetrat, quid amplius facit Spiritus sanctus? An
+              <lb ed="#A" n="10"/>non hoc est mysterium iniquitatis, in litera scripta
+              cer<lb ed="#A" n="11" break="no"/>tissimam diuinitatem (sic enim loqueris) collocare?
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e1099">
+              <lb ed="#A" n="12"/>Porro si ex his locis sequitur verbum Dei omnem
+              <lb ed="#A" n="13"/>hanc vim &amp; operationem habere, verbum
+              praedi<lb ed="#A" n="14" break="no"/>catum seu praedicatio Ecclesiastica totam illam vim
+              <lb ed="#A" n="15"/>habebit. Plaeraque enim ex locis a te citatis de
+              ver<lb ed="#A" n="16" break="no"/>bo praedicato loquuntur, vt ostensum est. Illud si
+              <lb ed="#A" n="17"/>nos Ecclesiasticae praedicationi tribueremus,
+              bla<lb ed="#A" n="18" break="no"/>sphemiam clamares, &amp; mysterium iniquitatis, &amp;
+              <lb ed="#A" n="19"/>Spiritum sanctum a nobis remoueri: quae omnia
+              <lb ed="#A" n="20"/>nobis in praecedentibus impegisti. Tu quum
+              scri<lb ed="#A" n="21" break="no"/>pturis idem tribuas, cur non &amp; in te blasphemiam
+              <lb ed="#A" n="22"/>ac caetera proclamabimus?
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e1126">
+              Rursum scripturae
+              vo<lb ed="#A" n="23" break="no"/>ces &amp; verba quid aliud sunt, quam doctrina
+              verita<lb ed="#A" n="24" break="no"/>tis externa? Huic ergo externae doctrinae tu tantam
+              <lb ed="#A" n="25"/>vim tribuis, quanta iam dicta est? Atqui
+              Pelagia<lb ed="#A" n="26" break="no"/>num hoc prorsus est. Illius enim pestilentissimi er
+              <lb ed="#A" n="27"/>roris haec vna particula fuit, vt ad fidem
+              caete<lb ed="#A" n="28" break="no"/>rasque virtutes comparandas non aliquo interno
+              <lb ed="#A" n="29"/>Dei adiu:orio, sed doctrina tantum externa &amp;
+              ex<lb ed="#A" n="30" break="no"/>emplis Christi ac sanctorum opus esset. Ille
+              qui<lb ed="#A" n="31" break="no"/>dem vt internum gratiae adiutorium excluderet
+              <lb ed="#A" n="32"/>(quod &amp; tuus* Caluinus admittere recusat) hoc
+              <lb ed="#A" n="33"/>docuit. Tu vt scripturarum maiestatem indigneat
+              <lb ed="#A" n="34"/>que praepostere extollas, idem doces. Finis quidem
+              <lb ed="#A" n="35"/>ac scopus diuersus, sed error &amp; falsitas eadem. Nec
+              <pb ed="#A" n="602"/>
+              <lb ed="#A" n="1"/>adeo refert in quod latus erranter diuertat, qui a
+              <lb ed="#A" n="2"/>recta via aberrat. Ex omni enim parte error est.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e1163">
+              <lb ed="#A" n="3"/>Praeterea si tanta scripturarum vis est, vt penitus
+              <lb ed="#A" n="4"/>persuadeat, atque adeo (vt ex eo infers) palam se
+              pro<lb ed="#A" n="5" break="no"/>dat, arguat, confirmet, tum omnes (vt tuis verbis de
+              <lb ed="#A" n="6"/>Ecclesiae iudicio supra prolatis vtar) qui scripturas
+              <lb ed="#A" n="7"/>legerent, continuo crederent. An oblitus es contra
+              Ec<lb ed="#A" n="8" break="no"/>clesiae iudicium sic ratiocinatum te esse? Si Ecclesiae
+              <lb ed="#A" n="9"/>iudicium perpetuo faceret, vt Canonica quoad nos
+              <lb ed="#A" n="10"/>esset scriptura, tum omnes qui hoc ex Ecclesia audirem,
+              <lb ed="#A" n="11"/>contindo crederent. Simili te nunc argumento
+              pre<lb ed="#A" n="12" break="no"/>mo. Si scripturarum tanta vis est, vt semetipsam palam
+              <lb ed="#A" n="13"/>prodat, arguat, confirmet, nobisque de sua veritate
+              persua<lb ed="#A" n="14" break="no"/>deat, ideoque per se Canonica &amp; omnino authentica est (quae
+              <lb ed="#A" n="15"/>tua verba sunt) tum omnes qui eam legerent aut
+              <lb ed="#A" n="16"/>audirent continuo crederent. At quam innumeri
+              <lb ed="#A" n="17"/>sunt non solum Iudaei &amp; infideles, sed etiam ex
+              <lb ed="#A" n="18"/>Christianis ipsis, qui vel omnes scripturas, tametsi
+              <lb ed="#A" n="19"/>eas viderint ac legerint; vel partes aliquas vt vos
+              <lb ed="#A" n="20"/>hodie alijque olim varij haeretici, prorsus abnegent
+              <lb ed="#A" n="21"/>&amp; recipere recusent? . Vides ergo quam sunt tua
+              <lb ed="#A" n="22"/>argumenta plumbea, quam ficulnea, &amp; quae in
+              <lb ed="#A" n="23"/>teipsum facile retorquentur.
+            </p>
+            <p xml:id="tstaed-a2yt3c-d1e1211">
+              Caeterum de hac
+              <lb ed="#A" n="24"/>materia, an scripturae per seipsas de seipsis fidem
+              <lb ed="#A" n="25"/>facere queant, suaque propria luce semetipsas
+              <lb ed="#A" n="26"/>commendare &amp; authenticas facere, iam in
+              praece<lb ed="#A" n="27" break="no"/>dentibus contra te disputatum satis est.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

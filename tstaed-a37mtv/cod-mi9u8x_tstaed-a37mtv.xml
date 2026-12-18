@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 3, Caput 11</title>
+        <author ref="#per-aufuoz">Thomas Stapleton</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 3, Caput 11</title>
+          <date when="2026-12-18">Dec 18, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="A" n="cod-mi9u8x">Antwerp, 1592</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-18" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#A" n="644"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="tstaed-a37mtv"><!-- l3c11 -->
+        <head xml:id="tstaed-a37mtv-Hd1e99">Caput 11</head>
+        <head xml:id="tstaed-a37mtv-Hd1e101" type="question-title">Responsio ad undecimum argumentum</head>
+        <p xml:id="tstaed-a37mtv-d1e104">
+          <pb ed="#A" n="644"/>
+          <lb ed="#A" n="1"/>RESPONSIO AD
+          <lb ed="#A" n="2"/>ARGVMENTVM
+          VN<lb ed="#A" n="3" break="no"/>DECIMVM.
+          <lb ed="#A" n="4"/>CAPVT. XI.
+        </p>
+        <div xml:id="tstaed-a37mtv-Dd1e117">
+          <head xml:id="tstaed-a37mtv-Hd1e119">Sectio 1</head>
+          <div xml:id="tstaed-a37mtv-Dd1e121">
+            <head xml:id="tstaed-a37mtv-Hd1e123">Whitakerus</head>
+            <p xml:id="tstaed-a37mtv-d1e125">
+              <lb ed="#A" n="5"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a37mtv-d1e130">
+              <lb ed="#A" n="6"/><milestone ed="#A" unit="p" rend="indent"/> VNDECIMVM nostrum argumentum
+              sumi<lb ed="#A" n="7" break="no"/>tur ex verbis vltimis quinti capitis Euangelij
+              <lb ed="#A" n="8"/>secundum Ioannem, quae sunt huiusmodi. Si non
+              <lb ed="#A" n="9"/>creditis scriptis Moysi, quomodo credetis verbis meis?
+              in<lb ed="#A" n="10" break="no"/>quit Christus ad Iudaeos. Vnde sic concludo. Qui
+              <lb ed="#A" n="11"/>non credunt Scripturis ipsis, ne Christi quidem
+              te<lb ed="#A" n="12" break="no"/>stimonio credent, multo minus adduci poterunt,
+              <lb ed="#A" n="13"/>vt fidem habeant voci &amp; verbis Ecclesiae.
+            </p>
+          </div>
+          <div xml:id="tstaed-a37mtv-Dd1e152">
+            <head xml:id="tstaed-a37mtv-Hd1e154">Stapletonus</head>
+            <p xml:id="tstaed-a37mtv-d1e156">
+              <lb ed="#A" n="14"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a37mtv-d1e161">
+              <lb ed="#A" n="15"/><milestone ed="#A" unit="p" rend="indent"/> Quod Christus ludaeis dixit, hoc secundum
+              eo<lb ed="#A" n="16" break="no"/>rum opinionem dixit, qui pluris faciebant Moysem
+              <lb ed="#A" n="17"/>quam Christum. Itaque argumentum est a maiori
+              <lb ed="#A" n="18"/>quidem negatiue non absolute: sed tantum iuxia
+              <lb ed="#A" n="19"/>eorum peruersam opinionem; Alioqui si tu
+              abso<lb ed="#A" n="20" break="no"/>lutam esse comparationem vis, &amp; argumentum a
+              <lb ed="#A" n="21"/>maiori absolute, age &amp; Iudaeos doce contra
+              Chri<lb ed="#A" n="22" break="no"/>stum argumentari, vt suum Moysem Christo
+              prae<lb ed="#A" n="23" break="no"/>ponant, literasque Moysaicas Euangelio &amp; doctrinae
+              <lb ed="#A" n="24"/>Christi anteferant. Ita tu quid vel absurdissimum
+              ma<lb ed="#A" n="25" break="no"/>ximeque impium ex tua collectione sequatur nihil
+              pen<lb ed="#A" n="26" break="no"/>si habes, modo aliquam argumenti speciem
+              confi<lb ed="#A" n="27" break="no"/>cias. Quid enim? An vere existimas neminem posse
+              <lb ed="#A" n="28"/>in Christum credere, nisi prius Moysaicis literis
+              <lb ed="#A" n="29"/>credat? Ergo gentiles omnes qui de literis
+              Moysai<lb ed="#A" n="30" break="no"/>cis nihil audierunt, ab agnitione Christi excludes,
+              <lb ed="#A" n="31"/>&amp; solos Iudaeos Christianae doctrinae capaces esse
+              <lb ed="#A" n="32"/>affirmabis? Vel Moysaicas literas prius esse ab
+              ho<pb ed="#A" n="645"/><lb ed="#A" n="1" break="no"/>mine ethnico addiscendas &amp; credendas dices, ante
+              <lb ed="#A" n="2"/>quam Christi testimonio &amp; doctrinae credat?
+              Apa<lb ed="#A" n="3" break="no"/>ge cum his tuis Iudaismis; &amp; conclusionibus ad
+              <lb ed="#A" n="4"/>summam impietatem trahentibus. Petrus Corne
+              <lb ed="#A" n="5"/>lium hominem gentilem Christi fidem docuit &amp;
+              <lb ed="#A" n="6"/>baptisauit, literis adhuc Moysaicis nihil imbutum.
+              <lb ed="#A" n="7"/>Sic Paulus vna concione in Areopago Atheniensi,
+              <lb ed="#A" n="8"/>facta quosdam sibi adiunxit &amp; ad fidem pertraxit,
+              <lb ed="#A" n="9"/>de literis Moysaicis nulla adhuc facta mentione.
+            </p>
+            <p xml:id="tstaed-a37mtv-d1e224">
+              <lb ed="#A" n="10"/>Deinde si tua collectio aliquid valeret, de solo
+              Pen<lb ed="#A" n="11" break="no"/>tateucho valeret, non de scripturis indefinite aut in
+              <lb ed="#A" n="12"/>vniuersum. Sed nihil minus quam hanc tuam
+              de<lb ed="#A" n="13" break="no"/>mentiam in illis verbis Christus Dominus docere
+              <lb ed="#A" n="14"/>voluit. Iudaeorum tantummodo peruicaciam
+              re<lb ed="#A" n="15" break="no"/>tundit, qui de suo Moyse gloriantes, illius literis
+              <lb ed="#A" n="16"/>plus tribuebant quam testimonio Christi, tot
+              illustri<lb ed="#A" n="17" break="no"/>bus miraculis &amp; ipsis literis Moysaicis confirmato.
+              <lb ed="#A" n="18"/>At habes interpretes qui haec verba ex tua
+              senten<lb ed="#A" n="19" break="no"/>tia exponunt. Illos videamus.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a37mtv-Dd1e250">
+          <head xml:id="tstaed-a37mtv-Hd1e252">Sectio 2</head>
+          <div xml:id="tstaed-a37mtv-Dd1e254">
+            <head xml:id="tstaed-a37mtv-Hd1e256">Whitakerus</head>
+            <p xml:id="tstaed-a37mtv-d1e258">
+              <lb ed="#A" n="20"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a37mtv-d1e263">
+              <lb ed="#A" n="21"/><milestone ed="#A" unit="p" rend="indent"/> Iansenius Papista ait esse argumentum a maiori
+              <lb ed="#A" n="22"/>quia sicut firmius est quod mandatur literis, ita est
+              culpa<lb ed="#A" n="23" break="no"/>bilius &amp; maius non credere scriptis, quam non credere
+              ver<lb ed="#A" n="24" break="no"/>bis. Et Theophylactus hunc locum sic interpreta
+              <lb ed="#A" n="25"/>tur. Si non creditis verbis scriptis, quomodo credetis verbis
+              <lb ed="#A" n="26"/>meis non scriptis? <foreign xml:lang="grc">Ουπιστιύετι τοῖς γιγραμμίνοις, καὶ πῶς
+              <lb ed="#A" n="27"/>πισεύσατι τοῖς ἱμοῖς ἀγράφοις ῥήμασιν</foreign>; Constat ergo eos
+              <lb ed="#A" n="28"/>qui ipsarum scripturarum authoritate non
+              com<lb ed="#A" n="29" break="no"/>mouentur, vt eos pura fide complectantur, nulla
+              <lb ed="#A" n="30"/>alia ratione vel authoritate ad credendum induci
+              <lb ed="#A" n="31"/>commouerique posse.
+            </p>
+          </div>
+          <div xml:id="tstaed-a37mtv-Dd1e294">
+            <head xml:id="tstaed-a37mtv-Hd1e296">Stapletonus</head>
+            <p xml:id="tstaed-a37mtv-d1e298">
+              <lb ed="#A" n="32"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a37mtv-d1e303">
+              <lb ed="#A" n="33"/><milestone ed="#A" unit="p" rend="indent"/> Iansenium modernum scriptorem, insigni
+              im<lb ed="#A" n="34" break="no"/>pudentia mutilasti, &amp; omnium haereticorum more
+              <lb ed="#A" n="35"/>Catholici authoris orthodoxam expositionem
+              de<pb ed="#A" n="646"/><lb ed="#A" n="1" break="no"/>truncatam protulisti, quae si integra prolata fuisset
+              <lb ed="#A" n="2"/>tuam collectionem nihil omnino iuuasset, imo
+              <lb ed="#A" n="3"/>vanam &amp; inanem esse ostendisset. Sic enim apud
+              <lb ed="#A" n="4"/>eum post verba a te citata immediate sequitur. Est
+              <lb ed="#A" n="5"/>ergo sensus. Si non creditis etiam scriptis Moysi, quorum
+              ta<lb ed="#A" n="6" break="no"/>men authoritas, sicut &amp; authoris, semper apud vos fuit
+              sa<lb ed="#A" n="7" break="no"/>crosancta, quomodo credetis non scriptis verbis meis, qui tam
+              <lb ed="#A" n="8"/>exigua sum apud vos authoritate? Haec ille.
+            </p>
+            <p xml:id="tstaed-a37mtv-d1e332">
+              Vides ergo
+              <lb ed="#A" n="9"/>quod doceat argumentum quidem esse a maiore,
+              <lb ed="#A" n="10"/>sed ex opinione illorum, non simpliciter: plane
+              <lb ed="#A" n="11"/>eo modo quo diximus. Sed nec Theophylacti
+              <lb ed="#A" n="12"/>verba integre prolata, quem adhuc turpius
+              macu<lb ed="#A" n="13" break="no"/>lasti causam tuam iuuant. Haec enim eius integra
+              <lb ed="#A" n="14"/>sententia est. <foreign xml:lang="grc">ἐκεῖνος φησιν, ἔγραψι, καὶ πάρυσιν ὑμῖν ἀεὶ σεὶ
+              <lb ed="#A" n="15"/>ἐφταλμῶν τὰ βιβλία. ὥστικᾶν ἐπιλάθοισθι, ἔχουν πάλιν ῥαᾶας
+              <lb ed="#A" n="16"/>της ἀνάμνησιν; καὶ ὅμως οὐ πιστίνετε τοῖς γιγραμμίντοις; καὶ πῖς
+              <lb ed="#A" n="17"/>πις ευσετε τοῖς ἐμοῖς ἄγραφοις ῥῆμασι</foreign>; Ille Moyses (inquit
+              <lb ed="#A" n="18"/>Christus) scripsit, &amp; semper ante oculos vestros libri cius
+              <lb ed="#A" n="19"/>sunt; adeo vt si forte corum obliuisceremini, facile tamen
+              <lb ed="#A" n="20"/>eorum denno recordari possitis, &amp; tamen verbis eius scriptis
+              <lb ed="#A" n="21"/>non creditis. Quomodo ergo meis verbis non scriptis
+              crede<lb ed="#A" n="22" break="no"/>tis? Haec Theophylactus. Vides eum Christi verba
+              <lb ed="#A" n="23"/>sic explicare, non vt comparationem faciat inter
+              <lb ed="#A" n="24"/>scripta Moysaica &amp; testimonium Christi, quoad
+              <lb ed="#A" n="25"/>vtriusque certitudinem &amp; firmitatem sicut tu ex
+              <lb ed="#A" n="26"/>Theophylacto colligis; sed quod comparationem
+              <lb ed="#A" n="27"/>instituat inter scripta permanentia &amp; perpetuo in
+              <lb ed="#A" n="28"/>manibus versantia ipsius Moysis, &amp; inter
+              Chri<lb ed="#A" n="29" break="no"/>sti verba ad momentum audita &amp; cito
+              transeun<lb ed="#A" n="30" break="no"/>tia. Vt hic sit sensus iuxta Theophylactum. Si
+              <lb ed="#A" n="31"/>illis literis Mosaicis antiquis, &amp; in Synagoga ve
+              <lb ed="#A" n="32"/>stra per omnia sabbata lectis, quas &amp; semper prae
+              <lb ed="#A" n="33"/>oculis habetis adhuc non creditis, quomodo
+              ser<lb ed="#A" n="34" break="no"/>monibus quos hodie auditis cras obliuiscimini
+              <lb ed="#A" n="35"/>credetis? Sed altera Iansenij expositio &amp; quam
+              <pb ed="#A" n="647"/>
+              <lb ed="#A" n="1"/>prius attulimus magis literalis esse videtur.
+              Vt<lb ed="#A" n="2" break="no"/>cunque est, neutra horum authorum expositio
+              in<lb ed="#A" n="3" break="no"/>tegre prolata tuum commentum adiuuat.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a37mtv-Dd1e407">
+          <head xml:id="tstaed-a37mtv-Hd1e409">Sectio 3</head>
+          <div xml:id="tstaed-a37mtv-Dd1e411">
+            <head xml:id="tstaed-a37mtv-Hd1e413">Whitakerus</head>
+            <p xml:id="tstaed-a37mtv-d1e415">
+              <lb ed="#A" n="4"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a37mtv-d1e420">
+              <lb ed="#A" n="5"/><milestone ed="#A" unit="p" rend="indent"/> Superiora argumenta Stapletonus non
+              attin<lb ed="#A" n="6" break="no"/>git, quibus causam nostram abunde demonstrari
+              <lb ed="#A" n="7"/>constat; Sequuntur nunc vero quaedam quae ille
+              <lb ed="#A" n="8"/>conatur diluere. Proponit enim lib. 9. capit. 2. sex
+              <lb ed="#A" n="9"/>Protestantum, vt ille vocat, argumenta, quibus
+              se<lb ed="#A" n="10" break="no"/>orsim singulis cap. 3. respondet. Quatuor prima
+              <lb ed="#A" n="11"/>argumenta ex Caluino sunt desumpta, lib. 1.
+              In<lb ed="#A" n="12" break="no"/>stitut. cap. 7. reliqua duo ex alijs, quae nos
+              superio<lb ed="#A" n="13" break="no"/>ribus adiungemus, vna cum eorum defensione.
+            </p>
+          </div>
+          <div xml:id="tstaed-a37mtv-Dd1e444">
+            <head xml:id="tstaed-a37mtv-Hd1e446">Stapletonus</head>
+            <p xml:id="tstaed-a37mtv-d1e448">
+              <lb ed="#A" n="14"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a37mtv-d1e453">
+              <lb ed="#A" n="15"/><milestone ed="#A" unit="p" rend="indent"/> Si superiora tua argumenta prius non attigi,
+              sa<lb ed="#A" n="16" break="no"/>tis nunc opinor tempestiuior, &amp; propius quam
+              vo<lb ed="#A" n="17" break="no"/>luisti ea attigi, penitusque palpaui, &amp; qualia sint,
+              <lb ed="#A" n="18"/>quam absurda, inepta, impia, cuiuis cordato
+              lecto<lb ed="#A" n="19" break="no"/>ri palpanda dedi. Nunc iterum me in arenam
+              <lb ed="#A" n="20"/>prouocas, &amp; responsiones quasdam nostras
+              qui<lb ed="#A" n="21" break="no"/>busdam tuorum argumentis olim factas, refutare
+              <lb ed="#A" n="22"/>proponis, tum vt tuum Caluinum aliosque in
+              Sa<lb ed="#A" n="23" break="no"/>tana confratres tuearis, tum vt labores olim
+              no<lb ed="#A" n="24" break="no"/>stros irritos in hac parte &amp; inanes ostendas. Tuam
+              <lb ed="#A" n="25"/>igitur refutationem solius veritatis sacrae studio
+              <lb ed="#A" n="26"/>expendemus; quae si iusta fuerit, veritati locus
+              da<lb ed="#A" n="27" break="no"/>bitur, vt aequum est; sin vt hactenus tua fuerunt
+              <lb ed="#A" n="28"/>omnia, inepta, absurda, &amp; impia appareat,
+              explo<lb ed="#A" n="29" break="no"/>detur mendacium, &amp; vincet veritas. Audiamus te
+              <lb ed="#A" n="30"/>igitur.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

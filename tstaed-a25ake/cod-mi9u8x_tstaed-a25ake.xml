@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Prooemium</title>
+        <author ref="#per-aufuoz">Thomas Stapleton</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Prooemium</title>
+          <date when="2026-12-18">Dec 18, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="A" n="cod-mi9u8x">Antwerp, 1592</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-18" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#A" n="37"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="tstaed-a25ake"><!-- l1prae -->
+        <head xml:id="tstaed-a25ake-Hd1e99">Prooemium</head>
+        <p xml:id="tstaed-a25ake-d1e101">
+          <pb ed="#A" n="37"/>
+          <lb ed="#A" n="1"/>AVTHORITATIS
+          <lb ed="#A" n="2"/>ECCLESIASTICAE
+          <lb ed="#A" n="3"/>CIRCA S.
+          SCRIPTVRA<lb ed="#A" n="4" break="no"/>RVM APPROBATIONEM,
+          CON<lb ed="#A" n="5" break="no"/>tra Guilielmum Whitakerum
+          Anglocaluini<lb ed="#A" n="6" break="no"/>stam, defensio.
+          <lb ed="#A" n="7"/>PROOEMIVM.
+        </p>
+        <p xml:id="tstaed-a25ake-d1e121">
+          <lb ed="#A" n="8"/><milestone ed="#A" unit="p" rend="initial"/> SATIS incommode accidit, Guilielme
+          <lb ed="#A" n="9"/>VVhitakere, quod quo tempore tua
+          di<lb ed="#A" n="10" break="no"/>sputatio de S. Scriptura, in qua me
+          im<lb ed="#A" n="11" break="no"/>pugnandum tibi delegisti, ex Nundinis
+          <lb ed="#A" n="12"/>Francofordianis per typographum
+          quen<lb ed="#A" n="13" break="no"/>dam Antverpiensem ad me Dicacum
+          <lb ed="#A" n="14"/>ita est, mense Iunio huius anni 1590. biennio
+          post<lb ed="#A" n="15" break="no"/>quam edita fuerat: eodem tempore Louaniensis professio
+          Re<lb ed="#A" n="16" break="no"/>gia Regijs literis mihi recenter oblata &amp; a me suscepta sit.
+          <lb ed="#A" n="17"/>hmc enim factum est, vt quum hoc toto biennio
+          disputatio<lb ed="#A" n="18" break="no"/>nis huius tuae vel minimus rumusculus ad me non
+          peruene<lb ed="#A" n="19" break="no"/>it, de ea examinanda interim cogitare nihil licuerit; &amp; de
+          <lb ed="#A" n="20"/>citandem perlata, perinde vt oportuit, cogitare mihi non
+          <lb ed="#A" n="21"/>rxauerit: alia potius meditanti ac paranti, quae ad nouam
+          <lb ed="#A" n="22"/>has professionem necessario meditanda erant. Verumta
+          <lb ed="#A" n="23"/>meilas tuae disputationis partes quae me proprie attingun
+          <lb ed="#A" n="24"/>(milis enim maxima libri tui Argumenta contra R. Patri
+          <lb ed="#A" n="25"/>Fobertum Bellarminum exarasti) breuiter percurri. In
+          qui<lb ed="#A" n="26" break="no"/>bus quum non solum pauca esse quae contra nos disputas,
+          ve<lb ed="#A" n="27" break="no"/>rum etiam infirma valde atque debilia, ne dicam inepta
+          pror<lb ed="#A" n="28" break="no"/>sus atque msulsa, Regioque professore (qualem te scribis)
+          in<lb ed="#A" n="29" break="no"/>ligna esse anim ad uertissem; dubitaui satis diu an de vlla
+          re<pb ed="#A" n="38"/><lb ed="#A" n="1" break="no"/>futatione cogitandum mihi foret, tum hac noua nuus voca
+          <lb ed="#A" n="2"/>tione futuro occupatissimo, tum ad alia quadam perficienda
+          <lb ed="#A" n="3"/>quae nunc typis dare coepi magis propenso, &amp; ab amicis quam.
+          <lb ed="#A" n="4"/>plurimis vehementer incitato. Quia tamen vnam integram
+          <lb ed="#A" n="5"/>aduersum me disputationem scripsisti, eamque de re
+          grauis<lb ed="#A" n="6" break="no"/>sima, &amp; accuratissima discussione digna, in qua ex
+          duode<lb ed="#A" n="7" break="no"/>cim libris nostris de principijs fidei doctrinalibus ante annos
+          <lb ed="#A" n="8"/>iam duodecim editis, vnum pene integrum, nonum videlicet,
+          <lb ed="#A" n="9"/>de Canone S. Scripturae per Ecclesiam consignando, refutare
+          <lb ed="#A" n="10"/>conaris; aliquid tibi respondere ad Dei gloriam sacraeque
+          ve<lb ed="#A" n="11" break="no"/>ritatis defensionem decreui, vbi primum aliquae nobis in hac
+          <lb ed="#A" n="12"/>quotidiana &amp; noua nostra professione vacationes darentur:
+          <lb ed="#A" n="13"/>primumque ocium meum huic tuae disputationi
+          expen<lb ed="#A" n="14" break="no"/>dendae addicere institui.
+        </p>
+        <p xml:id="tstaed-a25ake-d1e204">
+          Nunc igitur post tertium circiter
+          <lb ed="#A" n="15"/>professionis nostrae mensem, vacationibus Natalitijs
+          pauca<lb ed="#A" n="16" break="no"/>rum hebdomadarum occurrentibus, defensionem nostram
+          <lb ed="#A" n="17"/>propitio Christo aggredi, atque auspicari volui, aliasque
+          <lb ed="#A" n="18"/>postea successiuas horas, donec ad vmbilicum perduxero, huic
+          <lb ed="#A" n="19"/>operi impendere. Tractas in tua disputatione de S. S.riptura
+          <lb ed="#A" n="20"/>quaestiones sex, in quarum tertia, quae est de Authoritate
+          <lb ed="#A" n="21"/>Scripturae ea tibi fere omnia refutanda sumpsisti; quae in
+          <lb ed="#A" n="22"/>principiorum fidei doctrinalium libro nono a me olim
+          dispu<lb ed="#A" n="23" break="no"/>tata inuenisti. In reliquis quaestionibus in Bellarmino
+          re<lb ed="#A" n="24" break="no"/>futando totus es; nisi quod in quaestione quinta, quae est d
+          <lb ed="#A" n="25"/>Interpretatione S. Scripturae paucula quadam vno aut
+          alte<lb ed="#A" n="26" break="no"/>ro in loco contra me disputas; quae quia &amp; pauca sunt &amp;
+          <lb ed="#A" n="27"/>plane friuola, nec a reliqua tua disputatione diuulsa commo.
+          <lb ed="#A" n="28"/>de tractari possunt, penitus praetermittenda censui. Ex hac
+          <lb ed="#A" n="29"/>tuae tertiae quaestionis quae tota contra me est, plena &amp;
+          abso<lb ed="#A" n="30" break="no"/>luta refutatione, facile iudicabit Lector, qualis tu, quamque
+          <lb ed="#A" n="31"/>asininus (sic enim res ipsa loquitur) disputator es: plusque
+          <lb ed="#A" n="32"/>mirabitur in hac rna tua disputatione plane ineptissima
+          re<lb ed="#A" n="33" break="no"/>futanda, tot bonas horas me collocasse, quam alia illa pauca
+          <lb ed="#A" n="34"/>&amp; minutiora praetermisisse. Sed &amp; mihi sane persuadeo,
+          <lb ed="#A" n="35"/>hac nostra defensione tuo sic desiderio satisfactum fore.vi
+          <pb ed="#A" n="39"/>
+          <lb ed="#A" n="1"/>inumgne non sis laturus, quod in reliquis tibi pepercerim. Ai.
+          <lb ed="#A" n="2"/>tumen si omnino te indignari sensero quod paucas pagina
+          <lb ed="#A" n="3"/>disputationi tua contra alium insertas, intactas reliquerim
+          <lb ed="#A" n="4"/>dabitur postea (si Deus voluerit) tempus &amp; locus placandi
+          <lb ed="#A" n="5"/>te, reliquaque, supplendi quae hic tibi deesse videntur. Nam
+          <lb ed="#A" n="6"/>ad rem ipsam &amp; orthodoxi Lectoris desiderium quod atti
+          <lb ed="#A" n="7"/>net, hac Ecclesiae authoritate circa ipsas Scripturas appro
+          <lb ed="#A" n="8"/>bandas, &amp; ad certam notitiam nostram deducendas beni
+          <lb ed="#A" n="9"/>stabilita, &amp; contra cauillationes omnes vestras luculente
+          <lb ed="#A" n="10"/>defensa, altera quaestione de Scripturarum per Ecclesiam certa
+          <lb ed="#A" n="11"/>&amp; infallibili interpretatione, per seipsa consequetur, quun
+          <lb ed="#A" n="12"/>nemini dubium esse queat, ea certissime authoritate exponi
+          <lb ed="#A" n="13"/>Scripturas posse, quae ipsas nobis Scripturas consignauit: &amp;
+          <lb ed="#A" n="14"/>eum maxime Libri Sacri sensum docere me posse, cuius iudi
+          <lb ed="#A" n="15"/>cio &amp; testimonio, librum hunc Sacrum esse cognoui &amp;
+          cre<lb ed="#A" n="16" break="no"/>didi.
+        </p>
+        <p xml:id="tstaed-a25ake-d1e289">
+          Nunc igitur in hac tertia quaestione quomodo proceda
+          <lb ed="#A" n="17"/>&amp; qualem te virum praestes, videamus. Sane vt tibi per om
+          <lb ed="#A" n="18"/>nia satisfaciam, verba tua &amp; sententias integras, quae me
+          <lb ed="#A" n="19"/>cortingunt bona fide subijciam, &amp; nihil plane eorum qua
+          <lb ed="#A" n="20"/>contra me in hac tertia quaestione disputas, praetermittam
+          <lb ed="#A" n="21"/>Bem ergo nunc ipsam, propitio Christo, aggrediar
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 3, Caput 8</title>
+        <author ref="#per-aufuoz">Thomas Stapleton</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 3, Caput 8</title>
+          <date when="2026-12-18">Dec 18, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="A" n="cod-mi9u8x">Antwerp, 1592</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-18" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#A" n="633"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="tstaed-a34kmg"><!-- l3c8 -->
+        <head xml:id="tstaed-a34kmg-Hd1e99">Caput 8</head>
+        <head xml:id="tstaed-a34kmg-Hd1e101" type="question-title">Responsio ad octavum argumentum</head>
+        <p xml:id="tstaed-a34kmg-d1e104">
+          <pb ed="#A" n="633"/>
+          <lb ed="#A" n="1"/>RESPONSIO AD
+          <lb ed="#A" n="2"/>ARGVMENTVM OCTAVVM.
+          <lb ed="#A" n="3"/>CAP. VIII.
+        </p>
+        <div xml:id="tstaed-a34kmg-Dd1e115">
+          <head xml:id="tstaed-a34kmg-Hd1e117">Sectio 1</head>
+          <div xml:id="tstaed-a34kmg-Dd1e119">
+            <head xml:id="tstaed-a34kmg-Hd1e121">Whitakerus</head>
+            <p xml:id="tstaed-a34kmg-d1e123">
+              <lb ed="#A" n="4"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a34kmg-d1e128">
+              <lb ed="#A" n="5"/><milestone ed="#A" unit="p" rend="indent"/> OCTAVVM nostrum argumentum ita se
+              ha<lb ed="#A" n="6" break="no"/>bet. Authoritas verbi non scripti non
+              pen<lb ed="#A" n="7" break="no"/>debat ex authoritate Ecclesiae: ergo nec
+              authori<lb ed="#A" n="8" break="no"/>tas verbi scripti iam ex Ecclesia pendet.
+              Argu<lb ed="#A" n="9" break="no"/>mentum sequitur, quia * par vtriusque ratio est.
+              <lb ed="#A" n="10"/>Propositio probatur, quia quum adhuc verbum
+              <lb ed="#A" n="11"/>non esset scripturis &amp; literis proditum, Deus cum
+              <lb ed="#A" n="12"/>Patriarchis <foreign xml:lang="grc">ἀμίσους</foreign> loquebatur: &amp; hoc verbum non
+              <lb ed="#A" n="13"/>erat aliqua Ecclesiae, sed Dei solius authoritate
+              <lb ed="#A" n="14"/>commendatum ac receptum. Ergo similiter &amp;
+              <lb ed="#A" n="15"/>verbum scriptum recipi debet: nisi forte minoris
+              <lb ed="#A" n="16"/>authoritatis extitit, postquam libris mandatum
+              <lb ed="#A" n="17"/>fuit, quam ante extiterat, quod perabsurdum est.
+              <lb ed="#A" n="18"/>Paulus de lege affirmat, Rom. 2. 15. eam in cordi
+              <lb ed="#A" n="19"/>bus nostris scriptam esse. Credimus ergo leg
+              <lb ed="#A" n="20"/>non propter Ecclesiae iudicium, aut testimonium; i
+              <lb ed="#A" n="21"/>sed quia lumen quoddam legis in cordibus nostris
+              <lb ed="#A" n="22"/>impressum atque insculptum retinemus. Quod si
+              <lb ed="#A" n="23"/>ergo lex quae est* altera pars verbi diuini, ex se
+              <lb ed="#A" n="24"/>suoque lumine agnoscitur, quod in animis nostris
+              <lb ed="#A" n="25"/>imprimitur, quodque se facile omnibus probat, &amp;
+              <lb ed="#A" n="26"/>arguit hanc esse Dei voluntatem; multo magis
+              <lb ed="#A" n="27"/>Euangelium a Spiritu sancto in cordibus nostris
+              <lb ed="#A" n="28"/>consignatur, &amp; propter Spiritus sancti
+              authorita<lb ed="#A" n="29" break="no"/>tem suscipitur. Nam si legem esse Dei voluntatem
+              <lb ed="#A" n="30"/>non Ecclesiae authoritate, sed legis insito lumine
+              <lb ed="#A" n="31"/>persuasi intelligimus, quanto magis opus est, vt.
+              <pb ed="#A" n="634"/>
+              <lb ed="#A" n="1"/>Spiritus sancti lumine collustremur, antequam
+              <lb ed="#A" n="2"/>Euangelio credamus, cum lex naturalis sit, &amp; Euan
+              <lb ed="#A" n="3"/>gelium omnem naturam superet, ac proinde
+              ma<lb ed="#A" n="4" break="no"/>iore quadam confirmatione indigeat.
+            </p>
+          </div>
+          <div xml:id="tstaed-a34kmg-Dd1e205">
+            <head xml:id="tstaed-a34kmg-Hd1e207">Stapletonus</head>
+            <p xml:id="tstaed-a34kmg-d1e209">
+              <lb ed="#A" n="5"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a34kmg-d1e214">
+              <lb ed="#A" n="6"/><milestone ed="#A" unit="p" rend="indent"/> Haectua argumentatio duas habet paries.
+              Pi<lb ed="#A" n="7" break="no"/>ma est a comparatione verbi scripti &amp; non scripti.
+              <lb ed="#A" n="8"/>Altera est a lege in cordibus nostris scripta. Ad
+              <lb ed="#A" n="9"/>priorem partem breuiter respondeo, quod contra
+              <lb ed="#A" n="10"/>te facit dupliciter, contra nos nihil. Contra te
+              fa<lb ed="#A" n="11" break="no"/>cit, primum quia ex hac tua disputatione illud
+              <lb ed="#A" n="12"/>manifeste sequitur quod semper pertinaciter
+              ne<lb ed="#A" n="13" break="no"/>gare soletis, quum sit manifesta Patrum doctrina
+              <lb ed="#A" n="14"/>scripturaeque conformis. Nempe traditiones non
+              <lb ed="#A" n="15"/>scriptas paris &amp; eiusdem esse authoritatis, atque est
+              <lb ed="#A" n="16"/>verbum scriptum. Hic enim de verbo scripto &amp;
+              <lb ed="#A" n="17"/>verbo non scripto diserte dicis. Par vtriusque ratio
+              <lb ed="#A" n="18"/>est.
+            </p>
+            <p xml:id="tstaed-a34kmg-d1e246">
+              Rursum contra te facit, quia sicut ex statu
+              fide<lb ed="#A" n="19" break="no"/>lium in lege naturae, necessitatem iudicij ac
+              testi<lb ed="#A" n="20" break="no"/>monij Ecclesiastici hoc nunc tempore excludere
+              <lb ed="#A" n="21"/>vis, sic ex eodem necessitatem iudicij ac
+              testimo<lb ed="#A" n="22" break="no"/>nij quod ex scripturis accipitur hoc quoque
+              tem<lb ed="#A" n="23" break="no"/>pore vt excludas, necesse est. Sicut enim in illo
+              sta<lb ed="#A" n="24" break="no"/>tu nullae adhuc erant Ecclesiae constitutae, sic
+              nul<lb ed="#A" n="25" break="no"/>lae adhuc erant scripturae. Si ergo quia nullum tunc
+              <lb ed="#A" n="26"/>erat externum sacerdotium certis ritibus Deo
+              con<lb ed="#A" n="27" break="no"/>secratum, sed ius primogeniturae illa functio
+              se<lb ed="#A" n="28" break="no"/>quebatur: &amp; quia nullus tunc ordo Ecclesiasticus
+              <lb ed="#A" n="29"/>institutus, nulla verbum Dei praedicandi potestas
+              <lb ed="#A" n="30"/>publica a Deo ordinata erat, sed singuli
+              Patresfa<lb ed="#A" n="31" break="no"/>milias ea quae ad Dei notitiam ac cultum
+              pertine<lb ed="#A" n="32" break="no"/>bant, suos docuerunt; vt patet ex verbis Dei ad
+              A<lb ed="#A" n="33" break="no"/>braham Gene. 18. idcirco &amp; nunc quoque nullum
+              <lb ed="#A" n="34"/>externum Ecclesiae iudicium esse vis quo homines
+              <lb ed="#A" n="35"/>in fide erudiantur, &amp; quid sit verbum Dei seu
+              scri<pb ed="#A" n="635"/><lb ed="#A" n="1" break="no"/>ptum seu non scriptum certa authoritate instructi
+              <lb ed="#A" n="2"/>intelligant; profecto pari ratione &amp; eodem modo,
+              <lb ed="#A" n="3"/>quia nullae tunc erant scripturae prorsus quae pro
+              <lb ed="#A" n="4"/>diuinis haberentur, sed ex sola traditione maiorum
+              <lb ed="#A" n="5"/>fides ad posteros deriuata fuit; nec nunc quoque
+              <lb ed="#A" n="6"/>scripturae quas habemus necessarium fidei iudicium
+              <lb ed="#A" n="7"/>continebunt, sed <foreign xml:lang="grc">ἀμίτως</foreign>, vt tu dicis, a Deo doceri
+              <lb ed="#A" n="8"/>vnusquisque expectabit. Ac sic quidem contra te
+              <lb ed="#A" n="9"/>insulsa tua argumentatio dupliciter facit.
+            </p>
+            <p xml:id="tstaed-a34kmg-d1e309">
+              <lb ed="#A" n="10"/><milestone ed="#A" unit="p" rend="indent"/> Contra nos nihil facit, quia sicut in illo statu
+              na<lb ed="#A" n="11" break="no"/>turae &amp; ante legem scriptam, Ecclesia haud dubie
+              <lb ed="#A" n="12"/>fuit (quod tu ignorare videris) quum ab orbe
+              con<lb ed="#A" n="13" break="no"/>dito sua Eccleua Deus non caruerit, sic illius Eccle
+              <lb ed="#A" n="14"/>siae maiores, quales maxime Patriarchae erant, illud
+              <lb ed="#A" n="15"/>verbum Dei non scriptum, minoribus cum certa
+              <lb ed="#A" n="16"/>authoritate commendabant, &amp; ponsteris de manu
+              <lb ed="#A" n="17"/>in manum tradebant. Et isti quidem Patriarchae ac
+              <lb ed="#A" n="18"/>Maiores <foreign xml:lang="grc">ἀμίσυς</foreign> hoc verbum a Deo accipiebant, non
+              <lb ed="#A" n="19"/>autem totus populus credentium in verum Deum
+              <lb ed="#A" n="20"/>sed per istos Patriarchas ac maiores alij
+              doceban<lb ed="#A" n="21" break="no"/>tur. Deus volens Abrahae Patriarchae interitum
+              <lb ed="#A" n="22"/>Sodomae ac Gomorrhae diuinamque illam vltionem
+              <lb ed="#A" n="23"/>pro peccato horrendo inflictam reuelare (quam
+              alio<lb ed="#A" n="24" break="no"/>qui ciuitatum illarum destructionem casui aut
+              <lb ed="#A" n="25"/>causis naturalibus alij tribuissent) vt hoc terribili
+              <lb ed="#A" n="26"/>exemplo posteri ab illo flagitiosissimo scelere
+              caue<lb ed="#A" n="27" break="no"/>rent, hanc sui facti causam subiungit. Scio enim quod
+              <lb ed="#A" n="28"/>praecepturus sit filijs suis, &amp; domui suae post se, vt custodiani
+              <lb ed="#A" n="29"/>riam Domini, &amp; faciant iudicium &amp; iustitiam. Sicuc
+              er<lb ed="#A" n="30" break="no"/>go hic Abtahae, sic caeteris patriarehis Deus vt antea
+              <lb ed="#A" n="31"/>Noc, ac postea Isaac, &amp; Iacob. &amp; alijs ideo
+              volunta<lb ed="#A" n="32" break="no"/>tem suam reuelauit, vt illi suos posteros Dei
+              volun<lb ed="#A" n="33" break="no"/>tatem docerent: Hoc enim sensu Noc iusticiae
+              prae<lb ed="#A" n="34" break="no"/>conem D. Petrus vocat. Quemadmodum enim
+              <lb ed="#A" n="35"/>nunc qui Ecclesiam non audit est nobis sicut ethnicus &amp;
+              pu<pb ed="#A" n="636"/><lb ed="#A" n="1" break="no"/>blicanis, ita illo tempore qui Abraham &amp; reliquos
+              <lb ed="#A" n="2"/>patriarchas Dei mandata docentes ac praecipientes
+              <lb ed="#A" n="3"/>(praecepturus sit filijs suis &amp; domui suae) non audiebant,
+              <lb ed="#A" n="4"/>haud dubie e populo Dei exterminabantur, &amp; tum
+              <lb ed="#A" n="5"/>a Deo tum a pijs omnibus execrationi habebantur.
+              <lb ed="#A" n="6"/>Non ergo vt tu colligis, solius Dei authoritate, sed
+              <lb ed="#A" n="7"/>etiam Ecclesiae quae tunc erat iudicio atque
+              autho<lb ed="#A" n="8" break="no"/>ritate, illud verbum Dei non scriptum populo fideli
+              <lb ed="#A" n="9"/>summa authoritate traditum &amp; commendatum fuit.
+            </p>
+            <p xml:id="tstaed-a34kmg-d1e394">
+              <lb ed="#A" n="10"/>Sane quae Moyses in toto libro Geneseos scripsit,
+              <lb ed="#A" n="11"/>ex traditione Maiorum scripsit, ex schola iudicij
+              <lb ed="#A" n="12"/>Aeber, ex schola Mathusalem, Enoch, Noc &amp;
+              A<lb ed="#A" n="13" break="no"/>brahae, vt ex Rabbi Mose citat Didymus
+              Alexan<lb ed="#A" n="14" break="no"/>drinus in Gen. cap. 7. &amp; habetur in catena
+              Graeco<lb ed="#A" n="15" break="no"/>rum patrum super pentateuchum.
+            </p>
+            <p xml:id="tstaed-a34kmg-d1e410">
+              <lb ed="#A" n="16"/><milestone ed="#A" unit="p" rend="indent"/> In altera parte argumentationis tuae absurde
+              di<lb ed="#A" n="17" break="no"/>sputas, &amp; nihil ad propositum concludis.
+              Absurdi<lb ed="#A" n="18" break="no"/>tas tua duplex est. Primum in modo loquendi;
+              de<lb ed="#A" n="19" break="no"/>inde in forma ratiocinandi. In modo loquendi
+              ab<lb ed="#A" n="20" break="no"/>surdissime peccas, quum dicis, quod lex scripta in
+              cor<lb ed="#A" n="21" break="no"/>dibus de qua ad Roman. 2. Paulus agit, &amp; quam tute
+              <lb ed="#A" n="22"/>ipse postea agnoscis legem naturalem esse, natiraliter
+              <lb ed="#A" n="23"/>criptam in cordibus, vt Paulus diserte loquitur, est
+              al<lb ed="#A" n="24" break="no"/>tera pars verbi diumi. Itane vero lex naturae in
+              cordi<lb ed="#A" n="25" break="no"/>bus omnium hominum naturaliter scripta est
+              alte<lb ed="#A" n="26" break="no"/>ra pars verbi diumi? FHuit quidem illa &amp; deriuatur a
+              <lb ed="#A" n="27"/>lege Dei aeterna, sicuti &amp; ipsum ius gentium,
+              om<lb ed="#A" n="28" break="no"/>nesque leges ciuiles &amp; humanae quae recta ratione
+              <lb ed="#A" n="29"/>nituntur. Sed alteram partem esse verbi diuini, vt
+              <lb ed="#A" n="30"/>de verbo Des Theologi loquuntur, nemo hactenus
+              <lb ed="#A" n="31"/>Theologus dixit.
+            </p>
+            <p xml:id="tstaed-a34kmg-d1e448">
+              An forte somnias illud verbum
+              <lb ed="#A" n="32"/>Dei non scriptum quod Deus <foreign xml:lang="grc">ἀμίσυς</foreign> patriarchis
+              lo<lb ed="#A" n="33" break="no"/>quebatur, fuisse hanc legem naturae in cordibus
+              <lb ed="#A" n="34"/>hominum scriptam? Ita sane ex tua
+              argumentatio<lb ed="#A" n="35" break="no"/>ne prorsus videtur, vbi de verbo scripto &amp; verbo
+              <pb ed="#A" n="637"/>
+              <lb ed="#A" n="1"/>non scripto disputas, &amp; has quasi du as verbi diuini
+              <lb ed="#A" n="2"/>partes ponis. Sed &amp; hoc te prorsus existimare, illa
+              <lb ed="#A" n="3"/>tua verba apertius docent, vbi citato Pauli loco iam
+              <lb ed="#A" n="4"/>dicto infers. Credimus ergo legi, non propter Ecclesiae
+              iu<lb ed="#A" n="5" break="no"/>dicium &amp; testimonium, sed quiae lumen quoddam legis in
+              <lb ed="#A" n="6"/>cordibus nostris impressum atque insculptum retinemus. At
+              <lb ed="#A" n="7"/>quam hoc inepte a te &amp; ignoranter dicitur Docto
+              <lb ed="#A" n="8"/>indocte? Itane vero legi naturali credimus? Lex
+              na<lb ed="#A" n="9" break="no"/>turalis quid est aliud nisi rationis dictamen? An
+              <lb ed="#A" n="10"/>quod ratio dictat credimus? Ergo omnes
+              philoso<lb ed="#A" n="11" break="no"/>phos naturales quibus nihil de Deo reuelatum est,
+              <lb ed="#A" n="12"/>in numero credentium pones? Aut si credimus legi
+              <lb ed="#A" n="13"/>naturali, si credimus ei quod dictat ratio animis
+              <lb ed="#A" n="14"/>nostris insita, iudicium rationis eritassensus fidei?
+            </p>
+            <p xml:id="tstaed-a34kmg-d1e495">
+              <lb ed="#A" n="15"/>Atque ita per te non solum fide in Christum
+              reue<lb ed="#A" n="16" break="no"/>lata, sed ipsa quoque ratione &amp; lege naturali
+              iustifi<lb ed="#A" n="17" break="no"/>cabimur? Si enim legi naturali credimus, &amp;
+              indi<lb ed="#A" n="18" break="no"/>cium rationis est assensus fidei, fide autem
+              iustifica<lb ed="#A" n="19" break="no"/>mur, profecto &amp; rationis lumine iustificabimur. Ita
+              <lb ed="#A" n="20"/>vno absurdo dato vides quam multa sequantur.
+              <lb ed="#A" n="21"/>Haec est tua magna stupiditas &amp; rerum
+              Theologi<lb ed="#A" n="22" break="no"/>carum ignorantia crassissima, quod credimus legi
+              <lb ed="#A" n="23"/>naturali, &amp; quod lex naturalis est altera pars verbi
+              <lb ed="#A" n="24"/>diuini. Absurdissime disputator, quomodo totum
+              <lb ed="#A" n="25"/>verbum Dei in solis scripturis perpetuo ponis, &amp;
+              <lb ed="#A" n="26"/>nunc alteram verbi Dei partem in lege naturali in
+              <lb ed="#A" n="27"/>solis cordibus scripta ponis? Mendaces magistros
+              <lb ed="#A" n="28"/>memores esse oportet. Sic ergo, vt dixi, absurde
+              <lb ed="#A" n="29"/>disputas.
+            </p>
+            <p xml:id="tstaed-a34kmg-d1e530">
+              <lb ed="#A" n="30"/><milestone ed="#A" unit="p" rend="indent"/> Nunc autem nihil ad propositum concludis,
+              <lb ed="#A" n="31"/>cum sic infers. Quanto magis opus est vt Spiritus sandi
+              <lb ed="#A" n="32"/>lumine collustremur antequam Euangelio credimus, &amp;c.
+              <lb ed="#A" n="33"/>Istud enim nec negatur a quopiam, nec hoc loco a te
+              <lb ed="#A" n="34"/>probandum proponitur: sed illud tibi probandum
+              <pb ed="#A" n="638"/>
+              <lb ed="#A" n="1"/>his tuis argumentis proponitur, Ecclesiae vocem &amp;
+              <lb ed="#A" n="2"/>iudicium &amp; testimonium non esse necessarium vi
+              <lb ed="#A" n="3"/>externum medium, quo homines ex Christi
+              insti<lb ed="#A" n="4" break="no"/>tuto ad fidem inducantur, praeter illud internum
+              <lb ed="#A" n="5"/>diuini Spiritus adminiculum. Contra hoc Ecclesiae
+              <lb ed="#A" n="6"/>testimonium nihil conclusisti, ideoque nihil ad
+              pro<lb ed="#A" n="7" break="no"/>positum in hac argumentationis tuae parte disputalli.
+              <lb ed="#A" n="8"/>Omitto hic, vt non singulis tuis absurditatibus
+              im<lb ed="#A" n="9" break="no"/>morer, quam inepte colligas. Lex naturalis
+              scri<lb ed="#A" n="10" break="no"/>pta est in cordibus &amp; seipsam omnibus probat.
+            </p>
+            <p xml:id="tstaed-a34kmg-d1e568">
+              Er<lb ed="#A" n="11" break="no"/>go vt Euangelium quae est lex supernaturalis
+              cre<lb ed="#A" n="12" break="no"/>datur, diuini Spiritus collustratione opus est. Talis
+              <lb ed="#A" n="13"/>enim est tua consequentia. Aues naturaliter
+              vo<lb ed="#A" n="14" break="no"/>lant &amp; inter alias altissime aquila conscendit. Ergo
+              <lb ed="#A" n="15"/>vt in coelum homo conscendat, quae res
+              superna<lb ed="#A" n="16" break="no"/>turalis est, diuina virtute opus est. Conclusio est
+              <lb ed="#A" n="17"/>certissima; sed connexio &amp; consequentia est
+              ine<lb ed="#A" n="18" break="no"/>ptissima. Tametsi enim aues volare non possent,
+              al<lb ed="#A" n="19" break="no"/>terum tamen quod concluditur necessarium esset.
+              <lb ed="#A" n="20"/>Sic quod a te concluditur verum &amp; necessarium
+              <lb ed="#A" n="21"/>est, sed non propter antecedens tuum verum est;
+              <lb ed="#A" n="22"/>quia etsi lex naturalis in cordibus scripta non esset,
+              <lb ed="#A" n="23"/>sed sola disciplina acquireretur, alterum nihilomi
+              <lb ed="#A" n="24"/>nus necessarium foret, vt quod supernaturale esta
+              <lb ed="#A" n="25"/>diuino spiritu suppeditetur. Talis est igitur tua
+              <lb ed="#A" n="26"/>consequentia baculus stat in angulo: ergo Deus est
+              <lb ed="#A" n="27"/>in coelo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

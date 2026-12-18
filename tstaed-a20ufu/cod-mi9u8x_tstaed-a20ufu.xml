@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Epistola dedicatoria</title>
+        <author ref="#per-aufuoz">Thomas Stapleton</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Epistola dedicatoria</title>
+          <date when="2026-12-18">Dec 18, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="A" n="cod-mi9u8x">Antwerp, 1592</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-18" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#A" n="1"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="tstaed-a20ufu"><!-- epist -->
+        <head xml:id="tstaed-a20ufu-Hd1e99">Epistola dedicatoria</head>
+        <head xml:id="tstaed-a20ufu-Hd1e101" type="question-title">Ad Guilielmum Alanum cardinalem</head>
+        <p xml:id="tstaed-a20ufu-d1e104">
+          <pb ed="#A" n="1"/>
+          <pb ed="#A" n="2"/>
+          <pb ed="#A" n="3"/>
+          <lb ed="#A" n="1"/>ILLVSTRISSIMO ET
+          RE<lb ed="#A" n="2" break="no"/>VERENDISSIMO DOM.
+          <lb ed="#A" n="3"/>D. GVILIELMO ALANO
+          <lb ed="#A" n="4"/>S.R.E. Cardinali Angliae: tit. S. Martini in
+          <lb ed="#A" n="5"/>montibus; Archiepiscopo Mechliniensi
+          de<lb ed="#A" n="6" break="no"/>signato, &amp;c. Thomas Stapletonus
+          perpe<lb ed="#A" n="7" break="no"/>tuam felicitatem precatur.
+        </p>
+        <p xml:id="tstaed-a20ufu-d1e128">
+          <lb ed="#A" n="8"/><milestone ed="#A" unit="p" rend="initial"/> DVO fere sunt, Cardinalis
+          am<lb ed="#A" n="9" break="no"/>plissime, quae viros literatos in eo
+          <lb ed="#A" n="10"/>deligendo cui labores suos dicare
+          <lb ed="#A" n="11"/>volunt, mouere solent: eius quem
+          <lb ed="#A" n="12"/>deligunt praestantia, dignitas,
+          am<lb ed="#A" n="13" break="no"/>plitudo, &amp; eius qui delectum facit, affectus, desi
+          <lb ed="#A" n="14"/>derium, voluptas. Quorum illud ad Operis com
+          <lb ed="#A" n="15"/>mendationem plurimum facit, istud Authoris
+          <lb ed="#A" n="16"/>ipsius consolationi subseruit. Nam &amp; quae in
+          lu<lb ed="#A" n="17" break="no"/>tem prodeunt doctorum virorum monimenta,
+          <lb ed="#A" n="18"/>magni alicuius &amp; praestantiss. viri vel titulo saepe
+          <lb ed="#A" n="19"/>ornantur, vel patrocinio interdum egent; &amp;
+          pio<lb ed="#A" n="20" break="no"/>rum laborum Authores post deuorata scribendi
+          <lb ed="#A" n="21"/>tedia, vt in hoc amoris sui testimonio honestan
+          <lb ed="#A" n="22"/>oblectationem capiant, aequum est.
+        </p>
+        <p xml:id="tstaed-a20ufu-d1e164">
+          Quare per
+          hu<lb ed="#A" n="23" break="no"/>iusmodi officium scripta sane ipsa maiorem apud
+          <lb ed="#A" n="24"/>lenctores aut horitatem accipiunt, Scriptores vero
+          <lb ed="#A" n="25"/>quod votis suis satisfactum vident, in eose recreani
+          <pb ed="#A" n="4"/>
+          <lb ed="#A" n="1"/>acreficiunt, quasique post fatigationem in vmbra
+          <lb ed="#A" n="2"/>conquiescunt. Nec enim mediocre peracti laboris
+          <lb ed="#A" n="3"/>solatium est, illustri alicui &amp; percharo capiti ex eo
+          <lb ed="#A" n="4"/>gratificari, animique beneuoli testimonium
+          publi<lb ed="#A" n="5" break="no"/>cum dare posse. Tametsi enim pij omnes
+          Scripto<lb ed="#A" n="6" break="no"/>res, maxime qui de rebus sacris tractant,
+          scriptio<lb ed="#A" n="7" break="no"/>nem suam omnem &amp; laborem ad Dei gloriam &amp;
+          <lb ed="#A" n="8"/>proximorum salutem potissimum destinant,
+          hunc<lb ed="#A" n="9" break="no"/>que sibi scopum vnice praefigunt, &amp; a solo Deo
+          mer<lb ed="#A" n="10" break="no"/>cedem expectantes, in spe gloriae filiorum Dei
+          ma<lb ed="#A" n="11" break="no"/>xime gloriantur, tamen sicuti quaerentibus
+          pri<lb ed="#A" n="12" break="no"/>mum regnum Dei caetera multa adijciuntur, &amp;
+          <lb ed="#A" n="13"/>praeter gaudia beatorum in patria, quaedam sunt
+          <lb ed="#A" n="14"/>solatia miserorum in via; sic praeter illum solem
+          <lb ed="#A" n="15"/>iustitiae, qui tandem nobis illucescet, spes nostra,
+          <lb ed="#A" n="16"/>vt cum apparuer it satiemur in gloria, mutuis
+          <lb ed="#A" n="17"/>interea charitatis officijs nos inuicem oblectamus
+          <lb ed="#A" n="18"/>&amp; hanc quasi in diuersorio &amp; vmbra refectionem
+          <lb ed="#A" n="19"/>capimus; manuumque nostrarum labores etiam
+          <lb ed="#A" n="20"/>amicis &amp; sodalibus in via offerimus; vt &amp;
+          quan<lb ed="#A" n="21" break="no"/>tum a nobis diliguntur ipsi intelligant, &amp; quam ab
+          <lb ed="#A" n="22"/>ipsis diligi velimus cupiamus que, hoc nostro quali
+          <lb ed="#A" n="23"/>cunque officio significemus.
+        </p>
+        <p xml:id="tstaed-a20ufu-d1e226">
+          <lb ed="#A" n="24"/><milestone ed="#A" unit="p" rend="indent"/> Vtrumque vero istud quo communiter moueri
+          <lb ed="#A" n="25"/>Scriptores dixi, me sane vt hoc opusculum nostrum
+          <lb ed="#A" n="26"/>amplitudini tuae consecrarem, etiam permouit. Nam
+          <lb ed="#A" n="27"/>&amp; tu illa persona es, cuius maxime seu titulo
+          or<lb ed="#A" n="28" break="no"/>nari, seu patrocinio defendi hoc Opus possit, &amp; ego
+          <lb ed="#A" n="29"/>erga te talis sum, vt nulli libentius aui maiori cum
+          <pb ed="#A" n="5"/>
+          <lb ed="#A" n="1"/>animi mei voluptate illud consecrari velim. Quum
+          <lb ed="#A" n="2"/>enim gentis nostrae Cardinalis a suprema in
+          terri<lb ed="#A" n="3" break="no"/>potestate renunciatus iam dudum fueris, nostro
+          <lb ed="#A" n="4"/>rum sane hominum nullus est (de ijs qui foris
+          <lb ed="#A" n="5"/>sunt non loquor, quorum ego iudicium aut censu
+          <lb ed="#A" n="6"/>ram contemnere debeo, quos in hac causa certo.
+          <lb ed="#A" n="7"/>&amp; iuratos hostes habeo) qui hanc hominis Angli
+          <lb ed="#A" n="8"/>refutationem ab authore Anglo conscriptam, vel
+          <lb ed="#A" n="9"/>hoc inprimis nomine statim non exosculetur, quod
+          <lb ed="#A" n="10"/>sub tui amplissimi &amp; gratissimi nominis patroci
+          <lb ed="#A" n="11"/>nio prodeat. Aliarum quoque gentium
+          Catho<lb ed="#A" n="12" break="no"/>lici quibus tui nominis amplitudo ignota non est
+          <lb ed="#A" n="13"/>quibus tua olim in hoc ipso quod tractamus
+          scri<lb ed="#A" n="14" break="no"/>bendi genere fama &amp; eruditio percelebris est,
+          vir<lb ed="#A" n="15" break="no"/>tus quoque &amp; prudentia innotuit, opus ipsum
+          <lb ed="#A" n="16"/>tanto gratius complectentur, spemque de eo ma
+          <lb ed="#A" n="17"/>iorem concipient, quum amplissimo nomini tur
+          <lb ed="#A" n="18"/>dicatum legent. Sperabunt enim aliquid esse
+          <lb ed="#A" n="19"/>tanta amplitudine, prudentia &amp; eruditione
+          di<lb ed="#A" n="20" break="no"/>gnum, neque tam ineptum me negotiatorem exi
+          <lb ed="#A" n="21"/>stimabunt, vt viles aut vulgares merces sagacis
+          <lb ed="#A" n="22"/>simo ac nobilissimo ingenio spectandas, &amp; ab
+          e<lb ed="#A" n="23" break="no"/>munctissimae naris viro approbandas, obtruder.
+          <lb ed="#A" n="24"/>velim.
+        </p>
+        <p xml:id="tstaed-a20ufu-d1e297">
+          Ego vero cui demum libentius aut maiori
+          <lb ed="#A" n="25"/>tum animi mei voluptate, hanc praesertim pri
+          <lb ed="#A" n="26"/>fidei nostrae Catholicae defensione concertationem
+          <lb ed="#A" n="27"/>dicare &amp; offerre potui, quam in huius generis
+          stu<lb ed="#A" n="28" break="no"/>dio veteri collegae &amp; confratri meo, nunc etiam
+          <lb ed="#A" n="29"/>amico perbeneuolo? Quod enim me olim in
+          <pb ed="#A" n="6"/>
+          <lb ed="#A" n="1"/>professione &amp; promotione Theologica collegam
+          <lb ed="#A" n="2"/>habuisti, fuit id tunc communis fortunae ro
+          <lb ed="#A" n="3"/>strae.
+        </p>
+        <p xml:id="tstaed-a20ufu-d1e319">
+          Quod autem etiam nunc in hoc dignita
+          <lb ed="#A" n="4"/>tis tuae splendore amicum habere dignaris, &amp;
+          fra<lb ed="#A" n="5" break="no"/>terna quadam beneuolentia complecti non
+          cessa<lb ed="#A" n="6" break="no"/>singularis id est humanitatis, atque adeo
+          hu<lb ed="#A" n="7" break="no"/>militatis tuae. Accipe igitur Carainalis am
+          <lb ed="#A" n="8"/>plissime hilari &amp; amico vultu defensionem han
+          <lb ed="#A" n="9"/>nostram tuo celeberrimo nomini a me perlibente
+          <lb ed="#A" n="10"/>dicatam, vt veteris quidem amicitiae, sed prae
+          <lb ed="#A" n="11"/>sentis obseruantiae luculentum testimonium.
+        </p>
+        <p xml:id="tstaed-a20ufu-d1e339">
+          <lb ed="#A" n="12"/><milestone ed="#A" unit="p" rend="indent"/> Illustriss. &amp;t Reuerendiss. Dom. tuam Ecclesia
+          <lb ed="#A" n="13"/>suae ac patriae nostrae quam diutissime inco
+          <lb ed="#A" n="14"/>lumem atque florentem Dei clementia
+          con<lb ed="#A" n="15" break="no"/>seruet. Louanij 22. lanuarm. Ann. 1592.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

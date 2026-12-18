@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 3, Caput 5</title>
+        <author ref="#per-aufuoz">Thomas Stapleton</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 3, Caput 5</title>
+          <date when="2026-12-18">Dec 18, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="A" n="cod-mi9u8x">Antwerp, 1592</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-18" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#A" n="603"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="tstaed-a2zxye"><!-- l3c5 -->
+        <head xml:id="tstaed-a2zxye-Hd1e99">Caput 5</head>
+        <head xml:id="tstaed-a2zxye-Hd1e101" type="question-title">Responsio ad quintum argumentum</head>
+        <p xml:id="tstaed-a2zxye-d1e104">
+          <pb ed="#A" n="603"/>
+          <lb ed="#A" n="1"/>RESPONSIO AD
+          <lb ed="#A" n="2"/>QVINTVM ARGVMENTVM.
+          <lb ed="#A" n="3"/>CAP. V.
+        </p>
+        <div xml:id="tstaed-a2zxye-Dd1e115">
+          <head xml:id="tstaed-a2zxye-Hd1e117">Sectio 1</head>
+          <div xml:id="tstaed-a2zxye-Dd1e119">
+            <head xml:id="tstaed-a2zxye-Hd1e121">Whitakerus</head>
+            <p xml:id="tstaed-a2zxye-d1e123">
+              <lb ed="#A" n="4"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2zxye-d1e128">
+              <lb ed="#A" n="5"/><milestone ed="#A" unit="p" rend="indent"/> QVINTVM nostrum argumentum sumitur
+              <lb ed="#A" n="6"/>ex verbis Christi Ioan. 5. 34. vbi Christus ait.
+              <lb ed="#A" n="7"/>Ego ab homine testimonium non accipio; Hinc
+              huius<lb ed="#A" n="8" break="no"/>modi argumentum colligimus. Christus per se
+              co<lb ed="#A" n="9" break="no"/>gnoscitur, non nititur cuiusquam hominis
+              testi<lb ed="#A" n="10" break="no"/>monio aut authoritate: ergo nec scriptura. Non
+              <lb ed="#A" n="11"/>enim minor est scripturae quam ipsius Christi,
+              cu<lb ed="#A" n="12" break="no"/>ius vox est, authoritas. Sed hic obijcient in hunc
+              <lb ed="#A" n="13"/>modum. Nonne Christus vsus est amplissimo
+              te<lb ed="#A" n="14" break="no"/>stimonio Ioannis? Quidni ergo &amp; scriptura
+              com<lb ed="#A" n="15" break="no"/>mendetur testimonio Ecclesiae? Respondeo,
+              de<lb ed="#A" n="16" break="no"/>disse quidem Ioannem testimonium Christo, sed
+              <lb ed="#A" n="17"/>non authoritatem aliquam, ne quidem quoad
+              <lb ed="#A" n="18"/>nos: Idem dici potest de Ecclesia, eam scilicet
+              <lb ed="#A" n="19"/>scripturae testimonium dare, ipsam commendare,
+              <lb ed="#A" n="20"/>&amp; authenticam declarare, nullam autem ipsi
+              au<lb ed="#A" n="21" break="no"/>thoritatem dare, ne quoad nos. Quod vero
+              Chri<lb ed="#A" n="22" break="no"/>stus dicat, Non accipio ab homine testimonium, perinde
+              <lb ed="#A" n="23"/>est, ac si dixisset; Non est opus vt mihi quisquam
+              <lb ed="#A" n="24"/>testimonio suo * authoritatem comparet. Ego
+              <lb ed="#A" n="25"/>mea ipsius authoritate satis munitus vndequaque
+              <lb ed="#A" n="26"/>sum. Ego meo ipsius testimonio abunde mihi
+              au<lb ed="#A" n="27" break="no"/>thoritatem comparabo. Quemadmodum ergo
+              <lb ed="#A" n="28"/>Christus ex se potuit demonstrare, se esse Messiam;
+              <lb ed="#A" n="29"/>sic verbum Christi ex se potest fidem facere se
+              <lb ed="#A" n="30"/>verbum Dei esse. Quod vero ab Ecclesia com
+              <lb ed="#A" n="31"/>mendatur, hoc non fit vt maiorem
+              authorita<pb ed="#A" n="604"/><lb ed="#A" n="1" break="no"/>tem accipiat, sed vt magis ab hominibus
+              agno<lb ed="#A" n="2" break="no"/>scatur.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2zxye-Dd1e197">
+            <head xml:id="tstaed-a2zxye-Hd1e199">Stapletonus</head>
+            <p xml:id="tstaed-a2zxye-d1e201">
+              <lb ed="#A" n="3"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2zxye-d1e206">
+              <lb ed="#A" n="4"/><milestone ed="#A" unit="p" rend="indent"/> Totum hoc argumentum tuum in eo consistit,
+              <lb ed="#A" n="5"/>quod etsi agnoscas Ecclesiam scripturae
+              testimo<lb ed="#A" n="6" break="no"/>nium dare, nullam tamen vis ab Ecclesia
+              authori<lb ed="#A" n="7" break="no"/>tatem scripturis dari, ne quidem quoad nos. Et
+              <lb ed="#A" n="8"/>hoc ideo quia quum Christus dicit, Non accipio ab
+              <lb ed="#A" n="9"/>homine testimonium, intelligit non fuisse opus vt
+              quis<lb ed="#A" n="10" break="no"/>quam testimonio suo authoritatem illi
+              compara<lb ed="#A" n="11" break="no"/>ret; quia sua ipsius authoritate satis munitus erat,
+              <lb ed="#A" n="12"/>suoque ipsius testimonio abunde sibi authoritatem
+              <lb ed="#A" n="13"/>comparabat. Sic ergo testimonium concedis
+              Ec<lb ed="#A" n="14" break="no"/>clesiae vt magis cognoscatur a nobis vel Christus
+              <lb ed="#A" n="15"/>vel scriptura; sed vt ab Ecclesia maiorem
+              authori<lb ed="#A" n="16" break="no"/>tatem vel Christus vel scriptura accipiat,
+              absur<lb ed="#A" n="17" break="no"/>dum arbitraris.
+            </p>
+            <p xml:id="tstaed-a2zxye-d1e240">
+              Quid ergo bone VVhitakere, ad
+              <lb ed="#A" n="18"/>illa Christi verba dices eodem capite &amp; sermone
+              <lb ed="#A" n="19"/>prolata? Si ergo testimonium perhibeo de meipso,
+              testimo<lb ed="#A" n="20" break="no"/>nium meum non est verum? An iuxta tuam
+              interpreta<lb ed="#A" n="21" break="no"/>tionem hic sensus erit? Ego si meo testimonio
+              au<lb ed="#A" n="22" break="no"/>thoritatem mihi comparem, mea authoritas nulla
+              <lb ed="#A" n="23"/>erit? Id si ita est, quomodo verum est quod in
+              ver<lb ed="#A" n="24" break="no"/>bis a te citatis Christum dicere tu exponis? Ego mes
+              <lb ed="#A" n="25"/>ipsius authoritate satis munitus vndequaque sum. Ego meo
+              <lb ed="#A" n="26"/>ipsius testimonio abunde mihi authoritatem comparabo. Si
+              <lb ed="#A" n="27"/>enim testimonium non accipere ab homine, significat
+              <lb ed="#A" n="28"/>nullam authoritatem quoad alios ex humano
+              te<lb ed="#A" n="29" break="no"/>stimonio accipere, profecto, &amp; sibi testimonium
+              per<lb ed="#A" n="30" break="no"/>hibere, significabit, nullam a suo ipsius testimonio
+              <lb ed="#A" n="31"/>authoritatem accipere.
+            </p>
+            <p xml:id="tstaed-a2zxye-d1e273">
+              Ergo secundum te tuam
+              <lb ed="#A" n="32"/>interpretationem, quum Christus prius dixerit se
+              <lb ed="#A" n="33"/>suo ipsius testimonio abunde sibi authoritatem
+              <lb ed="#A" n="34"/>comparare, quia dixerat se ab homine testimonium non
+              <lb ed="#A" n="35"/>accipere, in his profecto verbis idem negabit, seque
+              <pb ed="#A" n="605"/>
+              <lb ed="#A" n="1"/>suo ipsius testimonio. nullam sibi authoritatem
+              <lb ed="#A" n="2"/>comparare affirmabit, quia dicit: Ego si testimonium
+              <lb ed="#A" n="3"/>mihi perhibes, testimonium meum non est verum.
+              Vtrobi<lb ed="#A" n="4" break="no"/>que testimonij voce vtitur, <foreign xml:lang="grc">καρτυρῷ καὶ μαρτυρίας
+              λαμ<lb ed="#A" n="5" break="no"/>βανα</foreign>. Vtrobique igitur authoritatis vim, vox
+              testi<lb ed="#A" n="6" break="no"/>monij, significare debet. Alia igitur interpretatio
+              <lb ed="#A" n="7"/>quaerenda necessario est, ne sibi contradicere
+              Chri<lb ed="#A" n="8" break="no"/>stus videatur.
+            </p>
+            <p xml:id="tstaed-a2zxye-d1e308">
+              Haec autem satis obuia est &amp; a
+              do<lb ed="#A" n="9" break="no"/>ctissimis Patribus tradita,? Cyrillo, B Athanasio,
+              <lb ed="#A" n="10"/>Ambrosio &amp; alijs. Ego si testimonium mihi perhibeo
+              <lb ed="#A" n="11"/>id est, si ego vt homo humanis tantum his verbis
+              <lb ed="#A" n="12"/>quae loquor, de meipso tantum testimonium per
+              <lb ed="#A" n="13"/>hibeo, quod sum filius Dei, nec vtor ad meam
+              di<lb ed="#A" n="14" break="no"/>uinitatem comprobandam alijs argumentis &amp;
+              pro<lb ed="#A" n="15" break="no"/>bationibus, quam verbis &amp; operationibus
+              huma<lb ed="#A" n="16" break="no"/>nis; testimonium meum non est verum, id est, non est fide
+              <lb ed="#A" n="17"/>dignum nec verum reputandum. Ideoque statim
+              <lb ed="#A" n="18"/>subiecit. Alius est qui testimonium perhibet de me, Pater
+              <lb ed="#A" n="19"/>videlicet per opera. Similiterverba a te citata, Ego
+              <lb ed="#A" n="20"/>ab homine testimonium non accipio, hunc quoque
+              sen<lb ed="#A" n="21" break="no"/>sum necessario habent. Ego a solo homine vel a
+              <lb ed="#A" n="22"/>solo Ioanne (ille enim est homo de quo
+              loqueba<lb ed="#A" n="23" break="no"/>tur) testimonium non accipio. Ideoque paulo post
+              <lb ed="#A" n="24"/>adiecit. Ego autem habeo testimonium maius Ioanne.
+              Hu<lb ed="#A" n="25" break="no"/>manum ergo testimonium in verbis a te citatis
+              Chri<lb ed="#A" n="26" break="no"/>stus excludit, non quia authoritatem humani
+              te<lb ed="#A" n="27" break="no"/>stimonij negat; Suum quoque testimonium
+              Chri<lb ed="#A" n="28" break="no"/>stus excludit, non quia vocabulo testimonij veram
+              <lb ed="#A" n="29"/>&amp; fide dignam authoritatem non intelligebat, sed
+              <lb ed="#A" n="30"/>quia illis solis testimonijs non vtebatur, nec ab
+              il<lb ed="#A" n="31" break="no"/>lis solis authoritatem quoad credentes in eum
+              ac<lb ed="#A" n="32" break="no"/>cipiebat.
+            </p>
+            <p xml:id="tstaed-a2zxye-d1e363">
+              Alioqui quum postea de patre dicit: Alius
+              <lb ed="#A" n="33"/>est qui testimonium perhibet de me; &amp; scio quia eius
+              testi<lb ed="#A" n="34" break="no"/>monium est verum; Et rursum, Ego habeo testimonium
+              <lb ed="#A" n="35"/>maius Ioanne. Et iterum: Opera quae dedit mihi Pater, vt
+              <pb ed="#A" n="606"/>
+              <lb ed="#A" n="1"/>perficiam ea, ipsa Opera quae ego facio; testimonium
+              perhi<lb ed="#A" n="2" break="no"/>bent de me, quia Pater misit me, ac denique: Qui misit me
+              <lb ed="#A" n="3"/>Pater ipse testimonium perhibuit de me: In his inquam
+              <lb ed="#A" n="4"/>omnibus locis, vox testimonij nullam
+              authorita<lb ed="#A" n="5" break="no"/>tem significat? Ab istis testimonijs nullam
+              autho<lb ed="#A" n="6" break="no"/>ritatem apud Iudaeos Christus accepit? Quomodo
+              <lb ed="#A" n="7"/>ergo illis dicit? Si mihi non creditis, Operibus credite?
+              <lb ed="#A" n="8"/>Quid etiam, Dei Patris testimonium de caelo, Ipsum
+              <lb ed="#A" n="9"/>audite, &amp; rursum, hic est filius meus in quo mihi bene
+              com<lb ed="#A" n="10" break="no"/>placui, nullam Christo authoritatem apud eos qui
+              <lb ed="#A" n="11"/>audierunt conciliauit? An quia Christus, vt dicis,
+              <lb ed="#A" n="12"/>ex seipso potuit demonstrare se esse Messiam
+              pro<lb ed="#A" n="13" break="no"/>pterea haec omnia testimonia, etiam ipsius Dei
+              Pa<lb ed="#A" n="14" break="no"/>tris per opera &amp; per vocem de caelo authoritatem
+              <lb ed="#A" n="15"/>Christo apud audientes &amp; videntes non
+              concilia<lb ed="#A" n="16" break="no"/>bant?
+            </p>
+            <p xml:id="tstaed-a2zxye-d1e409">
+              <lb ed="#A" n="17"/><milestone ed="#A" unit="p" rend="indent"/> Dic mihi VVhitakere, Quum scriptura
+              perhi<lb ed="#A" n="18" break="no"/>bet testimonium de Ecclesia, &amp; Ecclesiam a
+              Spiri<lb ed="#A" n="19" break="no"/>tu S. regi scripturae testimonia docent, nonne hac
+              <lb ed="#A" n="20"/>ex causa a scripturis authoritatem quoad nos
+              acci<lb ed="#A" n="21" break="no"/>pit Ecclesia?. Id quidem tu libentissime fatebere.
+              <lb ed="#A" n="22"/>Ex eo enim prius inferre voluisti, quia Ecclesia a
+              <lb ed="#A" n="23"/>scripturis authoritatem accipit quoad nos,
+              propte<lb ed="#A" n="24" break="no"/>rea ab Ecclesia authoritatem accipere scripturae non
+              <lb ed="#A" n="25"/>possunt. Quum igitur testimonium scripturae de
+              <lb ed="#A" n="26"/>Ecclesia authoritatem Ecclesiae adferat, quare
+              testi<lb ed="#A" n="27" break="no"/>monium Ecclesiae de Christo &amp; de scripturis,
+              eis<lb ed="#A" n="28" break="no"/>dem authoritatem non adferet quoad nos? Dices
+              <lb ed="#A" n="29"/>majus quiddam &amp; excellentius esse scripturas; &amp;
+              <lb ed="#A" n="30"/>maxime Christum quam Ecclesiam, ideoque
+              testi<lb ed="#A" n="31" break="no"/>monium quod haec illis adfert, authoritatem illis
+              <lb ed="#A" n="32"/>adferre non posse ne quidem quoad nos sed solum
+              <lb ed="#A" n="33"/>ampliorem quandam notitiam generare. Dic ergo
+              <lb ed="#A" n="34"/>quando Christus Apostolis suis de Spiritu S. dixit,
+              <lb ed="#A" n="35"/>Ille testimonium perhibebit de me, &amp; ros testimonium
+              per<pb ed="#A" n="607"/><lb ed="#A" n="1" break="no"/>hibebitis de me, quia ab initio mecum estis, nonne sicut
+              <lb ed="#A" n="2"/>Spiritus S. testimonium de Christo authoritatem
+              <lb ed="#A" n="3"/>illi adfert quoad nos, eodem modo &amp; Apostolorum
+              <lb ed="#A" n="4"/>testimonium de Christo authoritatem quoque
+              Chri<lb ed="#A" n="5" break="no"/>sto adfert quoad nos?
+            </p>
+            <p xml:id="tstaed-a2zxye-d1e466">
+              Quod si Christo, cur non &amp;
+              <lb ed="#A" n="6"/>scripturis? An etiam negabis vel Spiritum S. vel
+              Pa<lb ed="#A" n="7" break="no"/>tris testimonium de caelo authoritatem ei
+              concili<lb ed="#A" n="8" break="no"/>asse quoad nos? Id nullo modo negare poteris qui
+              <lb ed="#A" n="9"/>iam fassus es scripturas Ecclesiae suo testimonio
+              au<lb ed="#A" n="10" break="no"/>thoritatem adferre. Non enim secus Deus pater
+              <lb ed="#A" n="11"/>maior est Christo, ipseque Dei spiritus, Christo
+              in<lb ed="#A" n="12" break="no"/>quam vt homine, quam scripturae vt tu arbitraris,
+              <lb ed="#A" n="13"/>majus quiddam &amp; excellentius sunt quam Ecclesia.
+              <lb ed="#A" n="14"/>Frustra ergo &amp; inaniter distinguis per Ecclesiae
+              testi<lb ed="#A" n="15" break="no"/>monium Christum &amp; scripturas magis nobis
+              in<lb ed="#A" n="16" break="no"/>notescere, sed maiorem quoad nos authoritatem non
+              <lb ed="#A" n="17"/>accipere. Vox testimonij vox authoritatis est.
+              Testi<lb ed="#A" n="18" break="no"/>monium Joannis de Christo ideo allatum est, vt
+              <lb ed="#A" n="19"/>omnes crederent per illum, ait Euangelium.
+            </p>
+            <p xml:id="tstaed-a2zxye-d1e499">
+              Hoc ergo I
+              <lb ed="#A" n="20"/>testimonium nullam authoritatem habuit? An
+              ha<lb ed="#A" n="21" break="no"/>buisse dices, sed Christum ex eo non accepisse?
+              <lb ed="#A" n="22"/>Atqui non hoc quaeritur vel de Christo vel de
+              scri<lb ed="#A" n="23" break="no"/>pturis quam authoritatem accipiant quoad seipsas
+              <lb ed="#A" n="24"/>ex Ecclesiae testimonio, sed quam authoritatem
+              ha<lb ed="#A" n="25" break="no"/>beant apud nos, id est, quid &amp; quantum nos de illis
+              <lb ed="#A" n="26"/>credimus, per Ecclesiae testimonium. Sicut ergo
+              Io<lb ed="#A" n="27" break="no"/>annis testimonium tam fide dignum tantaeque
+              au<lb ed="#A" n="28" break="no"/>thoritatis erat vt omnes crederent Christo per
+              vo<lb ed="#A" n="29" break="no"/>cem &amp; testimonium Ioannis, sic Ecclesiae
+              testimo<lb ed="#A" n="30" break="no"/>nium de Christo &amp; scripturis tam fide dignum
+              tan<lb ed="#A" n="31" break="no"/>taeque authoritatis est, vt per Ecclesiae vocem &amp;
+              te<lb ed="#A" n="32" break="no"/>stimonium credamus hunc esse Christum, &amp; has esse
+              <lb ed="#A" n="33"/>scripturas. Apud nos ergo per Ecclesiae testimoni
+              <lb ed="#A" n="34"/>um authoritatem habent scripturae, &amp; tales
+              credun<lb ed="#A" n="35" break="no"/>tur esse quales sunt. Hoc est de quo nunc disputa
+              <pb ed="#A" n="608"/>
+              <lb ed="#A" n="1"/>tur. Nec solum per Ecclesiae testimonium magis
+              cognos<lb ed="#A" n="2" break="no"/>cuntur scripturae, vt tu scribis, sed prorsus per illud,
+              <lb ed="#A" n="3"/>nobis cognoscuntur, &amp; sine illo testimonio
+              amplis<lb ed="#A" n="4" break="no"/>simo ordinarie loquendo) a nobis omnino non
+              co<lb ed="#A" n="5" break="no"/>gnoscerentur. Quatenus autem cognoscuntur &amp;
+              <lb ed="#A" n="6"/>creduntur, eatenus authoritatem apud nos habent;
+              <lb ed="#A" n="7"/>tametsi nihil illae de nouo quoad seipsas
+              authorita<lb ed="#A" n="8" break="no"/>tis accipiunt; sicuti nec aliud quippiam quando vel
+              <lb ed="#A" n="9"/>creditur vel cognoscitur, vel approbatur ab alijs.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2zxye-Dd1e560">
+          <head xml:id="tstaed-a2zxye-Hd1e562">Sectio 2</head>
+          <div xml:id="tstaed-a2zxye-Dd1e564">
+            <head xml:id="tstaed-a2zxye-Hd1e566">Whitakerus</head>
+            <p xml:id="tstaed-a2zxye-d1e568">
+              <lb ed="#A" n="10"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2zxye-d1e573">
+              <lb ed="#A" n="11"/><milestone ed="#A" unit="p" rend="indent"/> Canus lib. 2. cap. 8. vult huius testimonij vim
+              <lb ed="#A" n="12"/>infringere hoc modo. Sensus est, inquit, Ego non
+              <lb ed="#A" n="13"/>accipio testimonium ab homine, hoc est, ego non
+              <lb ed="#A" n="14"/>egeo testimonio cuiusquam hominis; sed affero
+              <lb ed="#A" n="15"/>tantum testimonium Ioannis propter vos. Sit ita.
+              <lb ed="#A" n="16"/>Tum igitur sequi:ur, neque scripturam etiam
+              Ec<lb ed="#A" n="17" break="no"/>clesiae testimonio egere.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2zxye-Dd1e593">
+            <head xml:id="tstaed-a2zxye-Hd1e595">Stapletonus</head>
+            <p xml:id="tstaed-a2zxye-d1e597">
+              <lb ed="#A" n="18"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2zxye-d1e602">
+              <lb ed="#A" n="19"/><milestone ed="#A" unit="p" rend="indent"/> Sed quare non adiungis quod ex Cani
+              respon<lb ed="#A" n="20" break="no"/>sione necessario adiungendum est? Sed affertur
+              te<lb ed="#A" n="21" break="no"/>stimonium Ecclesiae propter nos. Nec Christus, nec
+              scri<lb ed="#A" n="22" break="no"/>ptura, nec vlla fidei veritas omnino cuiusquam
+              te<lb ed="#A" n="23" break="no"/>stimonio in se eget, vt sit id quod est: (hoc enim in se
+              <lb ed="#A" n="24"/>vnaquaeque veritas habet, nec nostrum affirmare
+              <lb ed="#A" n="25"/>vel negare aliquid ponit in re) sed tum Christus tum
+              <lb ed="#A" n="26"/>Ecclesia, tum omnes fidei veritates aliquo
+              testimo<lb ed="#A" n="27" break="no"/>nio indigent, vt innotescant, vt ab alijs credantur.
+              <lb ed="#A" n="28"/>Alioqui disputator absurde, si quia nec Christus
+              <lb ed="#A" n="29"/>nec scriptura testimonio aliquo egent quoad
+              seip<lb ed="#A" n="30" break="no"/>sa, vt ea sint quae sunt; propterea nullo etiam
+              testi<lb ed="#A" n="31" break="no"/>monio indigent, vt ab alijs cognoscantur &amp;
+              cre<lb ed="#A" n="32" break="no"/>dantur ea esse quae sunt, tum ipsum quoque
+              Spiri<lb ed="#A" n="33" break="no"/>tus sancti testimonium internum quo efficaciter
+              <lb ed="#A" n="34"/>illa cognoscuntur tua praeclara disputatio
+              remoue<lb ed="#A" n="35" break="no"/>bit: neque ipsum Spiritus S. testimonium vllam
+              <pb ed="#A" n="609"/>
+              <lb ed="#A" n="1"/>nobis de scripturis authoritatem adferet.
+            </p>
+            <p xml:id="tstaed-a2zxye-d1e647">
+              Hoc igitur
+              <lb ed="#A" n="2"/>si necessarium iudicas, quia sine eo credere nos non
+              <lb ed="#A" n="3"/>possumus, &amp; si Spiritus S. testimonium veram
+              au<lb ed="#A" n="4" break="no"/>thoritatem, quoad nos, secum afferre eorum quae
+              <lb ed="#A" n="5"/>testificatur agnoscis; eodem plane modo externum
+              <lb ed="#A" n="6"/>Ecclesiae testimonium necessarium est (posita
+              Chri<lb ed="#A" n="7" break="no"/>sti ordinatione qui per Ecclesiam nos credere &amp; ab
+              <lb ed="#A" n="8"/>Ecclesiae voce fidem nos accipere voluit) quia sine
+              <lb ed="#A" n="9"/>eo quoque credere non possumus, &amp; Ecclesiae
+              quo<lb ed="#A" n="10" break="no"/>que testimonium eorum quae testificatur
+              autho<lb ed="#A" n="11" break="no"/>ritatem adferre quoad nos, &amp; fidem nobis facere,
+              <lb ed="#A" n="12"/>necessario confiteri debes. Ita te vndique perspicua
+              <lb ed="#A" n="13"/>ratio pessundat, tuamque vanissimam
+              argumenta<lb ed="#A" n="14" break="no"/>tionem conuellit &amp; subuetrit.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

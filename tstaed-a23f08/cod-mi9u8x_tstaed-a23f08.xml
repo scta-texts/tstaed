@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Admonitio</title>
+        <author ref="#per-aufuoz">Thomas Stapleton</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Admonitio</title>
+          <date when="2026-12-18">Dec 18, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="A" n="cod-mi9u8x">Antwerp, 1592</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-18" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#A" n="29"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="tstaed-a23f08"><!-- admon -->
+        <head xml:id="tstaed-a23f08-Hd1e99">Admonitio</head>
+        <head xml:id="tstaed-a23f08-Hd1e101" type="question-title">Ad Guilielmum Whitakerum admonitio</head>
+        <p xml:id="tstaed-a23f08-d1e104">
+          <pb ed="#A" n="29"/>
+          <lb ed="#A" n="1"/>AD GVIL. WHITAKERVM
+          <lb ed="#A" n="2"/>ADMONITIO.
+        </p>
+        <p xml:id="tstaed-a23f08-d1e113">
+          <lb ed="#A" n="3"/><milestone ed="#A" unit="p" rend="initial"/> PVDET me pigetque tui, Whitakere, qui in
+          <lb ed="#A" n="4"/>vnica quaestione disputationis tuae tam
+          mul<lb ed="#A" n="5" break="no"/>ta peccasti, tot mendacia effutisti, tot
+          paralo<lb ed="#A" n="6" break="no"/>gismos fecisti, toties tibi contradixisti, teque
+          <lb ed="#A" n="7"/>ipsum refutasti, tam multa absurde, impudenter,
+          <lb ed="#A" n="8"/>impie protulisti, tam ignauum aduersarium,
+          perfi<lb ed="#A" n="9" break="no"/>dum, &amp; ignarum te praebuisti. Disputare te profite
+          <lb ed="#A" n="10"/>ris, &amp; disputationem instituis aduersus huius tem
+          <lb ed="#A" n="11"/>poris Papistas, Robertum Bellarminum &amp; me: idque
+          <lb ed="#A" n="12"/>de Scriptura Sacra, de Numero librorum eius, de
+          <lb ed="#A" n="13"/>editione authentica, de Authoritate, de perspicui
+          <lb ed="#A" n="14"/>tate, de interpretatione, de perfectione eius. Aduer
+          <lb ed="#A" n="15"/>sarios tibi delegisti non prorsus obesae naris, &amp; in
+          <lb ed="#A" n="16"/>hac Controuersiarum palaestra non mediocriter
+          ver<lb ed="#A" n="17" break="no"/>satos. Argumentum tractas prorsus nobilissimum
+          <lb ed="#A" n="18"/>&amp; de quo Lectorem tuum in fine operis mones, sex
+          <lb ed="#A" n="19"/>quaestiones a nobis defendi egregie absurdas, haereticas,
+          sa<lb ed="#A" n="20" break="no"/>crilegas. Quibus enumeratis, concludis. Haec portent
+          <lb ed="#A" n="21"/>errorum Papisticorum in hoc libro refellimus, non modo a
+          <lb ed="#A" n="22"/>gumentis, testimonijsque scripturarum, sed reliquis etiam
+          <lb ed="#A" n="23"/>subsidijs, quibus ipsi potissimum confidunt aduersarij.
+          Opu<lb ed="#A" n="24" break="no"/>ipsum ac disputationem hanc tuam Academiae tuae
+          <lb ed="#A" n="25"/>Cancellario Guilielmo Cecilio, studiorum tuorum, vi
+          <lb ed="#A" n="26"/>scribis, magno patrono ac Mecoenati, dedicas.
+        </p>
+        <p xml:id="tstaed-a23f08-d1e169">
+          Addis
+          <lb ed="#A" n="27"/>nihil te hic facere quod non probauerit Cantuariensis pseu
+          <lb ed="#A" n="28"/>do archiepiscopus, quem Reuerendissimum patrem (ri
+          <lb ed="#A" n="29"/>dentibus te effuse puritanis nasoque adunco suspen
+          <lb ed="#A" n="30"/>dentibus) virum sapientissimum &amp; doctissimum vocas, hic
+          <lb ed="#A" n="31"/>etiam frendentibus puritanis: qui contra hunc ho
+          <lb ed="#A" n="32"/>minem non simplici responsione, sed replica quoqe
+          <lb ed="#A" n="33"/>&amp; duplica in lucem editis strennue pugnauerunt
+          <lb ed="#A" n="34"/>Qu (inquis) postquam controuersiam totam perlegerat, (
+          <pb ed="#A" n="30"/>
+          <lb ed="#A" n="1"/>penitus cognouerat, edendam iudicauit. Mones postremo
+          <lb ed="#A" n="2"/>Lectorem te sic ista edere, quemadmodum sunt ab
+          assi<lb ed="#A" n="3" break="no"/>duis &amp; studiosis auditoribus tuis excepta, a teque recognita.
+          <lb ed="#A" n="4"/>In admonitione tua ad lectorem Christianum post
+          <lb ed="#A" n="5"/>finem operis. Quae sane omnia huiusmodi sunt,
+          <lb ed="#A" n="6"/>vt disputatio haec tua limatum aliquid, &amp;
+          perpoli<lb ed="#A" n="7" break="no"/>tum; solindum &amp; elaboratum; optimis argumentis
+          <lb ed="#A" n="8"/>firmaque veritate nixum, omnibus denique suis
+          nu<lb ed="#A" n="9" break="no"/>meris absolutum esse debeat. Nec enim vel tales
+          <lb ed="#A" n="10"/>aduersarij negligendierant, quasi futiliter
+          dispu<lb ed="#A" n="11" break="no"/>tantem deprehendere nequirent; nec tam nobile
+          <lb ed="#A" n="12"/>argumentum, maxime in quo aduersarij tam
+          ab<lb ed="#A" n="13" break="no"/>surde &amp; sacrilege (tuo iudicio) scripsissent, nisi
+          fir<lb ed="#A" n="14" break="no"/>missimis &amp; optimis argumentis propugnari,
+          ipsam<lb ed="#A" n="15" break="no"/>que aduersariorum absurditatem sacrilegam, seu
+          <lb ed="#A" n="16"/>sacrilegia absurda euidenter &amp; ad oculum
+          demon<lb ed="#A" n="17" break="no"/>strari oportebat; nec tam magno patrono ac
+          Me<lb ed="#A" n="18" break="no"/>coenati nisi magno studio elaboratum, veraque &amp;
+          <lb ed="#A" n="19"/>solida laude dignum offerendum fuit, nec denique
+          <lb ed="#A" n="20"/>Reuerendissimus ille Pater tuus vir sapientissimus ac
+          do<lb ed="#A" n="21" break="no"/>ctissimus aliquid edendum iudicaret, quod sua
+          Re<lb ed="#A" n="22" break="no"/>uerenda Paternitate, sapientia, eruditione dignum
+          <lb ed="#A" n="23"/>non esset. Nec postremo vllum scriptionis genus
+          <lb ed="#A" n="24"/>hoc ipso quod Acroamaricum dicitur, vel magis
+          <lb ed="#A" n="25"/>elaboratum industria, vel arte, ordine, ac doctrina
+          <lb ed="#A" n="26"/>magis exquisitum, vel ad veri inuestigationem
+          ma<lb ed="#A" n="27" break="no"/>gis accommodatum esse solet.
+        </p>
+        <p xml:id="tstaed-a23f08-d1e251">
+          Nunc autem qua
+          <lb ed="#A" n="28"/>tua est insignis impudentia &amp; temeritas, despectis
+          <lb ed="#A" n="29"/>aduersarijs, neglecta argumenti nobilitate,
+          contem<lb ed="#A" n="30" break="no"/>pto tuo Mecoenate, ad summam Reuerendissimi
+          <lb ed="#A" n="31"/>tui Patris ignominiam, cum maxima auditorum
+          <lb ed="#A" n="32"/>tuorum verecundia, disputationem emisisti
+          omni<lb ed="#A" n="33" break="no"/>bus disputandi vitijs scatentem, nulla disputationis
+          <lb ed="#A" n="34"/>lege seruata, nullis argumentis nisi sane infulsis
+          at<lb ed="#A" n="35" break="no"/>que ridiculis instructam; in qua praeter mendacia,
+          <pb ed="#A" n="31"/>
+          <lb ed="#A" n="1"/>pralogismos, absurde, impudenter, inepte &amp;
+          ridi<lb ed="#A" n="2" break="no"/>cule prolata, frequenter ad rem nihil respondes, sec
+          <lb ed="#A" n="3"/>vel aduersarij argumentum dissimulas, vel
+          verb<lb ed="#A" n="4" break="no"/>mutilas, vel conclusionem alienam confingis, ve
+          <lb ed="#A" n="5"/>effugio quodam perpetuo elabi conaris, ignorantiae
+          <lb ed="#A" n="6"/>atque adeo stuporis saepe conuinceris, tibi ipsi
+          con<lb ed="#A" n="7" break="no"/>tradicis, teipsum refutas: multaque alia perpetras
+          <lb ed="#A" n="8"/>quouis disputatore, nedum professore Regio,
+          indi<lb ed="#A" n="9" break="no"/>gna, vt Indiculus iste praemissus ad oculum te
+          do<lb ed="#A" n="10" break="no"/>cere poterit.
+        </p>
+        <p xml:id="tstaed-a23f08-d1e295">
+          Sed ex his omnibus vnum in
+          dispu<lb ed="#A" n="11" break="no"/>tando vitium, seu scelus potius ac facinus
+          indignis<lb ed="#A" n="12" break="no"/>simum est teipso iudice, vt mox ex tuis verbis refe
+          <lb ed="#A" n="13"/>ram) quod totius Controuersiae statum in hac de
+          <lb ed="#A" n="14"/>Scripturae authoritate quaestione immutas, &amp;
+          per<lb ed="#A" n="15" break="no"/>uertis, quod in ipso primo capite defensionis huius
+          <lb ed="#A" n="16"/>nostrae clarissime tibi explicatum cernes. Quae vna
+          <lb ed="#A" n="17"/>res quam indigna sit, maxime in hoc argumento &amp;
+          <lb ed="#A" n="18"/>in hac causa, tute ipse nobis referes, tuoque te ore
+          <lb ed="#A" n="19"/>iudicabis. In epistola tua dedicatoria sic scribis. Ia
+          <lb ed="#A" n="20"/>etiam in illo sermone nostro memini a me tributum Bellar
+          <lb ed="#A" n="21"/>mino, quod patrum testimonia minus quam alij consueuerum
+          <lb ed="#A" n="22"/>corrumpat, nec statum Controuersiae tam cupide malitiosed
+          <lb ed="#A" n="23"/>peruertat, quod tibi intellexi magnopere in quibusdam
+          di<lb ed="#A" n="24" break="no"/>splicere, cum disputationes controuersiasque religiosas sic tra
+          <lb ed="#A" n="25"/>ctari deceat, vt nihil callide dicatur, solaque veritas sancti
+          <lb ed="#A" n="26"/>studijs inuestigetur.
+        </p>
+        <p xml:id="tstaed-a23f08-d1e332">
+          Dixi vero hac in re &amp; aduersarios
+          mul<lb ed="#A" n="27" break="no"/>tum, &amp; nos aliquando peccare, plusquam huius tam
+          diuin<lb ed="#A" n="28" break="no"/>reritatis indagatores deceret, quae quanto est coelestior &amp;
+          <lb ed="#A" n="29"/>ts propius attingit, tanto fuit quaerenda &amp; tractanda
+          sin<lb ed="#A" n="30" break="no"/>cenus. Sed cum multi contentionis potius quam veritatis
+          cu<lb ed="#A" n="31" break="no"/>pid nihil fere aliud sibi proponant, quam vt contra
+          aduer<lb ed="#A" n="32" break="no"/>sarm aliquid dicant, &amp; eius causae quam melius aman
+          <lb ed="#A" n="33"/>quam intelligunt desensores habeantur, fit vt
+          Controuersi<lb ed="#A" n="34" break="no"/>status uceat, frigeat, negligatur, &amp; veritas quod fieri sole
+          <lb ed="#A" n="35"/>altercando amittatur. Haec tua verba sunt.
+        </p>
+        <p xml:id="tstaed-a23f08-d1e354">
+          Sed tu es
+          <pb ed="#A" n="32"/>
+          <lb ed="#A" n="1"/>ille vir VVhitakere, de quo hic sententiam tulisti.
+          <lb ed="#A" n="2"/>Tu in hac tertia quaestione de S. Scripturarum
+          ap<lb ed="#A" n="3" break="no"/>probatione, qua meas hac de re disputationes
+          im<lb ed="#A" n="4" break="no"/>pugnas, Controuersiae statum penitus immutasti,
+          <lb ed="#A" n="5"/>eamque mihi sententiam in quam omnes tuas
+          co<lb ed="#A" n="6" break="no"/>pias immittas, impingis; quae a me ipso eodem in
+          <lb ed="#A" n="7"/>opere meo, ac libro proxime praecedenti ex
+          propo<lb ed="#A" n="8" break="no"/>sito refutatur. Quo factum est vt tu non solum
+          con<lb ed="#A" n="9" break="no"/>tentionis magis cupidus quam veritatis appareas,
+          <lb ed="#A" n="10"/>causamque quam defendis magis amare quam
+          in<lb ed="#A" n="11" break="no"/>telligere proberis, verum etiam perpetuum tibi
+          ef<lb ed="#A" n="12" break="no"/>fugium nactus fueris, quo argumentorum meorum
+          <lb ed="#A" n="13"/>vim, quum alia via elabi non liceat, pulchre
+          admo<lb ed="#A" n="14" break="no"/>dum &amp; dextere auertas. De quo turuo perpetuo
+          effu<lb ed="#A" n="15" break="no"/>gio plura? postea audies. Nunc id tantum te
+          admo<lb ed="#A" n="16" break="no"/>nitum volo, te in hac disputatione tua tot modis &amp;
+          <lb ed="#A" n="17"/>am perpetuo tuam vel infantiam, vel
+          improbita<lb ed="#A" n="18" break="no"/>tem vel vtramque prodere, vt aduersarios tuos
+          pe<lb ed="#A" n="19" break="no"/>nitus contempsisse, in argumento ipso
+          praeuarica<lb ed="#A" n="20" break="no"/>torem egisse, Mecoenati ac patrono tuo plane
+          illu<lb ed="#A" n="21" break="no"/>sisse, Reuerendissimi patris tui honori &amp; existima
+          <lb ed="#A" n="22"/>tioni plurimum detraxisse, auditoribus denique tuis
+          <lb ed="#A" n="23"/>summam iniuriam, Academiae Cantabrigiensi &amp;
+          <lb ed="#A" n="24"/>cathedrae regiae summum dedecus attulisse, omnium
+          <lb ed="#A" n="25"/>lectorum iudicio conuincaris.
+        </p>
+        <p xml:id="tstaed-a23f08-d1e413">
+          Dicis Reuerendissi
+          <lb ed="#A" n="26"/>mum illum patrem, sapientissimum &amp; doctissimum virum
+          <lb ed="#A" n="27"/>Controuersiam hanc totam tuam perlegisse, penitus cognouisse,
+          <lb ed="#A" n="28"/>edendam iudicasse. Id si ita est, profecto qualis pater
+          ta<lb ed="#A" n="29" break="no"/>lis filius, vt dici solet: &amp; in patria caecorum, qui
+          mo<lb ed="#A" n="30" break="no"/>noculus est, vir princeps habetur, vt Gallicum habei
+          <lb ed="#A" n="31"/>prouerbium. Quod igitur Iuliano apostatae
+          Chri<lb ed="#A" n="32" break="no"/>stianorum libros superba voce damnanti, ac dicenti:
+          <lb ed="#A" n="33"/><foreign xml:lang="grc">ἐνίγνων, ἔχνων, κρτίχνων</foreign>, legi, cognoui, condemnaui,
+          e<lb ed="#A" n="34" break="no"/>eganter &amp; apposite respondit Basilius ille Magnus,
+          <lb ed="#A" n="35"/>seu quisquis ille fuit inter Christianos tunc celebris,
+          <pb ed="#A" n="33"/>
+          <lb ed="#A" n="1"/><foreign xml:lang="grc">ἀι, ἀυς ἀαραh άρρα, hę am ρτρr</foreign> Legisti,
+          <lb ed="#A" n="2"/>sed non cognouisti; Si enim cognouisses, non
+          con<lb ed="#A" n="3" break="no"/>demnasses; idem de tui Reuerendissimi patris
+          iudi<lb ed="#A" n="4" break="no"/>cio respondeo. <foreign xml:lang="grc">ἀήχρως ἄλλα ἐκ ἴχινν, ἀ γάρίγιυ, ἐκ ἀν τα
+          <lb ed="#A" n="5"/>ἔτυ μᾶλος κατίγν</foreign>. Legit quidem Convouersiam
+          <lb ed="#A" n="6"/>tuam, sed non cognouit. Si enim cognouisset, non
+          <lb ed="#A" n="7"/>approbasset, sed potius condemnasset.
+        </p>
+        <p xml:id="tstaed-a23f08-d1e462">
+          Nunc autem
+          <lb ed="#A" n="8"/>&amp; tu &amp; Mecoenas tuus, &amp; Reuerendissimus ille
+          pa<lb ed="#A" n="9" break="no"/>ter tuus, hac nostra perlecta defensione, penitus
+          co<lb ed="#A" n="10" break="no"/>gnoscetis hanc tuam disputationem vulcano
+          ma<lb ed="#A" n="11" break="no"/>gis quam praelo dignam fuisse.
+        </p>
+        <p xml:id="tstaed-a23f08-d1e474">
+          Age igitur
+          Whita<lb ed="#A" n="12" break="no"/>Kere, &amp; ad summam patientiam te compone: Ea
+          <lb ed="#A" n="13"/>enim certe tibi necessaria fuerit, vt crebras ac iustas
+          <lb ed="#A" n="14"/>planeque necessarias (nisi causae desertor esse velle
+          <lb ed="#A" n="15"/>reprehensiones nostras aequammiter feras. Quae si
+          <lb ed="#A" n="16"/>tibi molestae sunt, tibi ipsi acceptas ferto, qui tante
+          <lb ed="#A" n="17"/>fumo ac strepitu excitato, &amp; aduersarijs tuo quoque
+          <lb ed="#A" n="18"/>iudicio strenuis ad pugnam prouocatis, tam igna,
+          <lb ed="#A" n="19"/>uum te &amp; imbellem praestiteris, tam turpiter &amp;
+          ig<lb ed="#A" n="20" break="no"/>nominios e te gesseris, vt tot &amp; tam acerbas plagas
+          <lb ed="#A" n="21"/>accipere necesse fuerit, idque plane currente
+          cala<lb ed="#A" n="22" break="no"/>mo; quum ad tuam futilissimam disputationem
+          re<lb ed="#A" n="23" break="no"/>futandam solus mihi in scribendo, nullus in
+          inue<lb ed="#A" n="24" break="no"/>niendo labor subiundus fuerit.
+        </p>
+        <p xml:id="tstaed-a23f08-d1e505">
+          <lb ed="#A" n="25"/><milestone ed="#A" unit="p" rend="indent"/> Poterittibi ad salutem res esse, si pugnae huius
+          <lb ed="#A" n="26"/>nvnica quaestione tam infelicem exitum
+          diligen<lb ed="#A" n="27" break="no"/>ter &amp; attente intuitus, in teipsum nonnihil
+          descen<lb ed="#A" n="28" break="no"/>dis, causaeque quam tueris turpitudinem expendas,
+          <lb ed="#A" n="29"/>atqae ita aduertas, te vere ex illis esse, quos
+          Aposto<lb ed="#A" n="30" break="no"/>lus dcit, in vani loquium conuersi, volentes esse legis
+          Docto<lb ed="#A" n="31" break="no"/>res, mintelligentes neque quae loquuntur neque de quibus
+          <lb ed="#A" n="32"/>asfirmot.
+        </p>
+        <p xml:id="tstaed-a23f08-d1e526">
+          Quae verba in te ad amussim quadrare
+          <lb ed="#A" n="33"/>emblemata disputationis tuae, quae in hunc
+          Indi<lb ed="#A" n="34" break="no"/>culum collegimus, ad oculum demonstrant. Vide
+          <lb ed="#A" n="35"/>igitur &amp; agnosce, &amp; in teipso accurate perpende,
+          <pb ed="#A" n="34"/>
+          <lb ed="#A" n="1"/>quam in teipso verum sit, quod iterum Apostolus
+          <lb ed="#A" n="2"/>dicit: Si quis aliter docet, &amp; non acquiescit sanis
+          sermoni<lb ed="#A" n="3" break="no"/>bus Domini nostri Iesu Christi, &amp; ei quae secundum pietati
+          <lb ed="#A" n="4"/>est doctrinae, superbus est, nihil sciens, sed languens circa
+          <lb ed="#A" n="5"/>quaestiones &amp; pugnas verborum.
+        </p>
+        <p xml:id="tstaed-a23f08-d1e548">
+          Tu enim quia vere
+          <lb ed="#A" n="6"/><foreign xml:lang="grc">ετιρεδιδαπάλεις</foreign>, aliter doces quam tot seculorum
+          fi<lb ed="#A" n="7" break="no"/>des Catholica habet, quia non acquiescis sanis
+          ser<lb ed="#A" n="8" break="no"/>monibus Christi, id est, praeceptis Apostolicis &amp;
+          ec<lb ed="#A" n="9" break="no"/>clesiasticis iuxta voluntatem Christi, &amp; ei quae
+          se<lb ed="#A" n="10" break="no"/>cundum pietatem est doctrinae, id est, illi doctrina
+          <lb ed="#A" n="11"/>quae conformis est regulae fidei a maioribus
+          eccle<lb ed="#A" n="12" break="no"/>uarum traditae, quia spernis Ecclesiae magisterium
+          <lb ed="#A" n="13"/>quod tam amplissimis verbis Christus Redemptor
+          <lb ed="#A" n="14"/>noster instituit, &amp; commendauit, quod Apostolica
+          <lb ed="#A" n="15"/>postea literae vehementer inculcarunt, vt in hac
+          de<lb ed="#A" n="16" break="no"/>fensione nostra vberius ostensum est; propterea
+          ma<lb ed="#A" n="17" break="no"/>nifeste apparet, superbum te esse, ex superbia
+          fastu<lb ed="#A" n="18" break="no"/>que animi ac tumore, Ecclesiae magisterium
+          con<lb ed="#A" n="19" break="no"/>tempsisse, <foreign xml:lang="grc">μηοιν ἐπιστάμειον</foreign> te esse, nulla rerum vera
+          <lb ed="#A" n="20"/>scientia pollere, sed languere te, id est, inutiliter ac
+          <lb ed="#A" n="21"/>futiliter laborare, sicuti morbo diuturno
+          languen<lb ed="#A" n="22" break="no"/>tes circa ea quae sunt laboriosa frustra contendunt,
+          <lb ed="#A" n="23"/>circa quaestiones &amp; disputationes, semper
+          quaeren<lb ed="#A" n="24" break="no"/>do &amp; nunquam inueniendo, semper discendo &amp;
+          nun<lb ed="#A" n="25" break="no"/>quam ad scientiam veritatis perueniendo; ac postremo
+          <lb ed="#A" n="26"/>circa <foreign xml:lang="grc">λογεμαχίν</foreign> quandam &amp; pugnas verborum
+          ina<lb ed="#A" n="27" break="no"/>niter decertando. Vide inquam &amp; aduerte quam
+          <lb ed="#A" n="28"/>te graphice Apostolus descripsit, nec mireris si
+          quo<lb ed="#A" n="29" break="no"/>rum facta imitaris, eorum <foreign xml:lang="grc">τa πατm</foreign> indueris.
+        </p>
+        <p xml:id="tstaed-a23f08-d1e614">
+          Fieri
+          <lb ed="#A" n="30"/>non potest, vt haeresis causam quisquam tueatur,
+          <lb ed="#A" n="31"/>qui haereticorum vitijs &amp; morbis, pessimisque
+          affe<lb ed="#A" n="32" break="no"/>ctibus, non imbuitur. Habent illi magistrum
+          Sata<lb ed="#A" n="33" break="no"/>nam, sicut veri Doctores Ecclesiae, Spiritum Sanctum.
+          <lb ed="#A" n="34"/>Ab illo patre mendacij, fiunt haeretici magistri
+          men<lb ed="#A" n="35" break="no"/>daces, sicut a Spiritu veritatis Catholici Doctores
+          <pb ed="#A" n="35"/>
+          <lb ed="#A" n="1"/>edocti docent omnem veritatem. Est in illo opera
+          <lb ed="#A" n="2"/>io erroris, sicut est in Spiritu Sancto doctrina veri
+          <lb ed="#A" n="3"/>tatis. Inde factum est, vt sectarijs modernis te ad
+          <lb ed="#A" n="4"/>iungens VVhitakere, &amp; patriae tuae foedissimum
+          <lb ed="#A" n="5"/>schisma arcte complectens, minister Satanae effectus
+          <lb ed="#A" n="6"/>in hac tua disputatione appareas Doctor indoctus
+          <lb ed="#A" n="7"/>professor perfidus, &amp; magister mendax, adeoque pla
+          <lb ed="#A" n="8"/>ne impudentissimus.
+        </p>
+        <p xml:id="tstaed-a23f08-d1e649">
+          Non potest religio mendax
+          <lb ed="#A" n="9"/>falsa, diabolica, absque mendacijs, paralogismis
+          <lb ed="#A" n="10"/>alijsque Diaboli artibus propugnari. Quod absur
+          <lb ed="#A" n="11"/>dum est, non nisi absurde defendi potest. Mala
+          cau<lb ed="#A" n="12" break="no"/>sa bonis argumentis niti nequit. Omne verum vero
+          <lb ed="#A" n="13"/>consonat: &amp; vno absurdo dato multa sequuntur.
+          <lb ed="#A" n="14"/>Sed quando ad causam pessimam, ingenium acce
+          <lb ed="#A" n="15"/>dit stupidum, earum rerum quas tractat
+          ignoran<lb ed="#A" n="16" break="no"/>tia, fallendi ac mentiendi libido, contentionis stu
+          <lb ed="#A" n="17"/>dium, &amp; gloriolae cupido; huiusmodi scriptore ac
+          <lb ed="#A" n="18"/>tractatore nihil foedius, nihil absurdius, nihil infoe
+          <lb ed="#A" n="19"/>licius esse, necesse est. Talem te tua disputatio exhi
+          <lb ed="#A" n="20"/>buit, &amp; nostra defensio commonstrauit. Hinc
+          tu<lb ed="#A" n="21" break="no"/>tot &amp; tam foeda emblemata in vnica quaestione:
+          <lb ed="#A" n="22"/>quae quot &amp; quanta futura sint, si tota reliqua di
+          <lb ed="#A" n="23"/>sputatio tua simili diligentia excuteretur, iam
+          tut<lb ed="#A" n="24" break="no"/>ipse, vt opinor, reformidas; certe quilibet Lecto
+          <lb ed="#A" n="25"/>facile conijciet.
+        </p>
+        <p xml:id="tstaed-a23f08-d1e689">
+          Vide igitur VVhitakere, vt
+          dein<lb ed="#A" n="26" break="no"/>teps si non ipsius sacrae veritatis, at saltem nominis
+          <lb ed="#A" n="27"/>&amp; existimationis tuae rationem habeas: Si
+          ecclesia<lb ed="#A" n="28" break="no"/>ficae authoritatis a Christo Redemptore summe
+          <lb ed="#A" n="29"/>inloco constitutae, hostis perduellis perpetuo esse
+          <lb ed="#A" n="30"/>vels, at vide ne perpetuo pro absurdissimo
+          scripto<lb ed="#A" n="31" break="no"/>re, po Doctore indocto, professore perfido, magi
+          <lb ed="#A" n="32"/>stro mendaci haberi velis. Si plane stat sententia
+          sa<lb ed="#A" n="33" break="no"/>lubeninam religioni Christianae conseruandae &amp;
+          <lb ed="#A" n="34"/>maxime necessariam authoritatem vsque &amp; vsque
+          <lb ed="#A" n="35"/>impugnare, &amp; haereticum pertinacem obdurato
+          <pb ed="#A" n="36"/>
+          <lb ed="#A" n="1"/>corde perperim agere, maioribus tamen si potes
+          in<lb ed="#A" n="2" break="no"/>genij &amp; eruditionis praesidijs, maiori fide, pudore
+          <lb ed="#A" n="3"/>modestia ad pessimam tuam causam accede. Sed
+          <lb ed="#A" n="4"/>mihi crede vt istud praestes, simulque susceptan
+          <lb ed="#A" n="5"/>tuam tuearis fieri nequit. Atro carbone dealbar
+          <lb ed="#A" n="6"/>paries non potest: Ad regulam obliquam recta linea
+          <lb ed="#A" n="7"/>nunquam ducitur: nec ex quolibet ligno fit Mercu
+          <lb ed="#A" n="8"/>rius. Id ergo vnum superest, vt tuae te turpitudinis
+          <lb ed="#A" n="9"/>quam causa turpissima necessariam tibi fecit, pu
+          <lb ed="#A" n="10"/>deat ac pigeat, &amp; captiuando intellectu in obsequij
+          <lb ed="#A" n="11"/>Christi, Ecclesiae magis filius quam hostis esse
+          ma<lb ed="#A" n="12" break="no"/>lis. Durum est tibi contra stimulum calcitrare,
+          con<lb ed="#A" n="13" break="no"/>tra veritatem, contra Christum, contra columnam
+          <lb ed="#A" n="14"/>&amp; firmamentum veritatis, quae est Ecclesia Dei viui,
+          <lb ed="#A" n="15"/>corpus &amp; plenitudo Christi, contra quam nec ipsa
+          <lb ed="#A" n="16"/>portae inferi praeualebunt. Vale &amp; resipisce
+          <lb ed="#A" n="17"/>VVhitakere tuum resonat loca candida nomen
+        </p>
+        <p xml:id="tstaed-a23f08-d1e752">
+          <lb ed="#A" n="18"/><milestone ed="#A" unit="p" rend="indent"/> Vno te atrauit haeresis atra libro.
+          <lb ed="#A" n="19"/>Ibis ad atratos socios, tenebrosaque regna,
+        </p>
+        <p xml:id="tstaed-a23f08-d1e760">
+          <lb ed="#A" n="20"/><milestone ed="#A" unit="p" rend="indent"/> Xicitius tenebras fugeris haereticas
+          <lb ed="#A" n="21"/>Vt fugias (si vera placent) haec lecta monebunt,
+        </p>
+        <p xml:id="tstaed-a23f08-d1e768">
+          <lb ed="#A" n="22"/><milestone ed="#A" unit="p" rend="indent"/> Nam lucem Ecclesiae te docet iste liber
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

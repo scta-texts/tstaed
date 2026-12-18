@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 1, Caput 6</title>
+        <author ref="#per-aufuoz">Thomas Stapleton</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 1, Caput 6</title>
+          <date when="2026-12-18">Dec 18, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="A" n="cod-mi9u8x">Antwerp, 1592</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-18" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#A" n="115"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="tstaed-a2dew0"><!-- l1c6 -->
+        <head xml:id="tstaed-a2dew0-Hd1e99">Caput 6</head>
+        <head xml:id="tstaed-a2dew0-Hd1e101" type="question-title">An Ecclesia fungatur officio simplicis praeconis</head>
+        <p xml:id="tstaed-a2dew0-d1e104">
+          <lb ed="#A" n="14"/>AN ECCLESIA
+          <lb ed="#A" n="15"/>FVNGATVR OFFICIO
+          <lb ed="#A" n="16"/>simplicis Praeconis.
+          <lb ed="#A" n="17"/>CAP. VI.
+        </p>
+        <div xml:id="tstaed-a2dew0-Dd1e115">
+          <head xml:id="tstaed-a2dew0-Hd1e117">Sectio 1</head>
+          <div xml:id="tstaed-a2dew0-Dd1e119">
+            <head xml:id="tstaed-a2dew0-Hd1e121">Whitakerus</head>
+            <p xml:id="tstaed-a2dew0-d1e123">
+              <lb ed="#A" n="18"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e128">
+              <lb ed="#A" n="19"/><milestone ed="#A" unit="p" rend="indent"/> TERTIVM Ecclesiae officium est, scripturas
+              <lb ed="#A" n="20"/>diuulgare, proponere, praedicare, promulgare,
+              <lb ed="#A" n="21"/>qua in re fungitur officio praeconis, qui debet alta
+              <lb ed="#A" n="22"/>voce decreta atque edicta regis pronunciare; nihil
+              <lb ed="#A" n="23"/>praetermittere, nihil mutare, nihil de suo addere.
+              <lb ed="#A" n="24"/>Chrysostomus in 1. homil. epist. ad Titum, hanc
+              si<lb ed="#A" n="25" break="no"/>militudinem persequitur. <foreign xml:lang="grc">ἄσπεe</foreign> (inquit) <foreign xml:lang="grc">ὁ κηρυξ πάντων
+              <lb ed="#A" n="26"/>παρόνα ἐν τῷ θιάτρα τηρύττι, ὅντα καὶ ἡμεῖς</foreign>. Vbi
+              <lb ed="#A" n="27"/>ostendit hanc praeconis virtutem esse, vt omnia quae
+              <lb ed="#A" n="28"/>accepit afferat, &amp; nihil de suo addat, nihil detrahat.
+              <lb ed="#A" n="29"/>lam vero magistratuum edictis populus credit &amp;
+              <lb ed="#A" n="30"/>obtemperat propter se, non propter praeconis vocem.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2dew0-Dd1e165">
+            <head xml:id="tstaed-a2dew0-Hd1e167">Stapletonus</head>
+            <p xml:id="tstaed-a2dew0-d1e169">
+              <pb ed="#A" n="116"/>
+              <lb ed="#A" n="1"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e176">
+              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> Si in alijs Ecclesiae praeclaris officijs
+              describen<lb ed="#A" n="3" break="no"/>dis praeuaricatorem egisti, &amp; cuius munera,
+              potesta<lb ed="#A" n="4" break="no"/>tem, praerogatiuas explicare &amp; tradere te profiteris,
+              <lb ed="#A" n="5"/>eandem potestate &amp; praerogatiua omni hactenus
+              <lb ed="#A" n="6"/>spoliasti; tum vero in hoc tertio membro quam
+              <lb ed="#A" n="7"/>maxime id fecisti, &amp; in infimum plane ordinem
+              <lb ed="#A" n="8"/>potestatem Ecclesiasticam, quam Christus
+              maxi<lb ed="#A" n="9" break="no"/>mam in terris esse voluit, redegisti. Praeconis officium
+              <lb ed="#A" n="10"/>(ais) exercet Ecclesia, &amp; hoc ita explicas ex
+              Chrysosto<lb ed="#A" n="11" break="no"/>mo, vt eius sit, omnia quae accepit, afferre, nihil de suo
+              adde<lb ed="#A" n="12" break="no"/>re, nihil detrahere. Sed quamobrem tu mi
+              VVhi<lb ed="#A" n="13" break="no"/>takere, sic omnia quae de Chrysostomo accepisti,
+              <lb ed="#A" n="14"/>non etiam protulisti, sed multa detrahendo,
+              senten<lb ed="#A" n="15" break="no"/>tiam eius totam peruertisti? Dices te Praeconem
+              <lb ed="#A" n="16"/>eius non esse; ideoque ad hanc fidem non astringi.
+              <lb ed="#A" n="17"/>At quum Praeconis hoc officium, quod ex eo
+              descri<lb ed="#A" n="18" break="no"/>bis, fidelem eorum quae aliunde accipiuntur
+              rela<lb ed="#A" n="19" break="no"/>tionem doceat, certe monere te hoc ipsum debuit,
+              <lb ed="#A" n="20"/>vt tu quoque bona fide, quae aliunde te accipere
+              <lb ed="#A" n="21"/>profiteris, in illa tua cathedra magistrali (vbi
+              praeco<lb ed="#A" n="22" break="no"/>nem veritatis agere videri vis) sic afferres, vt nihil
+              <lb ed="#A" n="23"/>de tuo adderes, nihil ex eo detraheres.
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e227">
+              Nunc autem
+              <lb ed="#A" n="24"/>tu rem totam pessima fide tractasti, &amp; praeconis
+              of<lb ed="#A" n="25" break="no"/>ficium laudans, praeuaricatoris partes agis.
+              Profere<lb ed="#A" n="26" break="no"/>mus ergo totam Chrysostomi sententiam, vt
+              prae<lb ed="#A" n="27" break="no"/>conis hoc officium, quod ille Ecclesiae tribuit,
+              qua<lb ed="#A" n="28" break="no"/>le demum sit, perspicue intelligamus. Tractat illa
+              <lb ed="#A" n="29"/>Apostoli verba ad Titum. Mamfestauit (Deus)
+              tempo<lb ed="#A" n="30" break="no"/>ribus suis verbum suum in praedicatione, quae credita est mihi
+              <lb ed="#A" n="31"/>secundum imperium Saluatoris nostri Dei. Insignis locus
+              <lb ed="#A" n="32"/>est, qui praeclarum Ecclesiae officium doceat, quem
+              <lb ed="#A" n="33"/>&amp; Chrysostomus sensum literae inhaerentem (more
+              <lb ed="#A" n="34"/>suo) secutus praeclare exponit. Singula enim
+              Apo<lb ed="#A" n="35" break="no"/>stoli verba expendit, &amp; quam vim vnumquodque
+              <pb ed="#A" n="117"/>
+              <lb ed="#A" n="1"/>habeat, diserte edisserit.
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e260">
+              Primum quod Apostolus
+              <lb ed="#A" n="2"/>dicit. In praedicatione, sic explicat. <foreign xml:lang="grc">τούτισι φανιρῶς, μετα
+              <lb ed="#A" n="3"/>τυείσς. τοῦτο γὰρ ἰστὶ ἐν τῷ κερυγματι</foreign>. hoc est, aperte
+              <lb ed="#A" n="4"/>tcum magna loquendi libertate. Hoc vtique est
+              <lb ed="#A" n="5"/>in praedicatione. Moxque ad hoc probandum
+              ver<lb ed="#A" n="6" break="no"/>ba d te prolata sequuntur. <foreign xml:lang="grc">οσπερ γαρ κήρνξ παντόν
+              τα<lb ed="#A" n="7" break="no"/>ίνταν ἐν τῇ τράξῳ κυρύττεη, οὕτας καὶ ἡμεῖς κηρύττομεν</foreign>, &amp;c.
+              <lb ed="#A" n="8"/>ixut enim praeco praesentibus omnibus in theatro praedicat,
+              <lb ed="#A" n="9"/>ta &amp; nos, inquit, publice praedicamus, ea ratione, vt nihil
+              <lb ed="#A" n="10"/>ulidamus, sed ea tantum quae audiuimus praedicemus. Ea
+              <lb ed="#A" n="11"/>quippe virtus praeconis est, veraciter quae sibi credita sunt,
+              <lb ed="#A" n="12"/>omnia prosequi, non aliquid addere, aut immutare, aut
+              au<lb ed="#A" n="13" break="no"/>ferre.
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e296">
+              Atque haec sunt omnia, quae tu VVhitakere
+              <lb ed="#A" n="14"/>ex Chrysostomo proferenda putasti, vt ex
+              senten<lb ed="#A" n="15" break="no"/>tia eius mutila ac manca, doctrinam tuis audito
+              <lb ed="#A" n="16"/>ibus mutilam ac mancam dares, &amp; per hoc fal
+              <lb ed="#A" n="17"/>sam &amp; adulterinam doceres. Sequuntur quippe
+              <lb ed="#A" n="18"/>in Chrysostomo, quae praedicatori Ecclesiastico
+              <lb ed="#A" n="19"/>authoritatem longe maiorem &amp; excelsiorem
+              tri<lb ed="#A" n="20" break="no"/>buunt, quam tu cuiusuis magistratus vulgari
+              prae<lb ed="#A" n="21" break="no"/>coni (sic enim de praecone e magistratu misso
+              con<lb ed="#A" n="22" break="no"/>cludis) de more tribui ostendis. Sic enim infert.
+              <lb ed="#A" n="23"/>Siigitur praedicare oportet, magna id fiducia atque
+              constan<lb ed="#A" n="24" break="no"/>ua faciendum est. Alioqui nulla erit praedicationis virtus,
+              <lb ed="#A" n="25"/>Ieinco &amp; Christus non ait, dicite in auribus, sed praedicate
+              <lb ed="#A" n="26"/>seen tecta. Nempe &amp; ex dicendi modo, &amp; ex loco
+              praedica<lb ed="#A" n="27" break="no"/>tionem apertam atque illustrem oportere esse commendat.
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e329">
+              <lb ed="#A" n="28"/><milestone ed="#A" unit="p" rend="indent"/> Comparatio igitur praeconis a
+              Chrysostom<lb ed="#A" n="29" break="no"/>prolata non eo tendebat, vt simplicis praeconi
+              <lb ed="#A" n="30"/>officium Ecclesiam habere doceret, quo prope
+              <lb ed="#A" n="31"/>neret tantum &amp; promulgaret sibi commissa nihi
+              <lb ed="#A" n="32"/>addendo vel detrahendo, quemadmodum tu ex
+              <lb ed="#A" n="33"/>eo colligis; sed primum non de tota potestate
+              Ec<lb ed="#A" n="34" break="no"/>clesiae disputat, aut eius officia inquirit, sicuti tu
+              <lb ed="#A" n="35"/>hoc loco, deinde illam potestatem non attingit,
+              <pb ed="#A" n="118"/>
+              <lb ed="#A" n="1"/>quae hic ex instituto quaeritur, circa scripturarum
+              <lb ed="#A" n="2"/>approbationem; sed de praedicationis distincto
+              of<lb ed="#A" n="3" break="no"/>ficio, quo verbum Dei e superiori loco docetur,
+              <lb ed="#A" n="4"/>tum Apostolus, tum Chrysostomus loquitur.
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e361">
+              <lb ed="#A" n="5"/>Tertio ideo praeconis similitudinem
+              Chrysosto<lb ed="#A" n="6" break="no"/>mus inducit, vt formam quasi praedicandi
+              exter<lb ed="#A" n="7" break="no"/>nam aliquo modo similem ostenderet. Tum quia
+              <lb ed="#A" n="8"/>publice id fit, quasique in theatro multorum
+              au<lb ed="#A" n="9" break="no"/>dientium; tum quia omnia sibi commissa ad
+              di<lb ed="#A" n="10" break="no"/>cendum fideliter enunciat, vt praeco solet. Sed
+              <lb ed="#A" n="11"/>addit magna cum fiducia atque constantia faciendum id
+              <lb ed="#A" n="12"/>esse, sine qua nulla esset praedicationis virtus. Sic Apostol
+              <lb ed="#A" n="13"/>cum fiducia loquebantur verbum Dei, nec minis, nec
+              <lb ed="#A" n="14"/>blanditijs a veritate dicenda territi. Hoc praeconi
+              <lb ed="#A" n="15"/>vulgari non semper incumbit, vt cum suae vitae
+              pe<lb ed="#A" n="16" break="no"/>riculo edictum promulget.
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e390">
+              Sed quod adhuc in
+              <lb ed="#A" n="17"/>Chrys. sequitur, latius discrimen aperit. Illa enim
+              <lb ed="#A" n="18"/>Apostoli verba tractans, Quae credita est mihi
+              secun<lb ed="#A" n="19" break="no"/>dum imperium, &amp;c. ait: <foreign xml:lang="grc">καὶ τῇ ἐπισιύθοη, καὶ τῷ κατʼ
+              ἐπιτα<lb ed="#A" n="20" break="no"/>γὴν, τὸ ἀξόπιστὸν διήκνύσιν, ὅσι μηένα ἄναξιον παθεῖν, μηοῖ
+              <lb ed="#A" n="21"/>ἀκίζιωῦ; μηδὶ δυχιράνειν</foreign>. Ex eo quod Apostolus ait, quae
+              <lb ed="#A" n="22"/>mihi credita est, &amp; ex eo quod addidit, secundum imperium
+              <lb ed="#A" n="23"/>praedicationem dignam esse, cui fides adhibeatur, ostendit, vt
+              <lb ed="#A" n="24"/>nemo iam debeat vel indigne ferte, vel negligenter
+              admitte<lb ed="#A" n="25" break="no"/>re, vel ad verba praedicationis obtorpere. Haec
+              Chrysosto<lb ed="#A" n="26" break="no"/>mus.
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e417">
+              Docet praedicationem Ecclesiasticam non
+              sim<lb ed="#A" n="27" break="no"/>plicem praeconis vocem esse, propter quam (vt tu
+              di<lb ed="#A" n="28" break="no"/>cis) populus non credit nec obtemperat magistratuum
+              edi<lb ed="#A" n="29" break="no"/>ctis, sed esse functionem a Deo commissam &amp; cum
+              <lb ed="#A" n="30"/>mperio huiusmodi, vt sit ex se fide digna, vt nemo
+              <lb ed="#A" n="31"/>debeat docentis Ecclesiae vocem aut indignanter
+              <lb ed="#A" n="32"/>accipere, si forte loquatur nostris placitis
+              contra<lb ed="#A" n="33" break="no"/>ria; aut negligenter admittere, quasi indifferens &amp;
+              <lb ed="#A" n="34"/><foreign xml:lang="grc">ἀριάφορεν</foreign> esset ei obedire, vel non obedire; aut
+              deni<lb ed="#A" n="35" break="no"/>que ea audita obtorpere, &amp; remisse ac tepide
+              <pb ed="#A" n="119"/>
+              <lb ed="#A" n="1"/>Tlem Ecclesiae authoritatem iuxta expressam
+              A<lb ed="#A" n="2" break="no"/>postoli doctrinam hoc loco Chrysostomus docet,
+              <lb ed="#A" n="3"/>nonqualem tu ex verbis eius mutilate prolatis,
+              ig<lb ed="#A" n="4" break="no"/>naro lectori obtrudere voluisti.
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e452">
+              Hanc Ecclesiae
+              au<lb ed="#A" n="5" break="no"/>moritatem <foreign xml:lang="grc">ἀξωπιστον</foreign> fide digam, alio in loco sic
+              <lb ed="#A" n="6"/>asserit S. Chrysostomus, vt dicat. <foreign xml:lang="grc">Οὑx ιδας τὶ ἐσὶν
+              <lb ed="#A" n="7"/>igης; ἀἱʼ ἄγγελος πυρίον ἐςτιμὴ γὰρ τὰ αυτοῦ λίγει: ει κάτα
+              <lb ed="#A" n="8"/>ξρενεῖς ἀύτου, οὔκ ἀντου καταφρόνεις, ἀλλὰ τοῦ χειροτονήσαντα
+              <lb ed="#A" n="9"/>πτὸν θιύ</foreign>. An ignoras quid sit sacerdos? Angelus vtique
+              <lb ed="#A" n="10"/>Domini est. Non ex seipso loquitur. Si despicis, non illum
+              de<lb ed="#A" n="11" break="no"/>spicis, sed Deum qui illum ordinauit. Haec ille, multo
+              am<lb ed="#A" n="12" break="no"/>plius Ecclesiae rribuens, quam simplicis praeconis
+              <lb ed="#A" n="13"/>vocem; quod adhuc eodem loco pluribus verbis
+              <lb ed="#A" n="14"/>idem clarissimus Scripturarum interpres ex
+              scri<lb ed="#A" n="15" break="no"/>pturis docet. Praeco sane quidam Ecclesiae
+              praeposi<lb ed="#A" n="16" break="no"/>tas est, &amp; ad praedicandum missus, sed talis praeco,
+              <lb ed="#A" n="17"/>vt illi obaudire necesse sit. Vnde exclamat post
+              <lb ed="#A" n="18"/>Prophetam Apostolus. Domine quis credidit auditui
+              <lb ed="#A" n="19"/>msto.
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e494">
+              <lb ed="#A" n="20"/><milestone ed="#A" unit="p" rend="indent"/> An tu putas VVhitakere Ecclesiae Christianae
+              <lb ed="#A" n="21"/>praedicatores minori cum fide, authoritate,
+              obe<lb ed="#A" n="22" break="no"/>dientia audiendos esse, quam veteris Synagoga
+              <lb ed="#A" n="23"/>Prophetae audiri debebant? An non magis illustris
+              <lb ed="#A" n="24"/>&amp; conspicua est praedicatorum in Euangelica &amp;
+              <lb ed="#A" n="25"/>Apostolica doctrina missio, quam Prophetarum in
+              <lb ed="#A" n="26"/>Synagoga vocatio? An non Apostolus toto cap. 3.
+              <lb ed="#A" n="27"/>posterioris ad Corinthios hoc ipsum accurate
+              do<lb ed="#A" n="28" break="no"/>cet? At quae alia fuit veteris populi ruina perditio.
+              <lb ed="#A" n="29"/>vastatio, quam quod prophetas ipsos a Deo missos
+              <lb ed="#A" n="30"/>non audierunt? . Cuius rei tota scriptura vetus est
+              <lb ed="#A" n="31"/>plena, vt in rebellione contra Moysen,
+              inobedien<lb ed="#A" n="32" break="no"/>tia conta Samuelem, contempta voce tot
+              prophe<lb ed="#A" n="33" break="no"/>tarum, Esaiae, Ieremiae, Ezechielis, &amp; aliorum.
+              Ea<lb ed="#A" n="34" break="no"/>dem vastitas haereticos manet, qui Ecclesiam non
+              <pb ed="#A" n="120"/>
+              <lb ed="#A" n="1"/>audiunt, sed vulgaris tabellionis aut praeconis loco
+              <lb ed="#A" n="2"/>eam habent.
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e537">
+              <lb ed="#A" n="3"/><milestone ed="#A" unit="p" rend="indent"/> Ioannes Baptista per modum praeconis,
+              praedica<lb ed="#A" n="4" break="no"/>bat poenitentiam in remissionem peccatorum,
+              prae<lb ed="#A" n="5" break="no"/>parans viam Domino: &amp; erat vox clamantis in deserto,
+              <lb ed="#A" n="6"/>sed maxima multitudine, quae ad eum videndum
+              <lb ed="#A" n="7"/>exierat audiente. Parate vias Domini. Rectas facite
+              semi<lb ed="#A" n="8" break="no"/>tas eins.
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e554">
+              Denique hoc officium quum exerceret,
+              <lb ed="#A" n="9"/>Christum ipsum digito demonstrauit, dicens: Ecce
+              <lb ed="#A" n="10"/>ignis Dei, &amp;c. Sed quid de hoc praecone iudicas
+              <lb ed="#A" n="11"/>VVhitakere? An vt de tuo praecone dicis, non
+              pro<lb ed="#A" n="12" break="no"/>pter illum aut eius vocem Christo homines
+              credi<lb ed="#A" n="13" break="no"/>disse?
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e567">
+              Ais enim magistratuum edictis populum credere,
+              <lb ed="#A" n="14"/>propter se, non propter praeconis vocem. At si idem de
+              Io<lb ed="#A" n="15" break="no"/>annem dixeris, quod te dicere necesse est, qui de
+              Ec<lb ed="#A" n="16" break="no"/>clesiae voce hoc dicis, quum Ioannes non alterius
+              <lb ed="#A" n="17"/>generis praeco fuerit, quam est omnis praedicator
+              <lb ed="#A" n="18"/>Ecclesiasticus, cuius ex Chrysostomo officium
+              de<lb ed="#A" n="19" break="no"/>scripsisti; mendacij te conuincet S. Scriptura. Fuit
+              <lb ed="#A" n="20"/>enim homo missus a Deo, cui nomen erat Ioannes. Non erat
+              <lb ed="#A" n="21"/>ille lux, sed vt testimonium perhiberet de lumine, vt omnes
+              <lb ed="#A" n="22"/>crederent per illum. Sic plane Ecclesia missa est a Deo
+              <lb ed="#A" n="23"/>in mundum, non quia ipsa est lux, sed vt
+              testimo<lb ed="#A" n="24" break="no"/>nium perhibeat de lumine, hoc est, de veritate: vt
+              <lb ed="#A" n="25"/>omnes credant per Ecclesiam. Vult quippe Deus
+              <lb ed="#A" n="26"/>non immediate, non per Angelos, non per
+              prophe<lb ed="#A" n="27" break="no"/>tas extraordinarie missos, non per summum sacet.
+              <lb ed="#A" n="28"/>dorem Aaronicum, aut per oraculum tabernaculi, vel
+              <lb ed="#A" n="29"/>per applicationem ephod, vel per doctrinam &amp; veritatem
+              <lb ed="#A" n="30"/>quae erat in rationali iudicij super pectus summi
+              sa<lb ed="#A" n="31" break="no"/>cerdotis, vt olim veteri populo; nec per filium suum
+              <lb ed="#A" n="32"/>vnigenitum, vt ipsis Apostolis, primisque Ecclesiae
+              <lb ed="#A" n="33"/>suae magistris; sed per ipsos iam Ecclesiae magistros,
+              <lb ed="#A" n="34"/>pastores, doctores, omnem nobis veritatem loqui; nec
+              lo<lb ed="#A" n="35" break="no"/>qui tantum, sed attestari; sic denique attestari, vt non
+              <pb ed="#A" n="121"/>
+              <lb ed="#A" n="1"/>secum Ecclesiae testimonio nos credere debeamus,
+              <lb ed="#A" n="2"/>qua Christi testimonio crediderunt Apostoli, vt
+              su<lb ed="#A" n="3" break="no"/>pd explicatum est. Talis praeco est Ecclesiae, vt merito
+              <lb ed="#A" n="4"/>doctissimus Tho vvaldensis noster contra tuum
+              <lb ed="#A" n="5"/><foreign xml:lang="grc">νταρον</foreign> vviclephum scripserit. Testimonium Ecclesia
+              <lb ed="#A" n="6"/>Cabolicae est obiectum fidei Christianae, &amp; legistatio
+              Scri<lb ed="#A" n="7" break="no"/>nrae Canonicae. Plane sicut Moyses quum duas
+              ta<lb ed="#A" n="8" break="no"/>bulas legis a deo scriptas populo promulgaret, prae
+              <lb ed="#A" n="9"/>conis vicem agebat, &amp; legissator tamen vocatur &amp;
+              <lb ed="#A" n="10"/>est, eo quod legissatoris est non solum leges ferre,
+              <lb ed="#A" n="11"/>sed etiam a Senatu vel principe latas edicere &amp;
+              pro<lb ed="#A" n="12" break="no"/>mulgare; sic Ecclesiae praeconium circa scripturam
+              <lb ed="#A" n="13"/>Canonicam, eiusdem est quoad nos legissatio, quia
+              <lb ed="#A" n="14"/>est Regulae diuinae applicatio nobis facta: sine qua
+              <lb ed="#A" n="15"/>applicatione vt nullius Regulae sic nec
+              scriptura<lb ed="#A" n="16" break="no"/>rum quoad nos vllus vsus quatenus talium, aut vlla
+              <lb ed="#A" n="17"/>tertitudo esset.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2dew0-Dd1e660">
+          <head xml:id="tstaed-a2dew0-Hd1e662">Sectio 2</head>
+          <div xml:id="tstaed-a2dew0-Dd1e664">
+            <head xml:id="tstaed-a2dew0-Hd1e666">Whitakerus</head>
+            <p xml:id="tstaed-a2dew0-d1e668">
+              <lb ed="#A" n="18"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e673">
+              <lb ed="#A" n="19"/><milestone ed="#A" unit="p" rend="indent"/> Quartum Ecclesiae officium est scripturas expo
+              <lb ed="#A" n="20"/>nere ac interpretari. Qua in re fungitur officio
+              in<lb ed="#A" n="21" break="no"/>terpretis. Nihil autem debet de suo comminisci, sed
+              <lb ed="#A" n="22"/>scripturas ex scripturis explicare.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2dew0-Dd1e686">
+            <head xml:id="tstaed-a2dew0-Hd1e688">Stapletonus</head>
+            <p xml:id="tstaed-a2dew0-d1e690">
+              <lb ed="#A" n="23"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e695">
+              <lb ed="#A" n="24"/><milestone ed="#A" unit="p" rend="indent"/> Quartum hoc Ecclesiae officium, quod hic
+              as<lb ed="#A" n="25" break="no"/>ignas, aut ad rem praesentem non pertinet, in qua
+              <lb ed="#A" n="26"/>de scripturarum per Ecclesiam approbatione
+              tan<lb ed="#A" n="27" break="no"/>tum &amp; commendatione queritur, aut certe ex vna
+              <lb ed="#A" n="28"/>quaestione duas te absurde fecisse docet: de
+              Autho<lb ed="#A" n="29" break="no"/>ritate scripturae vnam, de interpretatione scripturae
+              <lb ed="#A" n="30"/>alteram. Sed certe duae sunt &amp; diuersae multum hae
+              <lb ed="#A" n="31"/>quaestiones. quum in vna quaeratur vnde nobis
+              con<lb ed="#A" n="32" break="no"/>stat has esse sacras &amp; diuinas, atque Canonicas
+              <lb ed="#A" n="33"/>scripturas, in altera quaeratur, per quos vel
+              quomo<lb ed="#A" n="34" break="no"/>do harum scripturarum certa &amp; legitima
+              interpre<lb ed="#A" n="35" break="no"/>tatio fiat. Quare quartum istud officium, vt a re
+              <pb ed="#A" n="122"/>
+              <lb ed="#A" n="1"/>proposita alienum est, ita ad nunerum tantum
+              au<lb ed="#A" n="2" break="no"/>gendum, prolatum est, vt tanto aliquid amplius
+              <lb ed="#A" n="3"/>Ecclesiae tribuisse videare. De re ipsa, quatenusque
+              <lb ed="#A" n="4"/>&amp; quomodo legitima scripturarum interpres
+              Ec<lb ed="#A" n="5" break="no"/>clesia sit in decimo huius operis quod impugnas
+              <lb ed="#A" n="6"/>libro plenissime, a me disputatum est: nec tu eorum
+              <lb ed="#A" n="7"/>quicquam attingere consultum putasti.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2dew0-Dd1e745">
+          <head xml:id="tstaed-a2dew0-Hd1e747">Sectio 3</head>
+          <div xml:id="tstaed-a2dew0-Dd1e749">
+            <head xml:id="tstaed-a2dew0-Hd1e751">Whitakerus</head>
+            <p xml:id="tstaed-a2dew0-d1e753">
+              <lb ed="#A" n="8"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e758">
+              <lb ed="#A" n="9"/><milestone ed="#A" unit="p" rend="indent"/> Haec sane magna sunt imprimis &amp; ampla
+              Ec<lb ed="#A" n="10" break="no"/>clesiae munera, quae nos illi libenter concedimus.
+              <lb ed="#A" n="11"/>Ex quibus tamen minime sequitur, nos propter
+              <lb ed="#A" n="12"/>Ecclesiae tantum authoritatem scripturis assentiri,
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e770">
+              <lb ed="#A" n="13"/>quod Papistae volunt &amp; defendunt. Atque ex his,
+              <lb ed="#A" n="14"/>quae sint Ecclesiae erga scripturam officia, iuxta &amp;
+              <lb ed="#A" n="15"/>nostram? &amp; Papistatum opinionem satis constat.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2dew0-Dd1e780">
+            <head xml:id="tstaed-a2dew0-Hd1e782">Stapletonus</head>
+            <p xml:id="tstaed-a2dew0-d1e784">
+              <lb ed="#A" n="16"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e789">
+              <lb ed="#A" n="17"/><milestone ed="#A" unit="p" rend="indent"/> Quae tu Ecclesiae munera tribuisti, quam parum
+              <lb ed="#A" n="18"/>sunt ampla, quam vere angusta, parua, &amp; tenuia,
+              <lb ed="#A" n="19"/>satis a nobis contra te explicatum est. Quod vero
+              <lb ed="#A" n="20"/>hic addis nostram sententiam hanc esse, hoc nos
+              <lb ed="#A" n="21"/>velle &amp; defendere, nos propter Ecclesiae tantum
+              authori<lb ed="#A" n="22" break="no"/>tatem Scripturis assentiri, luculentum tuum est &amp;
+              per<lb ed="#A" n="23" break="no"/>frictae frontis haeretico dignum mendacium, sicu
+              <lb ed="#A" n="24"/>ti etiam in superioribus ostensum a me iam est.
+              Ne<lb ed="#A" n="25" break="no"/>que minus luculentum mendacium est, ex his quae a
+              <lb ed="#A" n="26"/>te dicta sunt satis constare qua sit nostra de Ecclesiae erga
+              <lb ed="#A" n="27"/>Scripturam officijs sententia. Hoc enim VVhitakere
+              <lb ed="#A" n="28"/>si fideliter explicare &amp; fortiter refutare voluisses,
+              <lb ed="#A" n="29"/>omnia illa quae de Ecclesiae potestate in huius
+              ope<lb ed="#A" n="30" break="no"/>ris quod impugnas lib. octauo disseruimus, dissi
+              <lb ed="#A" n="31"/>mulare non debuisses. Ex illo enim libro constat,
+              <lb ed="#A" n="32"/>qualem nos &amp; quantam &amp; quo sensu ac modo
+              Ec<lb ed="#A" n="33" break="no"/>clesiae potestatem docemus circa &amp; erga ea omnia
+              <lb ed="#A" n="34"/>quae nos docet, vel quae affirmat &amp; tradit, &amp;
+              conse<lb ed="#A" n="35" break="no"/>quenter circa &amp; erga scripturas, quod vnum est
+              fi<pb ed="#A" n="123"/><lb ed="#A" n="1" break="no"/>dei nostrae obiectum sicut caetera quae creduntur.
+              <lb ed="#A" n="2"/>Quamuis enim lib. 9. illam thesim ad hanc
+              hypo<lb ed="#A" n="3" break="no"/>thesim de scripturarum approbatione deduxi, &amp; de
+              <lb ed="#A" n="4"/>hoc particulari potestatis ecclesiasticae obiecto in
+              <lb ed="#A" n="5"/>hoc libro disputaui, tamen quia omnis haec dispu
+              <lb ed="#A" n="6"/>ntio particularis ab illa generali dependebat, &amp;
+              to<lb ed="#A" n="7" break="no"/>lus eius sensus tota vera intelligentia a priori illa
+              <lb ed="#A" n="8"/>disputatione petenda fuit, propterea nec tibi nec
+              <lb ed="#A" n="9"/>lectori quae sit nostra de hac particulari quaestione
+              <lb ed="#A" n="10"/>sententia satis constare potuit, nisi priorem illam
+              <lb ed="#A" n="11"/>generalem prius examinasses, &amp; compendium sal
+              <lb ed="#A" n="12"/>tem eius proposuisses, vt ea generali disputatione
+              <lb ed="#A" n="13"/>vel concessa vel refutata, sic demum nostram
+              sen<lb ed="#A" n="14" break="no"/>tentiam in hac quaestione particulari recte te
+              tenu<lb ed="#A" n="15" break="no"/>isse, lectorique recte explicuisse, concludere posses.
+              <lb ed="#A" n="16"/>Nunc ea re tota perinde ac si nunquam scripta
+              fuis<lb ed="#A" n="17" break="no"/>set penitus neglecta &amp; dissimulata, concludis
+              im<lb ed="#A" n="18" break="no"/>pudenter, ponens mendacium spem tuam; ex his qua
+              <lb ed="#A" n="19"/>iut ECclesiae erga Scripturam officia, iuxta Papistarum
+              opi<lb ed="#A" n="20" break="no"/>rimem satis constat.
+            </p>
+            <p xml:id="tstaed-a2dew0-d1e878">
+              Nunc enim adeo ex his quae dixisti
+              <lb ed="#A" n="21"/>hoc non constat, vt nihil minus quam nostram
+              sen<lb ed="#A" n="22" break="no"/>tentiam aperueris, eamque nobis tribueris, a qua
+              <lb ed="#A" n="23"/>nos maxime abhorremus, &amp; quam longa
+              disputa<lb ed="#A" n="24" break="no"/>tione dicto lib. 8. ipsimet refutauimus: hanc inquam
+              <lb ed="#A" n="25"/>sententiam quam hic disertis verbis ponis. Nos pro
+              <lb ed="#A" n="26"/>per Ecclesiae tantum authoritatem Scripturis assentiri
+              <lb ed="#A" n="27"/>Haec est tua professor eximie in totius quaestionis
+              <lb ed="#A" n="28"/>controuersae statu exponendo, (totius tuae
+              disputa<lb ed="#A" n="29" break="no"/>tionis fundamento) vel crassa &amp; in puero
+              castigan<lb ed="#A" n="30" break="no"/>da ignorantia, vel exporrecta &amp; in doctore
+              detestan<lb ed="#A" n="31" break="no"/>da godentia.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

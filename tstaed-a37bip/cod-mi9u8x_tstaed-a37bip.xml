@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 3, Caput 10</title>
+        <author ref="#per-aufuoz">Thomas Stapleton</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 3, Caput 10</title>
+          <date when="2026-12-18">Dec 18, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="A" n="cod-mi9u8x">Antwerp, 1592</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-18" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#A" n="640"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="tstaed-a37bip"><!-- l3c10 -->
+        <head xml:id="tstaed-a37bip-Hd1e99">Caput 10</head>
+        <head xml:id="tstaed-a37bip-Hd1e101" type="question-title">Responsio ad decimum argumentum</head>
+        <p xml:id="tstaed-a37bip-d1e104">
+          <lb ed="#A" n="22"/>RESPONSIO AD
+          <lb ed="#A" n="23"/>ARGVMENTVM DECIMVM.
+          <lb ed="#A" n="24"/>CAPVT. X.
+        </p>
+        <div xml:id="tstaed-a37bip-Dd1e113">
+          <head xml:id="tstaed-a37bip-Hd1e115">Sectio 1</head>
+          <div xml:id="tstaed-a37bip-Dd1e117">
+            <head xml:id="tstaed-a37bip-Hd1e119">Whitakerus</head>
+            <p xml:id="tstaed-a37bip-d1e121">
+              <lb ed="#A" n="25"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a37bip-d1e126">
+              <lb ed="#A" n="26"/><milestone ed="#A" unit="p" rend="indent"/> DECIMVM nostrum argumentum ex
+              eo<lb ed="#A" n="27" break="no"/>dem capite sumitur. ver. 9. vbi haec verba
+              ha<lb ed="#A" n="28" break="no"/>bentur. Si accipimus testimonium hominum, testimonium
+              <lb ed="#A" n="29"/>Dei maius est. Vnde; intelligimus diuino testimonio
+              <pb ed="#A" n="641"/>
+              <lb ed="#A" n="1"/>nullum aliud majus aut certius esse posse. At
+              Ec<lb ed="#A" n="2" break="no"/>clesiae iudicium? est humanum. Nam si diuinum
+              <lb ed="#A" n="3"/>Ecclesiae iudicium esse volunt, * tum hoc de
+              Spiri<lb ed="#A" n="4" break="no"/>tus S. testimonio intelligant necesse est, atque idem
+              <lb ed="#A" n="5"/>affirmabunt quod nos.
+            </p>
+          </div>
+          <div xml:id="tstaed-a37bip-Dd1e152">
+            <head xml:id="tstaed-a37bip-Hd1e154">Stapletonus</head>
+            <p xml:id="tstaed-a37bip-d1e156">
+              <lb ed="#A" n="6"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a37bip-d1e161">
+              <lb ed="#A" n="7"/><milestone ed="#A" unit="p" rend="indent"/> Ecclesiae iudicium non esse mere humanum,
+              <lb ed="#A" n="8"/>sed suo modo diuinum quia Deus per Ecclesiam;
+              <lb ed="#A" n="9"/>loquitur, &amp; propter authoritatem eorum quae
+              lo<lb ed="#A" n="10" break="no"/>quitur; &amp; quia Deus Ecclesiam suo spiritu semp
+              <lb ed="#A" n="11"/>docet vt loquatur, propter infallibilem veritatem!
+              <lb ed="#A" n="12"/>eorum quae loquitur, in octauo libro huius operis
+              <lb ed="#A" n="13"/>longa &amp; accurata disputatione probauimus. Quum
+              <lb ed="#A" n="14"/>autem infers, si Ecclesiae indicium diuinum esse
+              <lb ed="#A" n="15"/>volumus, tum hoc de Spiritus S. testimonio
+              intelli<lb ed="#A" n="16" break="no"/>gamus necesse est, quid velis dicere vix teipsum
+              in<lb ed="#A" n="17" break="no"/>telligere arbitror. Ecclesiae iudicium est diuinum,
+              <lb ed="#A" n="18"/>non quia eius iudicium est internum illud
+              Spiri<lb ed="#A" n="19" break="no"/>tus S. testimonium, a quo toto genere distinguitur,
+              <lb ed="#A" n="20"/>quum hoc sit internum illud externum: tametsi
+              con<lb ed="#A" n="21" break="no"/>iunctum illi hoc semper esse ex parte Dei supra ex
+              <lb ed="#A" n="22"/>diuinis scripturis copiose ostendimus. Sed est sane
+              <lb ed="#A" n="23"/>diuinum, quia peros Ecclesiae vt organum proprium
+              <lb ed="#A" n="24"/>ac principale in ratione docendi ea quae sunt fidei,
+              <lb ed="#A" n="25"/>Spiritus S. loquitur vt iam dictum est. Item quia
+              <lb ed="#A" n="26"/>authoritatem testificandi a Deo Ecclesia accepit.
+              <lb ed="#A" n="27"/>Hoc duplici nomine vt diuinum est, sic a Spiritu S.
+              <lb ed="#A" n="28"/>est. Non tamen est ipsum Spiritus sancti
+              testimo<lb ed="#A" n="29" break="no"/>nium vox Ecclesiae, quatenus intus corda
+              mouen<lb ed="#A" n="30" break="no"/>tur. Hoc autem totum quum dicimus, non nos
+              <lb ed="#A" n="31"/>idem affirmamus quod tu: sed tu idem affirmas,
+              <lb ed="#A" n="32"/>quod nos Catholici antequam tu tuaque secta
+              na<lb ed="#A" n="33" break="no"/>sceretur, multis seculis affirmauimus; &amp; quod ego
+              <lb ed="#A" n="34"/>antequam tu ad scribendum animum applicares,
+              <pb ed="#A" n="642"/>
+              <lb ed="#A" n="1"/>iam ab aliquot annis non affirmaui modo sed &amp;
+              <lb ed="#A" n="2"/>accurate docui.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a37bip-Dd1e234">
+          <head xml:id="tstaed-a37bip-Hd1e236">Sectio 2</head>
+          <div xml:id="tstaed-a37bip-Dd1e238">
+            <head xml:id="tstaed-a37bip-Hd1e240">Whitakerus</head>
+            <p xml:id="tstaed-a37bip-d1e242">
+              <lb ed="#A" n="3"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a37bip-d1e247">
+              <lb ed="#A" n="4"/><milestone ed="#A" unit="p" rend="indent"/> Thomas Aquinas per testimonium hominum
+              <lb ed="#A" n="5"/>hoc in loco intelligit testimonium Prophetarum.
+              <lb ed="#A" n="6"/>At Ecclesiae testimonium certius esse non potest
+              te<lb ed="#A" n="7" break="no"/>stimonio Prophetarum. Si ergo Prophetarum testi
+              <lb ed="#A" n="8"/>monio sit aliquod majus, vt Thomas voluit, tua
+              <lb ed="#A" n="9"/>sequetur Ecclesiae testimonium non esse maximuii,
+              <lb ed="#A" n="10"/>quo nobis fidei doctrinaeque veritas persuadetur.
+            </p>
+          </div>
+          <div xml:id="tstaed-a37bip-Dd1e267">
+            <head xml:id="tstaed-a37bip-Hd1e269">Stapletonus</head>
+            <p xml:id="tstaed-a37bip-d1e271">
+              <lb ed="#A" n="11"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a37bip-d1e276">
+              <lb ed="#A" n="12"/><milestone ed="#A" unit="p" rend="indent"/> Thomas Aquinas duplicem sensum illis
+              ver<lb ed="#A" n="13" break="no"/>bis adfert. Primum vt per testimonium hominum,
+              <lb ed="#A" n="14"/>humanum prorsus testimonium intelligat, vt haec
+              <lb ed="#A" n="15"/>sit D. Ioannis sententia. Si hominum testimonium
+              <lb ed="#A" n="16"/>inter homines tantae authoritatis est, vt illud
+              acci<lb ed="#A" n="17" break="no"/>piatur quasi sufficiens veritatis argumentum,
+              mul<lb ed="#A" n="18" break="no"/>to magis testimonium Dei in rebus diuinis
+              sum<lb ed="#A" n="19" break="no"/>mam authoritatem habebit. Et hic sensus literalis
+              <lb ed="#A" n="20"/>ac genuinus videtur. Postea sensum a te prolatum
+              <lb ed="#A" n="21"/>proponit, glossam sequutus. Sed illo admisso nihil
+              <lb ed="#A" n="22"/>absurdi sequitur. Testimonio enim hominum id
+              <lb ed="#A" n="23"/>est Prophetarum, olim &amp; etiam Ecclesiae nunc,
+              testi<lb ed="#A" n="24" break="no"/>monium Dei majus est, id est simpliciter nobilius,
+              <lb ed="#A" n="25"/>&amp; efficacius; quia testimonium illud internum est,
+              <lb ed="#A" n="26"/>&amp; intus persuadet; testimonium Prophetarum &amp;
+              <lb ed="#A" n="27"/>Ecclesiae externum est &amp; inductiuum tantum, non
+              <lb ed="#A" n="28"/>quod intus in animo agat per se &amp; sua vi, nisi
+              diui<lb ed="#A" n="29" break="no"/>no spiritu cooperante. De quo interno testimonio
+              <lb ed="#A" n="30"/>D. Ioa nnes eodem in loco statim subiunxit. Qui
+              <lb ed="#A" n="31"/>niam hoc est testimonium Dei quod maius est, quoniam
+              te<lb ed="#A" n="32" break="no"/>stificatus est de filio suo. Et ne quis quaerat quomodo
+              <lb ed="#A" n="33"/>testificatus est, an per vocem de coelo delapsam
+              <lb ed="#A" n="34"/>quum Christus in terris esset, asf per opera &amp; signa
+              <lb ed="#A" n="35"/>talia quae nemo alius fecit, semetipsum explicat
+              di<pb ed="#A" n="643"/><lb ed="#A" n="1" break="no"/>cens. Qui credit in filum Dei, habet testimonium Dei in se.
+              <lb ed="#A" n="2"/>Hoc videlicet internum testimonium Dei in
+              cor<lb ed="#A" n="3" break="no"/>de, est testimonium, quo Pater testificatur de filio
+              <lb ed="#A" n="4"/>suo in illis qui credunt in filium Dei; iuxta illud
+              al<lb ed="#A" n="5" break="no"/>terius Ioannis dictum. Qui accepit testimonium eius, id
+              <lb ed="#A" n="6"/>est qui Christo testificanti veritatem credidit, signauit
+              <lb ed="#A" n="7"/>quia Deus verax est, id est, signaculum diuini spiritus
+              <lb ed="#A" n="8"/>in corde habet, quod Deus est eorum quae dicit te
+              <lb ed="#A" n="9"/>stis verax.
+            </p>
+            <p xml:id="tstaed-a37bip-d1e352">
+              <lb ed="#A" n="10"/><milestone ed="#A" unit="p" rend="indent"/> Rursum hoc testimonium Dei in corde, est
+              te<lb ed="#A" n="11" break="no"/>stimonium Dei quod majus est omni hominum
+              te<lb ed="#A" n="12" break="no"/>stimonio; quia homines, etiam si homines Dei sint
+              <lb ed="#A" n="13"/>&amp; organa spiritus vt Prophetae fuerunt, &amp;
+              Ecclesia<lb ed="#A" n="14" break="no"/>rum nunc Pastores sunt, tamen non nisi externum
+              <lb ed="#A" n="15"/>testimonium adferunt, quod intus in corde non
+              <lb ed="#A" n="16"/>operatur, nisi testimonium Dei, id est diuini
+              spiri<lb ed="#A" n="17" break="no"/>tus intus cor tangentis accedat. Nec tamen ex his
+              <lb ed="#A" n="18"/>sequitur quod tu concludis, Ecclesia testimonium non
+              <lb ed="#A" n="19"/>esse reaximum quo nobis fidei doctrinaeque veritas
+              persua<lb ed="#A" n="20" break="no"/>detur. Est enim nihilominus in suo genere maxi
+              <lb ed="#A" n="21"/>mum, id est, in genere externi testimonij. Quid enim
+              <lb ed="#A" n="22"/>mi Whitakere? An oblitus es quod supra scripsisti.
+              <lb ed="#A" n="23"/>Respondeo Deum non per se sed per alios loquutum esse, hoc
+              <lb ed="#A" n="24"/>tamen scripturae authoritatem non minuit. Deus enim Pro
+              <lb ed="#A" n="25"/>phetis inspirauit quae loquerentur, atque illorum linguis, ore,
+              <lb ed="#A" n="26"/>manibus vsus est. Est ergo scriptura etiam immediata, vox
+              <lb ed="#A" n="27"/>Dei. Haec tu ibi. Sicuti ergo Prophetarum voces
+              <lb ed="#A" n="28"/>per quos Deus loquutus est, &amp; ipsa scriptura
+              Pro<lb ed="#A" n="29" break="no"/>phetica testimonium est in genere causae externae
+              <lb ed="#A" n="30"/>diuinum, sic &amp; Ecclesiae per quam Deus loquitur
+              <lb ed="#A" n="31"/>testimonium in eodem genere diuinum est &amp;
+              ma<lb ed="#A" n="32" break="no"/>ximum, etsi in alio genere Dei testimonium
+              ma<lb ed="#A" n="33" break="no"/>ius sit.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

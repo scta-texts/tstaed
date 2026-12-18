@@ -1,0 +1,412 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 3, Caput 2</title>
+        <author ref="#per-aufuoz">Thomas Stapleton</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 3, Caput 2</title>
+          <date when="2026-12-18">Dec 18, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="A" n="cod-mi9u8x">Antwerp, 1592</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-18" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#A" n="572"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="tstaed-a2xkbz"><!-- l3c2 -->
+        <head xml:id="tstaed-a2xkbz-Hd1e99">Caput 2</head>
+        <head xml:id="tstaed-a2xkbz-Hd1e101" type="question-title">Responsio ad secundum argumentum</head>
+        <p xml:id="tstaed-a2xkbz-d1e104">
+          <lb ed="#A" n="25"/>RESPONSIO AD
+          <lb ed="#A" n="26"/>SECVNDVM
+          ARGV<lb ed="#A" n="27" break="no"/>MENTVM.
+          <lb ed="#A" n="28"/>CAPVT. II.
+        </p>
+        <div xml:id="tstaed-a2xkbz-Dd1e115">
+          <head xml:id="tstaed-a2xkbz-Hd1e117">Sectio 1</head>
+          <div xml:id="tstaed-a2xkbz-Dd1e119">
+            <head xml:id="tstaed-a2xkbz-Hd1e121">Whitakerus</head>
+            <p xml:id="tstaed-a2xkbz-d1e123">
+              <lb ed="#A" n="29"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2xkbz-d1e128">
+              <lb ed="#A" n="30"/><milestone ed="#A" unit="p" rend="indent"/> SECVNDVM vero nostrum Argumentum est
+              hu<lb ed="#A" n="31" break="no"/>iusmodi. Illa est vera ac propria causa
+              authen<lb ed="#A" n="32" break="no"/>ticae illius authoritatis quam scriptura apud nos
+              <pb ed="#A" n="573"/>
+              <lb ed="#A" n="1"/>obtinet, quae hoc effectum perpetuo ac necessario
+              <lb ed="#A" n="2"/>producit; hoc est, quae semper efficit, vt scriptura
+              <lb ed="#A" n="3"/>authenticam apud nos authoritatem habeat. At
+              <lb ed="#A" n="4"/>huius rei causa necessaria ac perpetua est solum
+              <lb ed="#A" n="5"/>Spiritus S. testimonium non publicum Ecclesiae
+              <lb ed="#A" n="6"/>iudicium. Ergo Spiritus S. testimonium non
+              pu<lb ed="#A" n="7" break="no"/>blicum Ecclesiae iudicium est vera ac propria causa
+              <lb ed="#A" n="8"/>authenticae illius, quam scriptura apud nos habet,
+              <lb ed="#A" n="9"/>authoritatis. * De maiore nulla dubitatio esse po
+              <lb ed="#A" n="10"/>rest. Minor vero facilet confirmatur. Si enim
+              Eccle<lb ed="#A" n="11" break="no"/>siae iudicium perpentu o faceret, vt Canonica quoad
+              <lb ed="#A" n="12"/>nos esset scripturae authoritas tum omnes qui hoc
+              <lb ed="#A" n="13"/>ex Ecclesia audirent continuo crederent; &amp; quem
+              <lb ed="#A" n="14"/>Ecclesia Canonem constituerit; eum omnes ad
+              <lb ed="#A" n="15"/>quos hoc Ecclesiae indicium perueniret, statim
+              re<lb ed="#A" n="16" break="no"/>ciperent. At Ecclesia iam dudum scripturae
+              Cano<lb ed="#A" n="17" break="no"/>nem consignauit, &amp; tamen iudaei, Turcae,
+              Sarace<lb ed="#A" n="18" break="no"/>ni, &amp; multi etiam Christiani animo non
+              assentiun<lb ed="#A" n="19" break="no"/>tur. Constat ergo Ecclesiae iudicium non esse
+              cer<lb ed="#A" n="20" break="no"/>tum, necessarium, solidum ac perpetuum, illius
+              <lb ed="#A" n="21"/>quam scriptura habet authoritatis argumentum.
+              <lb ed="#A" n="22"/>At Spiritus S. semper hoc effectum producit. Eius
+              <lb ed="#A" n="23"/>ergo testimonium est vera ac propria causa
+              autho<lb ed="#A" n="24" break="no"/>ritatis scripturae quoad nos.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2xkbz-Dd1e193">
+            <head xml:id="tstaed-a2xkbz-Hd1e195">Stapletonus</head>
+            <p xml:id="tstaed-a2xkbz-d1e197">
+              <lb ed="#A" n="25"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2xkbz-d1e202">
+              <lb ed="#A" n="26"/><milestone ed="#A" unit="p" rend="indent"/> Ad impietatis iterum extremae barathrum, &amp;
+              <lb ed="#A" n="27"/>variae absurditatis praecipitium, praeter ridiculam
+              <lb ed="#A" n="28"/>stoliditatem, haec te tud argumentatio perducit.
+              <lb ed="#A" n="29"/>Vide enim rursum in vno aut altero exemplo quae
+              <lb ed="#A" n="30"/>sit eius absurditas, &amp; quanta ex ea impietas
+              conse<lb ed="#A" n="31" break="no"/>quatur. Vtamur in Christi praedicatione, atque
+              eti<lb ed="#A" n="32" break="no"/>am in propitiatione pro peccatis totius mundi
+              ea<lb ed="#A" n="33" break="no"/>dem argumentationis tuae forma. Videbis idem
+              <lb ed="#A" n="34"/>contra vtramque illam concludi, quod contra
+              Ec<lb ed="#A" n="35" break="no"/>clesiae authoritatem in scriptura Canonica
+              consi<pb ed="#A" n="574"/><lb ed="#A" n="1" break="no"/>gnanda concludere voluisti? Sic igitur de
+              Chri<lb ed="#A" n="2" break="no"/>sti primum in terris praedicatione tecum
+              argu<lb ed="#A" n="3" break="no"/>mentor. Illa fuit vera ac propria causa
+              au<lb ed="#A" n="4" break="no"/>thenticae illius authoritatis quam doctrina
+              Euan<lb ed="#A" n="5" break="no"/>gelica apud Iudaeos, Christo praedicante
+              obtinu<lb ed="#A" n="6" break="no"/>it, quae hoc effectum perpetuo ac necessario tunc
+              <lb ed="#A" n="7"/>produxit: hoc est quae semper tunc effecit, vt
+              do<lb ed="#A" n="8" break="no"/>ctrina. Euangelica authenticam praedicante
+              <lb ed="#A" n="9"/>Christo authoritatem haberet:
+            </p>
+            <p xml:id="tstaed-a2xkbz-d1e248">
+              At huius rei causa
+              <lb ed="#A" n="10"/>necessaria ac perpetua tunc erat solum Spiritus
+              <lb ed="#A" n="11"/>sancti testimonium, non externa Christi
+              praedi<lb ed="#A" n="12" break="no"/>catio. Ergo Spiritus sancti testimonium non
+              ex<lb ed="#A" n="13" break="no"/>terna Christi praedicatio fuit vera ac propria causa
+              <lb ed="#A" n="14"/>authenticae illius quam Euangelica doctrina apud
+              <lb ed="#A" n="15"/>Iudaeos runc habebat authoritatis.. De maiore
+              <lb ed="#A" n="16"/>nulla dubitatio esse potest. Minor vero fac ile
+              con<lb ed="#A" n="17" break="no"/>firmatur. Si enim Christi praedicatio perpetuo
+              <lb ed="#A" n="18"/>tunc fecisset vt authentica ac fide digna esset apud
+              <lb ed="#A" n="19"/>Iudaeos doctrina Euangelica, tum omnes Iudaei
+              <lb ed="#A" n="20"/>qui illum er ore Christi audierunt, contiquo
+              <lb ed="#A" n="21"/>crederent; &amp; quam Christus doctrinam
+              praedi<lb ed="#A" n="22" break="no"/>cauerit, eam omnes ad quos Christi praedicatio
+              <lb ed="#A" n="23"/>peruenisset, statim reciperent.
+            </p>
+            <p xml:id="tstaed-a2xkbz-d1e281">
+              At Christus per
+              <lb ed="#A" n="24"/>triennium aut circiter Euangeliu praedicauit
+              cir<lb ed="#A" n="25" break="no"/>cumeundo per vicos &amp; castella, &amp; erat quotidie
+              <lb ed="#A" n="26"/>docens in templo &amp; in Synagogis Iudaeorum; &amp;
+              <lb ed="#A" n="27"/>tamen tam innumeri Iudaei, illi non
+              assentieban<lb ed="#A" n="28" break="no"/>tur. Constat ergo Christi praedicationem non
+              fu<lb ed="#A" n="29" break="no"/>isse tunc certum, necessarium, solidum, ac
+              perpe<lb ed="#A" n="30" break="no"/>tuum illius quam Euangelica doctrina tunc
+              habu<lb ed="#A" n="31" break="no"/>it, authoritatis argumentum. Haec est tua
+              argumen<lb ed="#A" n="32" break="no"/>tatio VVhitakere ad verbum in forma, sola
+              immuta<lb ed="#A" n="33" break="no"/>ta materia. Quid ergo? Etiam hoc audebis dicere,
+              <lb ed="#A" n="34"/>aut hoc aures Christianae ferre poterunt, Christi
+              prae<lb ed="#A" n="35" break="no"/>dicationem quum in terris esset, non fuisse certum
+              <pb ed="#A" n="575"/>
+              <lb ed="#A" n="1"/>solidum; necessarium, &amp; perpetuum illius quam
+              <lb ed="#A" n="2"/>praedicabat doctrinae authoritatis argumentum? An
+              <lb ed="#A" n="3"/>etiam hoc negabis, firmissimum &amp; certissimum esse
+              <lb ed="#A" n="4"/>argumentum? Christus ita praedicauit Iudaeis; eigo
+              <lb ed="#A" n="5"/>Iudaei Christo praedicante sic debebant credere. An
+              <lb ed="#A" n="6"/>nescis Christum idcirco in mundum venisse &amp; in hoc
+              <lb ed="#A" n="7"/>natum fuisse vt testimonium perhiberet veritati? Huic
+              er<lb ed="#A" n="8" break="no"/>go testimonio tanquam summae authoritatis
+              argu<lb ed="#A" n="9" break="no"/>mento, nonne ab omnibus qui eum audierunt
+              ne<lb ed="#A" n="10" break="no"/>cessario credendum fuit? Et tamen adeo multi ci
+              <lb ed="#A" n="11"/>non crediderunt, vt de hac Iudaeorum
+              incredulita<lb ed="#A" n="12" break="no"/>te, grauissime Christus dixerit. Si non venissem&amp;
+              locu<lb ed="#A" n="13" break="no"/>tus fuissem eis, peccatum uon haberent. Nunc auiem
+              excusa<lb ed="#A" n="14" break="no"/>ticnem non habent de peccato suo. Vides ergo te impie
+              <lb ed="#A" n="15"/>&amp; perfidia Iudaica contra Christi praedicationem
+              <lb ed="#A" n="16"/>illud conclusisse quod contra Ecclesiae indicium
+              <lb ed="#A" n="17"/>haeretica petulan: ia concludere te posse
+              existi<lb ed="#A" n="18" break="no"/>masti.
+            </p>
+            <p xml:id="tstaed-a2xkbz-d1e352">
+              <lb ed="#A" n="19"/><milestone ed="#A" unit="p" rend="indent"/> Aliud nunc exemplum accipe. Sic igitur de
+              <lb ed="#A" n="20"/>propiriatione per Christum facta tecum argumen,
+              <lb ed="#A" n="21"/>tor. Illam est vera ac propria propitiatio pro peccatis totius
+              <lb ed="#A" n="22"/>mundi, quae hoc effectum perpetuo ac necessario
+              <lb ed="#A" n="23"/>producit, hoc est, quae semper efficit vt totius
+              mun<lb ed="#A" n="24" break="no"/>di peccata propitientur, id est, remittantur &amp;c. A1
+              <lb ed="#A" n="25"/>huius rei causa necessaria ac perpetua est sola
+              Spiri<lb ed="#A" n="26" break="no"/>tus sancti gratia quae fidem generat qua homines
+              <lb ed="#A" n="27"/>saluantur ac Deo reconciliantur, non illa per
+              Chri<lb ed="#A" n="28" break="no"/>stum in cruce facta propiriatio ergo haec Spiritus
+              <lb ed="#A" n="29"/>sancti gratia vel fides cuiusque propria non
+              propi<lb ed="#A" n="30" break="no"/>tiatio per Christum facta est vera ac propria causa
+              <lb ed="#A" n="31"/>salutis in vnoquoque &amp; propitiationis pro peccatis
+              <lb ed="#A" n="32"/>cujusque. De maiore nulla dubitatio esse potest.
+              <lb ed="#A" n="33"/>Minor facile confirmatur.
+            </p>
+            <p xml:id="tstaed-a2xkbz-d1e388">
+              Si enim propitiatio per
+              <lb ed="#A" n="34"/>Christum facta perpetuo faceret vt homines
+              saluarem<lb ed="#A" n="35" break="no"/>tur aut hominum peccata remittentur, tum omnes
+              <pb ed="#A" n="576"/>
+              <lb ed="#A" n="1"/>prorsus hanc salutem &amp; temissionem peccatorum
+              <lb ed="#A" n="2"/>consequerentur. At haec Christi propitiatio iam
+              <lb ed="#A" n="3"/>dudum facta est, &amp; tamen Iudaei, Turcae &amp; Saraceni,
+              <lb ed="#A" n="4"/>&amp; multi etiam Christiani eius fructum non sunt
+              <lb ed="#A" n="5"/>assecuti. Constat ergo Christum non fuisse veram
+              <lb ed="#A" n="6"/>ac propriam propitiationem pro peccatis totius
+              mun<lb ed="#A" n="7" break="no"/>di, An non iterum vides disputator impie, ad
+              quan<lb ed="#A" n="8" break="no"/>tum impietatis praecipitium, argumentatio tua te
+              <lb ed="#A" n="9"/>trahit? An etiam negabis Christum esse veram ac
+              <lb ed="#A" n="10"/>propriam propitiationem pro peccatis totius
+              mu<lb ed="#A" n="11" break="no"/>di, nec Ioannem vere ac proprie istud scripsisse, eo
+              <lb ed="#A" n="12"/>quod hoc effectum perpetuo ac necessario non
+              pro<lb ed="#A" n="13" break="no"/>ducat; nec semper efficiat, vt totus mundus
+              sal<lb ed="#A" n="14" break="no"/>netur?
+            </p>
+            <p xml:id="tstaed-a2xkbz-d1e427">
+              <lb ed="#A" n="15"/><milestone ed="#A" unit="p" rend="indent"/> Argumenti tui impietatem maximam vidisti.
+              <lb ed="#A" n="16"/>Vide nunc summam eius stoliditatem. Dicis, De
+              ma<lb ed="#A" n="17" break="no"/>iore nulla dubitatio esse potest. Sic sane, apud eum qui
+              <lb ed="#A" n="18"/>nihil videt, ideoque nihil dubitare potest. Atqui
+              <lb ed="#A" n="19"/>haec tua maior propositio est prorsus falsissima.
+              Fal<lb ed="#A" n="20" break="no"/>sum inquam est &amp; errore plenum, illam esse veram
+              <lb ed="#A" n="21"/>ac propriam alicuius rei causam quae suum effectum
+              <lb ed="#A" n="22"/>perpetuo ac necessario producit, quando agitur de
+              <lb ed="#A" n="23"/>causis partialibus vel quarum effectus sunt liberi non
+              <lb ed="#A" n="24"/>natur: les. Tota quidem &amp; naturalis causa suum
+              ef<lb ed="#A" n="25" break="no"/>fectum necessario &amp; perpetuo producit. Agens enim
+              <lb ed="#A" n="26"/>naturale positis omnibus ad agendum requisitis
+              <lb ed="#A" n="27"/>necessario producit effectum.
+            </p>
+            <p xml:id="tstaed-a2xkbz-d1e459">
+              Alioqui &amp; causa
+              na<lb ed="#A" n="28" break="no"/>turalis quum maxime vera ac propria causa sit,
+              im<lb ed="#A" n="29" break="no"/>pediri tamen potest ne effectum suum perpetuo &amp;
+              <lb ed="#A" n="30"/>necessario consequatur. An non sol vera &amp; propria
+              <lb ed="#A" n="31"/>causa lucis est? Clausis tamen fenestris domum sol
+              <lb ed="#A" n="32"/>non illuminat? An non ignis vera &amp; propria causa
+              <lb ed="#A" n="33"/>caloris est? Interiecto tamen obstaculo ignis etiam
+              <lb ed="#A" n="34"/>propinquus non calefaciet. Pluuia, aeris temperies,
+              <lb ed="#A" n="35"/>calor solus, verae &amp; propriae causae sunt omnium
+              <pb ed="#A" n="577"/>
+              <lb ed="#A" n="1"/>quae in terra na scuntur. Illis tamen positis plaeraque
+              <lb ed="#A" n="2"/>non nascuntur nisi terra excolatur. Ipsa quoque
+              agri<lb ed="#A" n="3" break="no"/>cultura vera ac propria causa est messis. Sed an illa
+              <lb ed="#A" n="4"/>perpetuo &amp; necessario effectum suum producit?
+              <lb ed="#A" n="5"/>Vulgaribus istis &amp; notissimis exemplis tua
+              tardi<lb ed="#A" n="6" break="no"/>tas, professor egregie, docenda est. Sic enim
+              aduer<lb ed="#A" n="7" break="no"/>tere debuisti, Ecclesiae iudicium siue in scriptura
+              <lb ed="#A" n="8"/>Canonica siue in allo quocunque fidei dogmate
+              <lb ed="#A" n="9"/>commendando &amp; promulgando veram quidem
+              <lb ed="#A" n="10"/>ac propriam causam esse quod illa sic
+              commenda<lb ed="#A" n="11" break="no"/>ta &amp; promulgata credantur, sicuti Christi
+              praedica<lb ed="#A" n="12" break="no"/>tio vera ac propria causa erat, quod tam multi eius
+              <lb ed="#A" n="13"/>doctrinam amplecterentur, &amp; Christus per suam
+              <lb ed="#A" n="14"/>beatissimam mortem vera ac propria propitiatio
+              <lb ed="#A" n="15"/>fuit pro peccatis totius mundi, sed quia haec omnia
+              <lb ed="#A" n="16"/>partiales tantum causae sunt, vt praeter Ecclesiae
+              ex<lb ed="#A" n="17" break="no"/>ternum iudicium opus adhuc sit interno Spiritus
+              <lb ed="#A" n="18"/>sancti testimonio; sicuti &amp; praeter Christi
+              praedi<lb ed="#A" n="19" break="no"/>cationem externam eodem opus fuit, &amp; praeter Christi
+              <lb ed="#A" n="20"/>in cruce meritum interna Spiritus sancti gratia, &amp;
+              <lb ed="#A" n="21"/>propria cuiusque fide opus est, qua Christi
+              propi<lb ed="#A" n="22" break="no"/>tiatio sufficiens per debitam applicationem fiat
+              ef<lb ed="#A" n="23" break="no"/>ficax; idcirco &amp; eam obcausam effectum suum istae
+              <lb ed="#A" n="24"/>causae tametsi nobilissimae perpetuo non
+              consequun<lb ed="#A" n="25" break="no"/>tur.
+            </p>
+            <p xml:id="tstaed-a2xkbz-d1e535">
+              Rursum quia effectus huiusmodi causarum
+              <lb ed="#A" n="26"/>liber est non naturalis, nempe credere has esse
+              scri<lb ed="#A" n="27" break="no"/>pturas Canonicas, id attestante Ecclesia, item
+              cre<lb ed="#A" n="28" break="no"/>dere Euangelio praedicante Christo; item habere
+              <lb ed="#A" n="29"/>propitiationem pro peccatis Christo pro nobis
+              pas<lb ed="#A" n="30" break="no"/>so, (credunt enim Christo &amp; Ecclesiae qui volunt
+              <lb ed="#A" n="31"/>credere, &amp; saluantur per Christum qui saluari
+              vo<lb ed="#A" n="32" break="no"/>lunt, nec inuitus aut coactus quisquam vel credit
+              <lb ed="#A" n="33"/>vel saluatur) hinc rursum consequitur, quod hic
+              <lb ed="#A" n="34"/>effectus positis illis causis nec necessario nec
+              perpe<lb ed="#A" n="35" break="no"/>tuo consequitur. Agens enim voluntarium &amp;
+              libe<pb ed="#A" n="578"/><lb ed="#A" n="1" break="no"/>rum (quale est homo credens) in hoc ab agente
+              u<lb ed="#A" n="2" break="no"/>turali differt; quod istud quidem positis omnibus
+              <lb ed="#A" n="3"/>ad agendum requisitis necessario agit; illud vero
+              <lb ed="#A" n="4"/>eisde omnibus positis potest tamen non agere. Hinc
+              <lb ed="#A" n="5"/>enim sane fit vt tam Christo praedicante quam Ecclesia
+              <lb ed="#A" n="6"/>aliquid testificante, imo etiam Spiritu S. intus cor
+              <lb ed="#A" n="7"/>mouente, &amp; intus in corde testificante, homo tamen
+              <lb ed="#A" n="8"/>pro sua agendi libertate, vtrumque testimonium
+              <lb ed="#A" n="9"/>reijcere possit atque (pro dolor) nimis saepe reijciat.
+            </p>
+            <p xml:id="tstaed-a2xkbz-d1e580">
+              <lb ed="#A" n="10"/><milestone ed="#A" unit="p" rend="indent"/> Ex quibus &amp; illud quod in fine argumenti
+              tui<lb ed="#A" n="11" break="no"/>tanquam pro certa &amp; indubitata veritate assumis,
+              <lb ed="#A" n="12"/>quam falsum sit, facile perspicitur. Ais enim At
+              Spi<lb ed="#A" n="13" break="no"/>ritus S. semper hoc effectum producit. Hoc si ita est,
+              <lb ed="#A" n="14"/>D. Stephanus incredulos illos Iudaeos falso
+              repre<lb ed="#A" n="15" break="no"/>hendit, &amp; turpi ac faeda calumnia aspersit, quum
+              <lb ed="#A" n="16"/>diceret.
+            </p>
+            <p xml:id="tstaed-a2xkbz-d1e600">
+              Vos Spiritui sancto semper restitistis, sicut Patres
+              <lb ed="#A" n="17"/>vestri &amp; vos. Aut mentitur Stephanus, aut Spiritus
+              <lb ed="#A" n="18"/>S. hunc suum effectum non semper prodiscit. Quid est
+              <lb ed="#A" n="19"/>enim resistere Spiritui S. nisi eius diuinis moribus
+              <lb ed="#A" n="20"/>repugnare, &amp; illo peros Christi &amp; Apostolorum &amp;
+              <lb ed="#A" n="21"/>Prophetarum Dei loquente, atque intus cos excitante,
+              <lb ed="#A" n="22"/>vt credatur, vt vita impia corigatur, &amp;
+              huiusmodi<lb ed="#A" n="23" break="no"/>nolle tamen credere, nolle impia vitam in melis
+              mu<lb ed="#A" n="24" break="no"/>tare? Sic enim Iudaei isti nec Christo praedicari; nec
+              <lb ed="#A" n="25"/>Apostolis iam esus resuriectionem attestantibus
+              <lb ed="#A" n="26"/>credere voluerunt. Sic Patres eorum veteribus
+              Pro<lb ed="#A" n="27" break="no"/>phetis ad vitae emendationem maximis vocibus eos
+              <lb ed="#A" n="28"/>Dei nomine a shortantibus obtemperare
+              recusa<lb ed="#A" n="29" break="no"/>runt.
+            </p>
+            <p xml:id="tstaed-a2xkbz-d1e631">
+              Quam eorum impietatem Christus
+              deplo<lb ed="#A" n="30" break="no"/>rans, in persona Dei ait. Ierusalem Ierusalem quoties
+              <lb ed="#A" n="31"/>volui congregare filios tuos &amp;c, &amp; noluisti?, Matth.
+              <lb ed="#A" n="32"/>23. Haec voluntas Dei congregandi Iudaeos in sinum
+              <lb ed="#A" n="33"/>gratiae suae opus haud dubie misericordiae erat, ac
+              <lb ed="#A" n="34"/>per hoc Spiritus sancti. Sed effectum suum hoc
+              <lb ed="#A" n="35"/>opus non est consequutum, quia illi noluerunt
+              con<pb ed="#A" n="579"/><lb ed="#A" n="1" break="no"/>gregari, sed audientes vocem Dei obdurauerunt
+              <lb ed="#A" n="2"/>corda sua &amp;c. Psal. 95. Sic videlicet Spiritui S. cum
+              <lb ed="#A" n="3"/>illis externis vocibus intus cooperanti (vt in
+              praece<lb ed="#A" n="4" break="no"/>dentibus ostendimus) isti perfidi &amp; increduli Iudaei
+              <lb ed="#A" n="5"/>semper restiterunt: adeo sane vt Prophetas ad se
+              mis<lb ed="#A" n="6" break="no"/>sos occiderent: &amp; sic in his perfidis Iudaeis Spiritus
+              <lb ed="#A" n="7"/>S. suum effectum non produxit.
+            </p>
+            <p xml:id="tstaed-a2xkbz-d1e663">
+              Et quid miramur si
+              <lb ed="#A" n="8"/>Spiritus S. suum gratiae effectum in cordibus
+              incredu<lb ed="#A" n="9" break="no"/>lorum &amp; impiorum non producit, quando &amp; Christus
+              <lb ed="#A" n="10"/>ipse diserte profitetur se in patria sua propter incredu.
+              <lb ed="#A" n="11"/>litatem illorumhominum nullas virtutes miracula nulla
+              face<lb ed="#A" n="12" break="no"/>re potuisse? An non aeque Christi opera &amp; effectus
+              <lb ed="#A" n="13"/>miracula fuerunt, quam Spiritus sancti effectus est
+              <lb ed="#A" n="14"/>fides &amp; conuersio populorum? Sed sicut ille
+              effe<lb ed="#A" n="15" break="no"/>ctus Christi ab hominum incredulitate impeditus
+              <lb ed="#A" n="16"/>fuit, sic multo magis Spiritus sancti effectus qui est
+              <lb ed="#A" n="17"/>actus pietatis ad quem corda hominum adiucorio
+              <lb ed="#A" n="18"/>suae gratiae mouet &amp; excitat, ab hominum
+              impiera<lb ed="#A" n="19" break="no"/>te qui conuerti nolunt frequenter impeditur.
+            </p>
+            <p xml:id="tstaed-a2xkbz-d1e692">
+              De<lb ed="#A" n="20" break="no"/>inde si Spiritus sanctus suum semper effectum
+              con<lb ed="#A" n="21" break="no"/>sequitur, quorsum Apostolis dixit. Spiritum nolite
+              <lb ed="#A" n="22"/>extinguere, siue hoc de donis Spiritus sancti in alijs
+              <lb ed="#A" n="23"/>Apostolus loquatur; siue de motibus Spiritus san
+              <lb ed="#A" n="24"/>cti in vnoquoquee intelligendus sit.
+            </p>
+            <p xml:id="tstaed-a2xkbz-d1e705">
+              Postremo, bonitas
+              <lb ed="#A" n="25"/>illa &amp; pexignitas Dei qua ad panitentiam peccatores,
+              ad<lb ed="#A" n="26" break="no"/>ducit, illi autem secundum duritiam suam &amp; impanitens
+              <lb ed="#A" n="27"/>cor thesaurisant sibi iram &amp;cx nonne diuini spiritus
+              <lb ed="#A" n="28"/>operatio est, qua eos ad resipiscentiam mouet,
+              exci<lb ed="#A" n="29" break="no"/>tat, atque compungit, quae tamen operatio suum effectum
+              <lb ed="#A" n="30"/>non consequitur propter. dura corda peccatorum?
+              <lb ed="#A" n="31"/>aim. Verum quidem est, quod fides semper est opus
+              <lb ed="#A" n="32"/>&amp; effectum Spiritus sancti, &amp; hoc sensu effectum
+              <lb ed="#A" n="33"/>fidei Spiritus sanctus semper producit, quia absque
+              <lb ed="#A" n="34"/>Spiritus sancti interno testimonio non
+              produci<lb ed="#A" n="35" break="no"/>tur; Caeterum nec solus Spiritus sanctus hoc
+              effe<pb ed="#A" n="580"/><lb ed="#A" n="1" break="no"/>ctum semper producit, sed Ecclesiae quoque
+              testi<lb ed="#A" n="2" break="no"/>monium ad fidem ingenerandam vt medium
+              exter<lb ed="#A" n="3" break="no"/>num ordinane concurrit (vt in praecedentibus
+              o<lb ed="#A" n="4" break="no"/>stensum est) nec semper Spiritus sanctus quos ad
+              <lb ed="#A" n="5"/>credendum excitat &amp; mouet, eosdem ad
+              creden<lb ed="#A" n="6" break="no"/>dum efficaciter inducit, tametsi in ijs qui credunt
+              <lb ed="#A" n="7"/>&amp; conuertuntur, Spiritus sancti operatio efficar
+              <lb ed="#A" n="8"/>semper est.
+            </p>
+            <p xml:id="tstaed-a2xkbz-d1e750">
+              Quare nec maior tua propositio, de qua
+              <lb ed="#A" n="9"/>dixisti neminem dubitare posse, in causa praesenti
+              <lb ed="#A" n="10"/>vera est; nec subsumptum tuum quod vitimum
+              <lb ed="#A" n="11"/>posuisti veritate nititur. Minor quoque tua
+              propo<lb ed="#A" n="12" break="no"/>sitio, ad cuius confirmationem hoc subsumptum
+              <lb ed="#A" n="13"/>intulisti, falsa esse ex ijs quae in praecedentibus,
+              di<lb ed="#A" n="14" break="no"/>sputata sunt, perspicue ostensa est. Neque enim
+              so<lb ed="#A" n="15" break="no"/>lum Spiritus sancti testimonium causa necessaria
+              <lb ed="#A" n="16"/>&amp; perpetua est, cur homines has esse scripturas
+              Ca<lb ed="#A" n="17" break="no"/>nonicas credant, sed posita Derordinatione &amp;
+              hu<lb ed="#A" n="18" break="no"/>mana infirmitate, Ecclesiae quoque externum
+              testi<lb ed="#A" n="19" break="no"/>monium huius rei causa est necessaria, &amp;
+              perpe<lb ed="#A" n="20" break="no"/>tua; absque peculiari paocorum priuilegio, quos
+              <lb ed="#A" n="21"/>pro suo beneplacito vel vbi externa praedicatio
+              lo<lb ed="#A" n="22" break="no"/>cum non habet, Deus ad fidem vocat, &amp; de ijs quae
+              <lb ed="#A" n="23"/>credenda sunt solo diuini spiritus testimonio &amp;
+              vn<lb ed="#A" n="24" break="no"/>ctione interna informat, atque ad credendum
+              in<lb ed="#A" n="25" break="no"/>ducit. Qua de re in praecedentibus satis multa
+              diri<lb ed="#A" n="26" break="no"/>mus. Minoris tuae propositionis confirmatio eiusque
+              <lb ed="#A" n="27"/>subsumptum adeo infirma &amp; aliena sunt, vt eadem
+              <lb ed="#A" n="28"/>ratione Christi praedicationem quum in terris esset,
+              <lb ed="#A" n="29"/>Christique propitiationem in eruce factam; nec
+              <lb ed="#A" n="30"/>veram nec propriam fidei atque salutis causam
+              fu<lb ed="#A" n="31" break="no"/>isse concludant. Tale igitur tuum hoc secundum
+              <lb ed="#A" n="32"/>argumentum est, vt maior propositio in qua
+              maxi<lb ed="#A" n="33" break="no"/>me confidebas, eiusque subsumptum quod pro
+              in<lb ed="#A" n="34" break="no"/>dubitato ponebas, manifeste talsa
+              deprehendae<lb ed="#A" n="35" break="no"/>tur; Minor tua propositio falsa, eiusque
+              confirma<pb ed="#A" n="581"/><lb ed="#A" n="1" break="no"/>tio ac subsumprum ad manifestam impieratem
+              <lb ed="#A" n="2"/>inducere, demonstrata sint. Videamus nunc quod
+              <lb ed="#A" n="3"/>tertio loco sequitur.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

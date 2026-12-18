@@ -1,0 +1,413 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 2, Caput 2</title>
+        <author ref="#per-aufuoz">Thomas Stapleton</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 2, Caput 2</title>
+          <date when="2026-12-18">Dec 18, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="A" n="cod-mi9u8x">Antwerp, 1592</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-18" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#A" n="299"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="tstaed-a2n961"><!-- l2c2 -->
+        <head xml:id="tstaed-a2n961-Hd1e99">Caput 2</head>
+        <head xml:id="tstaed-a2n961-Hd1e101" type="question-title">An quicquid apostoli scripserint in Scripturas canonicas sit relatum</head>
+        <p xml:id="tstaed-a2n961-d1e104">
+          <lb ed="#A" n="7"/>AN QVICQVID
+          <lb ed="#A" n="8"/>APOSTOLI SCRIPSERINT
+          <lb ed="#A" n="9"/>IN SCRIPTVRAS CANONICAS SIT
+          <lb ed="#A" n="10"/>relatum.
+          <lb ed="#A" n="11"/>CAPVT. II.
+        </p>
+        <div xml:id="tstaed-a2n961-Dd1e117">
+          <head xml:id="tstaed-a2n961-Hd1e119">Sectio 1</head>
+          <div xml:id="tstaed-a2n961-Dd1e121">
+            <head xml:id="tstaed-a2n961-Hd1e123">Whitakerus</head>
+            <p xml:id="tstaed-a2n961-d1e125">
+              <lb ed="#A" n="12"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2n961-d1e130">
+              <lb ed="#A" n="13"/><milestone ed="#A" unit="p" rend="indent"/> IAM ad Apostolorum scripta quae iste non esse
+              <lb ed="#A" n="14"/>in Canonem recepta dicit, veniamus. Primo
+              <lb ed="#A" n="15"/>Epistolam ad laodicenses nominat quam a Paulo
+              <lb ed="#A" n="16"/>scriptam fuisse probat ex Coloss. 4. 10. Atqui illa
+              <lb ed="#A" n="17"/>Epistola iam (inquit) non est in Canone.
+              Respon<lb ed="#A" n="18" break="no"/>deo. Nulla huiusmodi Epistola eo in loco
+              comme<lb ed="#A" n="19" break="no"/>moratur, Apostolus enim dicit: <foreign xml:lang="grc">ἐn λαυδικίας</foreign>. non <foreign xml:lang="grc">τε
+              <lb ed="#A" n="20"/>λαεκίαν</foreign>. adeo vt haec Epistola, cuius hic mentio
+              <lb ed="#A" n="21"/>sit, non ad laodicenses sed ex laodicea scripta sit.
+              <lb ed="#A" n="22"/>Error natus est ex vulgari editione latina, quae
+              le<lb ed="#A" n="23" break="no"/>git, Epistolam laodicensium. Olim quidem Epistola
+              <lb ed="#A" n="24"/>quaedam eo nomine ferebatur, &amp; multi antiqui
+              <lb ed="#A" n="25"/>eius meminerunt, vt Epiphanius in lib. contra
+              Mar<lb ed="#A" n="26" break="no"/>cionitas: &amp; alij. Faber Stapulensis inter Paulinas
+              <lb ed="#A" n="27"/>Epistolas hanc recenset, sed eo nomine ab Erasmo
+              <lb ed="#A" n="28"/>reprehenditur. Illi aequiores sunt &amp; probabilius
+              <lb ed="#A" n="29"/>sentiunt, qui putant talem Epistolam fuisse, sed iam
+              <pb ed="#A" n="300"/>
+              <lb ed="#A" n="1"/>perijsse. Verum ne id quidem ex hoc loco colligi
+              <lb ed="#A" n="2"/>potest. Id mihi potius hoc loco significari videtur,
+              <lb ed="#A" n="3"/>laodicenses nempe ad Paulum Epistolam scripsisse,
+              <lb ed="#A" n="4"/>in qua quoniam quaedam fuerunt, quae ad
+              Colos<lb ed="#A" n="5" break="no"/>senses pertinerent, quaeque scire illorum interesset,
+              <lb ed="#A" n="6"/>Paulus eam quoque a Collosensibus vna cum hac
+              <lb ed="#A" n="7"/>sua Epistola legi voluit. Hanc esse non incredibilem
+              <lb ed="#A" n="8"/>&amp; multo veriorem opinionem iudico. Et sic quidem
+              <lb ed="#A" n="9"/>OEcumenius aperte scribit. <foreign xml:lang="grc">Oυκ ἄπε τῇς πρὸς λαοκεῖς
+              <lb ed="#A" n="10"/>ἄλλα τὴν ἐη λαοδικεῖας γραφεῖζαν, οὐ τὴ τῦ Πανλου πρὸς
+              <lb ed="#A" n="11"/>λαοδικίας, ἀλλὰ τὴν ἀπὸ λαοδίκιων πρὸς Παυλὸν, ἢν γὰρ τὶ
+              <lb ed="#A" n="12"/>πάντος ἐν ἀντῇ ὑφιλοῦς Κολοσναεῖς</foreign>. Atque haec ex
+              Chry<lb ed="#A" n="13" break="no"/>sostomo sumpsit OEcumenius. Et Catharinus
+              Pa<lb ed="#A" n="14" break="no"/>pista fatetur, non hic nominari Epistolam a se
+              scri<lb ed="#A" n="15" break="no"/>ptam ad laodicenses, sed ex eo loco scriptum: in
+              <lb ed="#A" n="16"/>comment. in hunc locum Hieronymus in
+              Catalo<lb ed="#A" n="17" break="no"/>go authorum Ecclesiasticorum, in Paulo, huius
+              <lb ed="#A" n="18"/>Epistolae mentionem facit, sed passim ait
+              reproba<lb ed="#A" n="19" break="no"/>ri. Secundum Concilium Nicenum adulterinam
+              <lb ed="#A" n="20"/>statuit, &amp; tanquam suppositiam reijcit.
+              Theophy<lb ed="#A" n="21" break="no"/>lactus putat hoc loco significari priorem epistolam
+              <lb ed="#A" n="22"/>ad Timotheum, quia illa ex laodicea scripta fuerat.
+              <lb ed="#A" n="23"/>Tertullia nus vero lib. 5. contra Marcionitas
+              Epi<lb ed="#A" n="24" break="no"/>stolam ad Ephesios.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2n961-Dd1e234">
+            <head xml:id="tstaed-a2n961-Hd1e236">Stapletonus</head>
+            <p xml:id="tstaed-a2n961-d1e238">
+              <lb ed="#A" n="25"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2n961-d1e243">
+              <lb ed="#A" n="26"/><milestone ed="#A" unit="p" rend="indent"/> Hic vt in re dubia ac difficili aliqua diligentia
+              <lb ed="#A" n="27"/>vsus es; ita tamen vt authores citaueris quos te
+              nun<lb ed="#A" n="28" break="no"/>quam inspexisse error in citando manifeste
+              coar<lb ed="#A" n="29" break="no"/>guit. Neque enim vel Epiphanius librum aut
+              li<lb ed="#A" n="30" break="no"/>bros contra Marcionitas scripsit, sed in magno suo
+              <lb ed="#A" n="31"/><foreign xml:lang="grc">ταναρία</foreign> contra omnes haereses in tres tantum
+              li<lb ed="#A" n="32" break="no"/>bros distincto, quorum quisque variarum haeresum
+              <lb ed="#A" n="33"/>refutationem continet, lib. 1.tom. 3. haeresi 42.
+              con<lb ed="#A" n="34" break="no"/>tra Marcionitas disputat, neque Tertullianus
+              con<lb ed="#A" n="35" break="no"/>tra Marcionitas libros 5. vt tu eum citas sed contra
+              <pb ed="#A" n="301"/>
+              <lb ed="#A" n="1"/>vnum Marcionem scripsit: &amp; neuter author de hac
+              <lb ed="#A" n="2"/>epistola laodicensium aliquid habet: solum illam
+              <lb ed="#A" n="3"/>quae est ad Ephesios; ad laodicenos scriptam
+              nun<lb ed="#A" n="4" break="no"/>cupauit Marcion quod in eo reprehendit
+              Tertullia<lb ed="#A" n="5" break="no"/>nus &amp; Epiphanius. Ad tem quod attinet, tua mihi
+              <lb ed="#A" n="6"/>sententia non videtur probabilis.
+            </p>
+            <p xml:id="tstaed-a2n961-d1e286">
+              Etsi enim iuxta
+              <lb ed="#A" n="7"/>contextum graecum (cui certo fidendum non esse
+              <lb ed="#A" n="8"/>ne quidem vt tempore D. Chrysostomi &amp; Theo
+              <lb ed="#A" n="9"/>doreti se habebat, vel ille illustris locus 1. Cor. 1.
+              <lb ed="#A" n="10"/>ver. 51. Omnes quidem resurgemus &amp;c. perspicue de
+              <lb ed="#A" n="11"/>cet, vbi lectio giaeca sic corrupta est vt doctrinam
+              <lb ed="#A" n="12"/>de resurrectione mortuorum, quam eo capite
+              Pau<lb ed="#A" n="13" break="no"/>lus summo studio confirmat, in discrimen vocet)
+              <lb ed="#A" n="14"/>legendum sit; non Epistolam ad laodicenses sed
+              <lb ed="#A" n="15"/>Epistolam ex laodicea; ex eo tamen non
+              conuinci<lb ed="#A" n="16" break="no"/>tur Epistolam ibi intelligi ab ipsis laodicensibus ad
+              <lb ed="#A" n="17"/>Paulum scriptam vt tu censes, sed potius ipsam
+              ali<lb ed="#A" n="18" break="no"/>quam D. Pauli Epistolam ad ipsos olim
+              laodicen<lb ed="#A" n="19" break="no"/>ses, scriptam quam hic iubet ex laodicea propter
+              <lb ed="#A" n="20"/>loci vicinitatem peti, &amp; apud Colossenses legi,
+              sicu<lb ed="#A" n="21" break="no"/>ti eadem ex causa iubet hanc ad Colossenses in lao
+              <lb ed="#A" n="22"/>dicensium Ecclesia legi. Apostolus enim laodice
+              <lb ed="#A" n="23"/>am yrbem hic intelligit neque illam quae in
+              Syri<lb ed="#A" n="24" break="no"/>neque illam quae in Media est, sed illam quae in
+              <lb ed="#A" n="25"/>maiori Phrygia fuit, contra hierapolim iuxta flu
+              <lb ed="#A" n="26"/>men Maeandrum: quae vtraque ciuitas haud longe
+              <lb ed="#A" n="27"/>a Colossis aberat. Vnde &amp; colossenses iubet Paulus
+              <lb ed="#A" n="28"/>salutare fratres qui sunt laodiceae. Illa ergo Pauli verba,
+              <lb ed="#A" n="29"/>ila quae ex laodicua est vobis legatur, prorsus
+              intelli<lb ed="#A" n="30" break="no"/>genda videtur aliqua ipsius Apostoli Epistola olim
+              <lb ed="#A" n="31"/>ad laodicenses scripta, quam ideo ex lodicea nunc
+              <lb ed="#A" n="32"/>vocat, quia inde petenda erat, iamque non tam
+              <lb ed="#A" n="33"/>Pauli quam laodicensium Epistola erat, ad quos &amp;
+              <lb ed="#A" n="34"/>propter quos illam Paulus miserat: &amp; penes quos
+              <lb ed="#A" n="35"/>tanquam eorum propria iam remanserat.
+            </p>
+            <p xml:id="tstaed-a2n961-d1e351">
+              <pb ed="#A" n="302"/>
+              <lb ed="#A" n="1"/><milestone ed="#A" unit="p" rend="indent"/> Vt in hanc sententiam adducar, facit imprimis
+              <lb ed="#A" n="2"/>quod nullo modo mihi verisimile fiat aliquam
+              ip<lb ed="#A" n="3" break="no"/>sorum laodicensium ad Paulum scriptam hoc loco
+              <lb ed="#A" n="4"/>Colossensibus commendari vt apud eos legatur.
+              <lb ed="#A" n="5"/>An enim probabile est laodicenses tam diuinas &amp;
+              <lb ed="#A" n="6"/>eruditas literas ad ipsum quoque Paulum scripsisse
+              <lb ed="#A" n="7"/>a quo discere debebant, &amp; quem docere non
+              praesu<lb ed="#A" n="8" break="no"/>merent) vt illas eorum literas in Colossensium
+              <lb ed="#A" n="9"/>Ecclesia legi iuberes? Nullo modo probabile est
+              <lb ed="#A" n="10"/>tantam fuisse ipsorum laodicensium vel sapientiam
+              <lb ed="#A" n="11"/>vel authoritatem, vt ipsorum Epistola in vicinis
+              <lb ed="#A" n="12"/>Ecclesijs iegi ab Apostolo iubeatur. Haec soli Paulo
+              <lb ed="#A" n="13"/>alijsque Apostolis authoritas tribuenda fuit, vi
+              eo<lb ed="#A" n="14" break="no"/>rum Epistolae in Ecclesijs publice legantur. Quare
+              <lb ed="#A" n="15"/>non nisi de sua aliqua Epistola quae propter
+              aedifi<lb ed="#A" n="16" break="no"/>cationem fidelium digna esset quae publice
+              legere<lb ed="#A" n="17" break="no"/>tur, Apostolus hic loqui putandus est.
+            </p>
+            <p xml:id="tstaed-a2n961-d1e395">
+              <lb ed="#A" n="18"/><milestone ed="#A" unit="p" rend="indent"/> Alioqui non esset haec iusta &amp; aequa
+              compara<lb ed="#A" n="19" break="no"/>io, quam Apostolus hic facit dicens. Cum lecta
+              fue<lb ed="#A" n="20" break="no"/>rit apud vos epistola, facite vt in laodicensium Ecclesia
+              le<lb ed="#A" n="21" break="no"/>gatur; &amp; eam quae laodicensium est (vel vt iuxta
+              grae<lb ed="#A" n="22" break="no"/>cum legamus, quae ex laodicea) vos legatis. Non est
+              in<lb ed="#A" n="23" break="no"/>quam aequa comparatio si ab vna parte suam ad
+              <lb ed="#A" n="24"/>Colossenses datam laodiceae legi iubeat. Colossis
+              <lb ed="#A" n="25"/>autem non suam ad laoducenses datam sed
+              ipso<lb ed="#A" n="26" break="no"/>rum Laodicensium ad se datam intelligeret. Vult
+              <lb ed="#A" n="27"/>autem Apostolus vt inuicem inter se propter
+              loco<lb ed="#A" n="28" break="no"/>rum vicinitatem scripta Apostolica communicarent,
+              <lb ed="#A" n="29"/>&amp; Colossenses ad se datas literas laedicensibus,
+              lao<lb ed="#A" n="30" break="no"/>dicenses vicissim ad se datas Colossensibus
+              imparti<lb ed="#A" n="31" break="no"/>rent. Haec est vera &amp; germana Apostolicorum
+              ver<lb ed="#A" n="32" break="no"/>borum sententia.
+            </p>
+            <p xml:id="tstaed-a2n961-d1e431">
+              <lb ed="#A" n="33"/><milestone ed="#A" unit="p" rend="indent"/> Deinde si laodicenses ad Paulum scripsissent
+              ali<lb ed="#A" n="34" break="no"/>quam Epistolam, non iam laodiceae sed in manibus
+              <lb ed="#A" n="35"/>Pauli illa Epistola verisimiliter foret; ideoque
+              faci<pb ed="#A" n="303"/><lb ed="#A" n="1" break="no"/>lius Paulo fuisset illam ipsam ad Colossenses
+              mit<lb ed="#A" n="2" break="no"/>tere, quam vt ex laodicea illam pererent, iubere. Sed
+              <lb ed="#A" n="3"/>neque suam Epistolam laodicenses seruasse vt alijs
+              <lb ed="#A" n="4"/>Ecclesijs communicaretur, verisimile sit, vel ipsa
+              <lb ed="#A" n="5"/>prohibente modestia. Nam quod tu hic ais, in hat
+              <lb ed="#A" n="6"/>laodicensium Epistola quaedam fuisse quae ad Colossenses
+              <lb ed="#A" n="7"/>tinerent, quaeque scire illorum inter esset, vel haec
+              eius<lb ed="#A" n="8" break="no"/>modi fuerunt vt ad fidem ac pietatem
+              informan<lb ed="#A" n="9" break="no"/>dam facerent, &amp; hoc vt iam diximus verisimile
+              es<lb ed="#A" n="10" break="no"/>senon potest, vel talia erant quae ad priuatas res
+              <lb ed="#A" n="11"/>Colossensium facerent, aut aliquid circa eos
+              tem<lb ed="#A" n="12" break="no"/>porale concernerent, quale quid tua velba
+              insinu<lb ed="#A" n="13" break="no"/>ant: &amp; hoc certe a sensu Apostolico longissime
+              dif<lb ed="#A" n="14" break="no"/>fert; qui vt in lectione Epistolae ad Colossenses in
+              <lb ed="#A" n="15"/>Ecclesia laodicensium, non nisi spiritualem
+              instru<lb ed="#A" n="16" break="no"/>ctionem tota illa Epistola comprehensam intendit,
+              <lb ed="#A" n="17"/>sic omnino in lectione Epistolae laodicensium seu
+              <lb ed="#A" n="18"/>ex laodicea in Ecclesia Colossensium non nisi simi
+              <lb ed="#A" n="19"/>lem instructionem intendebat.
+            </p>
+            <p xml:id="tstaed-a2n961-d1e483">
+              <lb ed="#A" n="20"/><milestone ed="#A" unit="p" rend="indent"/> His accedit, quod in Ecclesijs &amp; conuentibus
+              fi<lb ed="#A" n="21" break="no"/>delium non nisi ea legi par erat, quae ad fidem ac
+              <lb ed="#A" n="22"/>pietatem facerent: priuatis autem negotijs
+              tractan<lb ed="#A" n="23" break="no"/>dis priuatae aedes subseruiebant. Has sane ego ob
+              <lb ed="#A" n="24"/>causas non nisi epistolam ipsius Pauli ad
+              Laodicen<lb ed="#A" n="25" break="no"/>ses scriptam saluo sensu Apostoli intelligi posse
+              exi<lb ed="#A" n="26" break="no"/>stimo. Nec vulgata latina in versione quippiam
+              er<lb ed="#A" n="27" break="no"/>rauit. Interpres enim quod res erat intelligens,
+              illu<lb ed="#A" n="28" break="no"/>ex Laodicaea, aliquam Apostoli epistolam innuere, qua
+              <lb ed="#A" n="29"/>olim Laodicensibus data fuerat, sed nunc inde
+              pe<lb ed="#A" n="30" break="no"/>tenda erat, iuxta Apostoli sensum rectissime vertit,
+              <lb ed="#A" n="31"/>illam quae Laodicensium est. Cur autem haec epistola
+              <lb ed="#A" n="32"/>ab Apostolo scripta, &amp; Colossensibus vt legeretur
+              <lb ed="#A" n="33"/>commendata, in Canonem redacta non sit, hanc
+              <lb ed="#A" n="34"/>causam reddit Philastrius in lib de haeresibus. Aium
+              <lb ed="#A" n="35"/>Epistolam ai laodicenses scriptam, &amp; quia addideruut in
+              <pb ed="#A" n="304"/>
+              <lb ed="#A" n="1"/>ea quaedam non bene sentientes, inde non legitur in Ecclesia;
+              <lb ed="#A" n="2"/>&amp; si legitur a quibusdam, non tamen in Ecclesia populo
+              le<lb ed="#A" n="3" break="no"/>gitur. Hanc quoque forte ab causam merito S.
+              Hie<lb ed="#A" n="4" break="no"/>ronymus suo quoque tempore a quibusdam legi
+              <lb ed="#A" n="5"/>sed ab omnibus explodi scripsit, loco a te citato. Sed
+              <lb ed="#A" n="6"/>siue ex hac siue ex alia causa, certum est hanc
+              epi<lb ed="#A" n="7" break="no"/>stolam iustissimas ob causas ab Ecclesia Dei in
+              Ca<lb ed="#A" n="8" break="no"/>nonem S. Scripturarum receptam non fuisse
+              vtcun<lb ed="#A" n="9" break="no"/>que ab Apostolo huiusmodi aliquam scriptam fu
+              <lb ed="#A" n="10"/>isse, ipse nos Apostolus docuit. Sed age, tu qui tam
+              <lb ed="#A" n="11"/>absurdum putas Apostolos aliqua scripsisse quae in
+              <lb ed="#A" n="12"/>Canonem redacta non sunt, dic nobis quaenam illa
+              <lb ed="#A" n="13"/>Pauli Epistola est ad Corinthios, de qua in prima
+              <lb ed="#A" n="14"/>quam nos habemus, cap. 5. dicit, Scripsi vobis in
+              Epi<lb ed="#A" n="15" break="no"/>stola, ne commisceamini fornicarijs, &amp;c. Clarum est
+              <lb ed="#A" n="16"/>quod &amp; interpretes notant, Epistolam aliquam
+              il<lb ed="#A" n="17" break="no"/>lum intelligere ad Corinthios scriptam quae non
+              <lb ed="#A" n="18"/>extat. Sed &amp; quum 2. Cor. 1 dicat, volui prius venire
+              <lb ed="#A" n="19"/>ad vos &amp; per vos transire in Macedoniam &amp;c. Hoc eum
+              <lb ed="#A" n="20"/>scripsisse in 1. quadam epistola quae non extat,
+              no<lb ed="#A" n="21" break="no"/>tat D. Thom. in com. &amp; Anselmus: sicut &amp; ad illa
+              <lb ed="#A" n="22"/>verba 2. Cor. 12. ecce tertio hoc paratus sum venire ad
+              <lb ed="#A" n="23"/>vos, per hanc 3. epistolam suum ad eos aduentum
+              <lb ed="#A" n="24"/>Paulum significasse, ijdem interpretes textus
+              Apo<lb ed="#A" n="25" break="no"/>stolici accuratissimi docent.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2n961-Dd1e580">
+          <head xml:id="tstaed-a2n961-Hd1e582">Sectio 2</head>
+          <div xml:id="tstaed-a2n961-Dd1e584">
+            <head xml:id="tstaed-a2n961-Hd1e586">Whitakerus</head>
+            <p xml:id="tstaed-a2n961-d1e588">
+              <lb ed="#A" n="26"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2n961-d1e593">
+              <lb ed="#A" n="27"/><milestone ed="#A" unit="p" rend="indent"/> Quod vero subiungit Stapletonus, fuisse libros
+              <lb ed="#A" n="28"/>quosdam a Petro scriptos, &amp; librum etiam
+              quen<lb ed="#A" n="29" break="no"/>dam de peregrinatione Pauli &amp; Teclae qui non sunt
+              <lb ed="#A" n="30"/>n Canone, Respondeo hos libros ab Ecclesia
+              <lb ed="#A" n="31"/>semper fictos &amp; adulterinos iudicatos fuisse.
+              Hie<lb ed="#A" n="32" break="no"/>ronymus in Catalogo, in Petro, tanquam
+              Apocry<lb ed="#A" n="33" break="no"/>phos &amp; a Petro minime scriptos reijcit. Liceat
+              er<lb ed="#A" n="34" break="no"/>go mihi idem de his libris dicere, quod olim
+              Augu<lb ed="#A" n="35" break="no"/>stinum de nonnullis longe antiquioribus libris
+              <pb ed="#A" n="305"/>
+              <lb ed="#A" n="1"/>dixisse legimus 18. lib. de Ciuit. Dei cap. 38. IHac
+              <lb ed="#A" n="2"/>scripta castitas Canonis non recepit. non quod eorum
+              homi<lb ed="#A" n="3" break="no"/>num qui Deo plac ueruut reprobetur authoritas, sed quod
+              <lb ed="#A" n="4"/>ista non credantur ipsorum esse. Non ergo in Ecclesiae
+              <lb ed="#A" n="5"/>iudicio positum est, Prophetarum aut Apostolorum
+              <lb ed="#A" n="6"/>scripta Canonica vel non Canonica facere, aut quae
+              <lb ed="#A" n="7"/>Canonica sunt reijcere, aut quae non Canonica su
+              <lb ed="#A" n="8"/>scipere. Atque haec de secundo Stapletoni
+              argu<lb ed="#A" n="9" break="no"/>mento.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2n961-Dd1e639">
+            <head xml:id="tstaed-a2n961-Hd1e641">Stapletonus</head>
+            <p xml:id="tstaed-a2n961-d1e643">
+              <lb ed="#A" n="10"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2n961-d1e648">
+              <lb ed="#A" n="11"/>Quod tu hic respondes de libris Petro &amp; Paulo
+              <lb ed="#A" n="12"/>ascriptis, hoc idem ego dixeram, &amp; ex Hieronymo
+              <lb ed="#A" n="13"/>quem citas, inter Apocryphas scripturas reputari
+              <lb ed="#A" n="14"/>docueram. Quare hic tu meis verbis nihil respon
+              <lb ed="#A" n="15"/>des, sed mea verba rursum repetis &amp; tanquam tua
+              <lb ed="#A" n="16"/>proponis. Istud qua nota dignum sit iudicet lector,
+              <lb ed="#A" n="17"/>Tot enim tu &amp; tam multa in disputando vitia
+              <lb ed="#A" n="18"/>committis vt mihi ad ea exprimenda desint verba.
+            </p>
+            <p xml:id="tstaed-a2n961-d1e668">
+              <lb ed="#A" n="19"/><milestone ed="#A" unit="p" rend="indent"/> Nam &amp; rursum vide quam mala fide hunc
+              lo<lb ed="#A" n="20" break="no"/>cum tractiueris. Praetermittis &amp; silentio inuoluis
+              <lb ed="#A" n="21"/>quod de constitutionibus Apostolicis his verbis
+              <lb ed="#A" n="22"/>proximis subiunxeram. Constitutiones quoque Aposto
+              <lb ed="#A" n="23"/>lica a Clemente octo libris digestae sunt, nec tamen in Cano
+              <lb ed="#A" n="24"/>nem receptae. Haec tu verba altissime dissimulas: hoc
+              <lb ed="#A" n="25"/>ta exemplum illustre &amp; irrefragabile attingere non
+              <lb ed="#A" n="26"/>es ausus. Hos tu libros nec Apostolicos esse negare
+              <lb ed="#A" n="27"/>praesumis (tota quippe antiquitas tibi hoc neganti
+              <lb ed="#A" n="28"/>teclam iret osque impudens obstrueret) nec in
+              Ca<lb ed="#A" n="29" break="no"/>nonem receptos esse affirmare potes. Optimum
+              er<lb ed="#A" n="30" break="no"/>go duxisti de eo exemplo ne gry quidem. Caute
+              sa<lb ed="#A" n="31" break="no"/>ne sed infi de atque improbe. Religionis causa non
+              <lb ed="#A" n="32"/>astutia humana sed fide &amp; simplicitate Christiana
+              <lb ed="#A" n="33"/>tractanda est. Ceterum docere nos voluisti de
+              nu<lb ed="#A" n="34" break="no"/>mero eorum te esse, qui in astutia ad circumuentionem
+              <lb ed="#A" n="35"/>groris fidelibus imponunt, &amp; fidem corrumpunt.
+              <pb ed="#A" n="306"/>
+              <lb ed="#A" n="1"/>Haec enim est astutia ad circummentionem erroris, id est
+              <lb ed="#A" n="2"/>ad circumueniendum &amp; fallendum composita, vt
+              <lb ed="#A" n="3"/>in errorem homines ducantur vel in errore
+              tenean<lb ed="#A" n="4" break="no"/>tur, haec inquam, veritatis argumenta quibus error
+              <lb ed="#A" n="5"/>certissime refutatur, astute dissimulare: &amp; vt leues
+              <lb ed="#A" n="6"/>oratores non graues theologi facere solent, quod
+              <lb ed="#A" n="7"/>refutare nequeas praeterire, quod aliquo fuco
+              im<lb ed="#A" n="8" break="no"/>pugnari potest, totis lateribus confodere.
+            </p>
+            <p xml:id="tstaed-a2n961-d1e728">
+              <lb ed="#A" n="9"/><milestone ed="#A" unit="p" rend="indent"/> Eadem etiam fide totam Augustini sententiam
+              <lb ed="#A" n="10"/>proxime subsequentem, qua &amp; causam redditcur
+              <lb ed="#A" n="11"/>non omnia Prophetarum veterum scripta in
+              Ca<lb ed="#A" n="12" break="no"/>nonem recepta fuerint, penitus dissimulas &amp;
+              inta<lb ed="#A" n="13" break="no"/>ctam relinquis. Moxque quasi re bene gesta &amp; hoste
+              <lb ed="#A" n="14"/>profligato concludis.
+            </p>
+            <p xml:id="tstaed-a2n961-d1e746">
+              Atque haec de secundo Stapletoni
+              ar<lb ed="#A" n="15" break="no"/>gumento: quasi totum argumentum omnesque eius
+              <lb ed="#A" n="16"/>partes accuratissime excussas tu validissime
+              refutas<lb ed="#A" n="17" break="no"/>ses. A quo sane tam longe abes, vt postremas eius
+              <lb ed="#A" n="18"/>patres nec attingere sis ausus: quae autem attigisti,
+              <lb ed="#A" n="19"/>non nisi vanissimis cauillationibus, inanibus
+              para<lb ed="#A" n="20" break="no"/>logismis, apertis etiam interdum mendacijs
+              refu<lb ed="#A" n="21" break="no"/>tare conatus; fortius confirmasti, &amp; firmiora esse
+              <lb ed="#A" n="22"/>quam vt iuste refutari queant,
+              demonstrasti<lb ed="#A" n="23" break="no"/>Ad Augustini verba hic a te citata quod attinet,
+              <lb ed="#A" n="24"/>haec eius prima responsio est de quibusdam
+              vetu<lb ed="#A" n="25" break="no"/>stissimis scriptis, quorum (ait) nimia fecit antiquitas vt
+              <lb ed="#A" n="26"/>apud nos in authoritate non essent: eo sane magis quod
+              <lb ed="#A" n="27"/>in scripturis quoque nostris eorum scriptorum
+              <lb ed="#A" n="28"/>mentio non fiat.
+            </p>
+            <p xml:id="tstaed-a2n961-d1e779">
+              Atqui idem Augustinus eodem in
+              <lb ed="#A" n="29"/>loco de illis veterum Prophetarum scriptis quorum
+              <lb ed="#A" n="30"/>in nostra scriptura fit mentio, nec tamen in
+              Cano<lb ed="#A" n="31" break="no"/>ne habentur. aliter respondet: non sane negans
+              il<lb ed="#A" n="32" break="no"/>lorum esse Prophetarum quae illis ascribuntur, sed
+              <lb ed="#A" n="33"/>affirmans ipsos veteres ac sanctos Prophetas alia
+              si<lb ed="#A" n="34" break="no"/>cut homines historica diligentia, alia sicut Prophetas
+              inspi<lb ed="#A" n="35" break="no"/>ratione diuina scribere potuisse: atque hac ita distincta
+              fu<pb ed="#A" n="307"/><lb ed="#A" n="1" break="no"/>Isse, vt illa tanquam ipsis, ista vero tanquam Deo per ipsos
+              <lb ed="#A" n="2"/>loquenti iudicarentur esse tribuenda: ac sic illa pertinerent
+              <lb ed="#A" n="3"/>ad vbertat em cognitionis, haec ad religionis authoritatem:
+              <lb ed="#A" n="4"/>in qua authoritate custoditur Canon. Augustini igitur
+              <lb ed="#A" n="5"/>sententia vt in superioribus etiam ostensum est
+              di<lb ed="#A" n="6" break="no"/>serte pro nobis facit. Quibus ita positis, manet
+              ar<lb ed="#A" n="7" break="no"/>gumentum nostrum firmum &amp; validum, tum
+              Pro<lb ed="#A" n="8" break="no"/>phetas veteres multa scripsisse in Canonem non
+              re<lb ed="#A" n="9" break="no"/>dacta, vt vatijs e scriptura petitis exemplis
+              compro<lb ed="#A" n="10" break="no"/>batum est, rum Apostolos aliqua, vt de Epistola ad
+              <lb ed="#A" n="11"/>laodicenses &amp; vna ad Corinthios &amp; de
+              Constitu<lb ed="#A" n="12" break="no"/>tionibus Apostolicis per Clementem digestis iam
+              <lb ed="#A" n="13"/>clarum fecimus. Quae autem in Canonem redact.
+              <lb ed="#A" n="14"/>sunt, illa Ecclesiae authoritate &amp; iudicio recepta
+              fu<lb ed="#A" n="15" break="no"/>isse, ex tota praecedenti disputatione liquido
+              con<lb ed="#A" n="16" break="no"/>stat. Non quod Ecclesia possit quae sunt Canonica
+              <lb ed="#A" n="17"/>reijcere, &amp; quae non Canonica sunt suscipere, vt tu
+              <lb ed="#A" n="18"/>contra nos quasi illud asserentes concludis; sed
+              pror<lb ed="#A" n="19" break="no"/>sus contrarium quod Ecclesia ea quae pro
+              Canoni<lb ed="#A" n="20" break="no"/>cis haberi debeant sua debeat authoritate definire
+              <lb ed="#A" n="21"/>&amp; suscipere, quae non debeant, eadem
+              authorita<lb ed="#A" n="22" break="no"/>tem reijcere.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

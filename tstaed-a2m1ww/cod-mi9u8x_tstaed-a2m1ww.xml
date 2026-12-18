@@ -1,0 +1,1585 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 2, Caput 1</title>
+        <author ref="#per-aufuoz">Thomas Stapleton</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 2, Caput 1</title>
+          <date when="2026-12-18">Dec 18, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="A" n="cod-mi9u8x">Antwerp, 1592</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-12-18" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#A" n="264"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="tstaed-a2m1ww"><!-- l2c1 -->
+        <head xml:id="tstaed-a2m1ww-Hd1e99">Caput 1</head>
+        <head xml:id="tstaed-a2m1ww-Hd1e101" type="question-title">An quicquid prophetae scripserint in Scripturas canonicas sit relatum</head>
+        <p xml:id="tstaed-a2m1ww-d1e104">
+          <pb ed="#A" n="264"/>
+          <pb ed="#A" n="265"/>
+          <lb ed="#A" n="1"/>DE VARIIS
+          AR<lb ed="#A" n="2" break="no"/>GVMENTIS
+          QVI<lb ed="#A" n="3" break="no"/>BVS ECCLESIAE
+          TESTI<lb ed="#A" n="4" break="no"/>MONIVM ET AVTHORITAS
+          <lb ed="#A" n="5"/>AD CERTO COGNOSCENDAS
+          <lb ed="#A" n="6"/>Scripturas diuinas, necessaria esse confirmantur.
+          <lb ed="#A" n="7"/>LIBER II.
+          <lb ed="#A" n="8"/>An quicquid prophetae scripserint, in
+          Scriptu<lb ed="#A" n="9" break="no"/>ras Canonicas sit relatum.
+          <lb ed="#A" n="10"/>CAP. I.
+        </p>
+        <div xml:id="tstaed-a2m1ww-Dd1e133">
+          <head xml:id="tstaed-a2m1ww-Hd1e135">Sectio 1</head>
+          <div xml:id="tstaed-a2m1ww-Dd1e137">
+            <head xml:id="tstaed-a2m1ww-Hd1e139">Whitakerus</head>
+            <p xml:id="tstaed-a2m1ww-d1e141">
+              <lb ed="#A" n="11"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e146">
+              <lb ed="#A" n="12"/><milestone ed="#A" unit="p" rend="initial"/> IN lib. igitur 9. cap. 5. praeclarum
+              <lb ed="#A" n="13"/>proponit Stapletonus
+              argumen<lb ed="#A" n="14" break="no"/>tum, quod ita se habet. Quaedam
+              <lb ed="#A" n="15"/>Prophetarum &amp; Apostolorum
+              <lb ed="#A" n="16"/>scripta Canonicam authoritatem
+              <lb ed="#A" n="17"/>non habent, &amp; quaedam quae non
+              <lb ed="#A" n="18"/>sunt Prophetarum aut Apostolo
+              <lb ed="#A" n="19"/>ionem recipiuntur: ergo Ecclesiae iudi
+              <lb ed="#A" n="20"/>cio totus Canon scripturarum nititur ac definitur:
+              <lb ed="#A" n="21"/>illa scripturae Canonem statuere debet, ex *
+              eiu<lb ed="#A" n="22" break="no"/>ergo testimonio Scriptura suam authoritatem
+              <lb ed="#A" n="23"/>habet.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2m1ww-Dd1e177">
+            <head xml:id="tstaed-a2m1ww-Hd1e179">Stapletonus</head>
+            <p xml:id="tstaed-a2m1ww-d1e181">
+              <lb ed="#A" n="24"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e186">
+              <lb ed="#A" n="25"/><milestone ed="#A" unit="p" rend="indent"/> Qui in scholis vbi disciplinarum superiorum
+              <lb ed="#A" n="26"/>tytones exercentur, defendendi ac respondendi
+              <lb ed="#A" n="27"/>partes tenet, si opponentis argumentum in forma
+              <lb ed="#A" n="28"/>non repetit, si antecedenti propositioni aliquid de
+              <pb ed="#A" n="266"/>
+              <lb ed="#A" n="1"/>suo addit, si conclusionem adisputantis mente &amp;
+              <lb ed="#A" n="2"/>verbis alienam facit, tum a disputationum
+              praesi<lb ed="#A" n="3" break="no"/>de acriter reprehenditur, tum auditorum sibilis
+              <lb ed="#A" n="4"/>explodi periclitatur: &amp; quidem merito: quum
+              pri<lb ed="#A" n="5" break="no"/>ma directe disputandi elementa non teneat, nec
+              <lb ed="#A" n="6"/>dialecticae leges quas puer didicerat adhuc
+              obser<lb ed="#A" n="7" break="no"/>uet. Si in tyrone Theologico turpe hoc est, &amp;
+              quo<lb ed="#A" n="8" break="no"/>libet disputante discipulo indignum, ac vel
+              hebe<lb ed="#A" n="9" break="no"/>tis ingenij argumentum qui disputantis verba non
+              <lb ed="#A" n="10"/>assequitur, vel cauillatoris &amp; sophistae certum
+              in<lb ed="#A" n="11" break="no"/>dicium, qui rectas disputandi leges studio violat,
+              <lb ed="#A" n="12"/>quam est hoc tibi professor eximie &amp; turpe &amp;
+              in<lb ed="#A" n="13" break="no"/>fame &amp; omni opprobrio dignum, qui doctoris
+              ca<lb ed="#A" n="14" break="no"/>thedram tenens, &amp; disputationes tuas (hunc enim
+              li<lb ed="#A" n="15" break="no"/>bro tuo titulum dedisti) orbi propalans, &amp; nostris
+              <lb ed="#A" n="16"/>argumentis respondendi prouinciam tibi
+              assu<lb ed="#A" n="17" break="no"/>mens imo argumenta nostra te repetere professus,
+              <lb ed="#A" n="18"/>sic respondens &amp; sic repetis, vt tum antecedenti
+              pro<lb ed="#A" n="19" break="no"/>positioni meae de tuo addideris, tum conclusionem
+              <lb ed="#A" n="20"/>non omnino meam sed a te confictam intuleris?
+              <lb ed="#A" n="21"/>Non hic disputationum praeses aliquis, sed tua te
+              <lb ed="#A" n="22"/>Academia cui dedecus paras merito
+              reprehende<lb ed="#A" n="23" break="no"/>rit, nec auditorum sibilis explodendus, sed
+              lecto<lb ed="#A" n="24" break="no"/>rum grauissimis iudicijs, stolidus, &amp; iniquus
+              dispu<lb ed="#A" n="25" break="no"/>tator iudicandus es.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e255">
+              Ais enim de meo argumento.
+              <lb ed="#A" n="26"/>Proponit Stapletonus argumentum quod ita se habet. Mox
+              <lb ed="#A" n="27"/>in propositione mea antecedenti, haec me dicere
+              <lb ed="#A" n="28"/>affirmas. Quaedam quae non sunt Prophetarum aut
+              Apostolo<lb ed="#A" n="29" break="no"/>rum in Canone recipiuntur. At ego illa verba non dixi,
+              <lb ed="#A" n="30"/>nec in capit. a te citato huiusmodi mea verba
+              quis<lb ed="#A" n="31" break="no"/>quam inueniet. Et quanquam sane in Canonem
+              recipi<lb ed="#A" n="32" break="no"/>antur, quaedam quae non sunt alicuius Apostoli, vt
+              Lu<lb ed="#A" n="33" break="no"/>cae &amp; Marci Euangelia qui Apostoli non fuerunt,
+              ta<lb ed="#A" n="34" break="no"/>me in veteris Instrumenti Canone aliquid receptum
+              <lb ed="#A" n="35"/>esse quod alicuius Prophetae non sit, ostendi non
+              <pb ed="#A" n="267"/>
+              <lb ed="#A" n="1"/>posse arbitror. Non erat igitur quod illa me dicere
+              <lb ed="#A" n="2"/>fingeres quae nec dixi nec veraciter dicere potui.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e286">
+              <lb ed="#A" n="3"/><milestone ed="#A" unit="p" rend="indent"/> Sed in conclusione quam meam vocas recitanda
+              <lb ed="#A" n="4"/>turpius te dedisti. Sic enim dicis me concludere.
+              <lb ed="#A" n="5"/>Ergo Ecclesiae iudicio totus Canon Scripturarum nititur ac
+              <lb ed="#A" n="6"/>difinitur: ex eius ergo testimonio Scriptura suam
+              authorita<lb ed="#A" n="7" break="no"/>tem habet. Non sunt haec mea verba, nec ego hanc
+              <lb ed="#A" n="8"/>conclusionem facio, nec ita crude &amp; indistincte de
+              <lb ed="#A" n="9"/>Ecclesiae authoritate pronuncio. Sophistae vanissimi
+              <lb ed="#A" n="10"/>&amp; impotentis cauillatoris est, sanam &amp; bonam
+              ad<lb ed="#A" n="11" break="no"/>uersarij sui conclusionem verbis odiosis &amp;
+              termi<lb ed="#A" n="12" break="no"/>nis immutatis, improbam &amp; infirmam, suspectam
+              <lb ed="#A" n="13"/>&amp; odiosam reddere. Mea conclusio haec erat. Fuit
+              <lb ed="#A" n="14"/>tunc Synagoga&amp; nunc est Ecclesi a quae omnibus istis
+              dissen<lb ed="#A" n="15" break="no"/>tientibus de Scriptura sacra sententijs Iudicio suo finem
+              im<lb ed="#A" n="16" break="no"/>posuit. Aio orta controuersia quis liber habendus sit
+              <lb ed="#A" n="17"/>pro scriptura quis non, etsi Apostoli aut Prophetae
+              <lb ed="#A" n="18"/>veteris nomen referat, Iudicio Ecclesiae definiri.
+              <lb ed="#A" n="19"/>Hoc iudicium in terminanda controuersia quis
+              <lb ed="#A" n="20"/>non videt, nos tantum respicere, non ipsam
+              scriptu<lb ed="#A" n="21" break="no"/>ram in se? Nos quippe homines sumus quide libris
+              <lb ed="#A" n="22"/>dubitamus &amp; controuertimus. Hic igitur ex
+              Eccle<lb ed="#A" n="23" break="no"/>siae testimonio non ipsa Scriptura suam authoritatem
+              <lb ed="#A" n="24"/>habet vt tu me dicere mentiris, (suam quippe au
+              <lb ed="#A" n="25"/>thoritatem non nisi a Spiritu S. authore suo habet,
+              <lb ed="#A" n="26"/>vt in praecedentibus aperte distinxeram) sed
+              no<lb ed="#A" n="27" break="no"/>hanc esse diuinam scripturam &amp; diuina authorita
+              <lb ed="#A" n="28"/>te dignam cognoscimus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e347">
+              Denique Ecclesiae
+              testi<lb ed="#A" n="29" break="no"/>monium non ipsi scripturae suam aut fidem aut
+              <lb ed="#A" n="30"/>authoritatem conciliat, sed nobis tantum
+              scriptu<lb ed="#A" n="31" break="no"/>rae fidem atque authoritatem patefacit, Nullum fidei
+              <lb ed="#A" n="32"/>dogma ab Ecclesia suam veritatem habet; sed
+              omni<lb ed="#A" n="33" break="no"/>um fidei dogmatum veritas per Ecclesiam nobis
+              <lb ed="#A" n="34"/>innotescit. Qua de re in praecedentibus satis multa
+              <lb ed="#A" n="35"/>diximus, &amp; quantum inter haec duo intersit,
+              con<pb ed="#A" n="268"/><lb ed="#A" n="1" break="no"/>tra ridiculas tuas responsiones explicuimus.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2m1ww-Dd1e370">
+          <head xml:id="tstaed-a2m1ww-Hd1e372">Sectio 2</head>
+          <div xml:id="tstaed-a2m1ww-Dd1e374">
+            <head xml:id="tstaed-a2m1ww-Hd1e376">Whitakerus</head>
+            <p xml:id="tstaed-a2m1ww-d1e378">
+              <lb ed="#A" n="2"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e383">
+              <lb ed="#A" n="3"/><milestone ed="#A" unit="p" rend="indent"/> Respondeo tria. Primum: fieri potest vt
+              prophe<lb ed="#A" n="4" break="no"/>tae &amp; Apostoli nonnulla communiter ad priuatos
+              <lb ed="#A" n="5"/>quosdam homines scripserint; quemadmodum
+              Da<lb ed="#A" n="6" break="no"/>uid ad loabum priuatas literas misit. Ista re vera in
+              <lb ed="#A" n="7"/>Canonem recipis non debent, Sed quaecunque
+              scri<lb ed="#A" n="8" break="no"/>pserunt vt prophetae &amp; a Deo inspirati ad publicam
+              <lb ed="#A" n="9"/>institutionem Ecclesiae, ea in Canonem recepta
+              <lb ed="#A" n="10"/>sant.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2m1ww-Dd1e405">
+            <head xml:id="tstaed-a2m1ww-Hd1e407">Stapletonus</head>
+            <p xml:id="tstaed-a2m1ww-d1e409">
+              <lb ed="#A" n="11"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e414">
+              <lb ed="#A" n="12"/><milestone ed="#A" unit="p" rend="indent"/> Tu quidem respondes tria, ad verba quod
+              atti<lb ed="#A" n="13" break="no"/>net. Sed vna solida responsio &amp; quae ad rem faceret,
+              <lb ed="#A" n="14"/>tibi magis ex re fuisset. Hoc enim primum quod
+              <lb ed="#A" n="15"/>adfers adeo nulla responsio est, vt contra te aperte
+              <lb ed="#A" n="16"/>faciat.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e428">
+              Ais enim Prophetas &amp; Apostolos nonnulla
+              <lb ed="#A" n="17"/>id priuatos scribere potuisse, quae in Canonem
+              re<lb ed="#A" n="18" break="no"/>cipi non debebant: alia vero quae a Deo inspirati &amp;c.
+              <lb ed="#A" n="19"/>scripserint in Canonem recepta fuisse. Fateris ergo
+              <lb ed="#A" n="20"/>idipsum quod ego dixi quaedam Prophetarum &amp;
+              <lb ed="#A" n="21"/>Apostolorum scripta authoritatem Canonicam non
+              <lb ed="#A" n="22"/>habere. Nunc restat vt quo iudicio ista
+              distinguan<lb ed="#A" n="23" break="no"/>tur, sciamus: vt cuius authoritate &amp; testimonio no
+              <lb ed="#A" n="24"/>bis innotescat, illa quidem non vt a Deo inspirata,
+              <lb ed="#A" n="25"/>haec vero vt a Deo inspirata ab illis scripta fuisse.
+              <lb ed="#A" n="26"/>An tu putas ex eo discrimen accipiendum, quod
+              il<lb ed="#A" n="27" break="no"/>la ad priuatos quosdam scripta fuerint, haec vero ad
+              publi<lb ed="#A" n="28" break="no"/>cam institutionem Ecclesiae scripta sint? Sic enim hoc
+              lo<lb ed="#A" n="29" break="no"/>co distinguis. At rursum quaeritur vnde id certo
+              sci<lb ed="#A" n="30" break="no"/>amus, illa quidem non nisi ad priuatos scripta fuisse,
+              <lb ed="#A" n="31"/>haec vero ad publicam institutionem? An tu putas,
+              <lb ed="#A" n="32"/>quicquid Propheta aut Apostolus ad priuatum
+              <lb ed="#A" n="33"/>quempiam scribit, illud ad publicam Ecclesiae
+              insti<lb ed="#A" n="34" break="no"/>tutionem non pertinere? Sic enim literas priuatas
+              <lb ed="#A" n="35"/>Dauidis ad loab in medium profers. Atqui
+              memi<pb ed="#A" n="269"/><lb ed="#A" n="1" break="no"/>neris bone vir epistolas Apostoli Pauli ad Timothe
+              <lb ed="#A" n="2"/>um &amp; ad Titum &amp; ad Philaemonem literas fuisse
+              <lb ed="#A" n="3"/>ad priuatos datas, &amp; quidem de rebus priuatis quae
+              <lb ed="#A" n="4"/>dam tractare, &amp; tamen ad publicam Ecclesiae
+              insti<lb ed="#A" n="5" break="no"/>tutionem ita pertinuisse, vt in Canonem non secus
+              <lb ed="#A" n="6"/>quam aliae scripturae, Ecclesiae Iudicio relatae
+              fue<lb ed="#A" n="7" break="no"/>rint. Quod itaque in hac tua prima responsione di
+              <lb ed="#A" n="8"/>stinguis de nonnullis ad priuatos quosdam homines
+              scri<lb ed="#A" n="9" break="no"/>prs, merum esse nugamentum vides.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2m1ww-Dd1e495">
+          <head xml:id="tstaed-a2m1ww-Hd1e497">Sectio 3</head>
+          <div xml:id="tstaed-a2m1ww-Dd1e499">
+            <head xml:id="tstaed-a2m1ww-Hd1e501">Whitakerus</head>
+            <p xml:id="tstaed-a2m1ww-d1e503">
+              <lb ed="#A" n="10"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e508">
+              <lb ed="#A" n="11"/><milestone ed="#A" unit="p" rend="indent"/> Secundum. Quaro abillo, vtrum scripta ista
+              <lb ed="#A" n="12"/>de quibus loquitur, fuerint in se sacra &amp; diuina nec
+              <lb ed="#A" n="13"/>ne? Si fuerint, tum Ecclesia debuit illa admittere
+              at<lb ed="#A" n="14" break="no"/>que approbare suo testimonio, vt ipsi concedunt
+              <lb ed="#A" n="15"/>&amp; errauit Ecclesia quae illa non receperit: est enin
+              <lb ed="#A" n="16"/>Ecclesiae officium sacras scripturas agnoscere &amp; ali
+              <lb ed="#A" n="17"/>is etiam commendare. Si non fuerint, tum certum
+              <lb ed="#A" n="18"/>est a Prophetis &amp; Apostolis Talio consilio scripta
+              <lb ed="#A" n="19"/>fuisse quam vt in Canonem reciperentur: adeo vt
+              <lb ed="#A" n="20"/>nec potuerit ea nec debuerit Ecclesia in Canonem
+              <lb ed="#A" n="21"/>Recipere.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2m1ww-Dd1e536">
+            <head xml:id="tstaed-a2m1ww-Hd1e538">Stapletonus</head>
+            <p xml:id="tstaed-a2m1ww-d1e540">
+              <lb ed="#A" n="22"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e545">
+              <lb ed="#A" n="23"/><milestone ed="#A" unit="p" rend="indent"/> Id tuum dilemma breuiter respondeo,
+              huius<lb ed="#A" n="24" break="no"/>modi scripta sacra &amp; diuina non fuisse, vt hoc
+              eo<lb ed="#A" n="25" break="no"/>dem capite ex Augustino docui. Adeo non opus
+              fu<lb ed="#A" n="26" break="no"/>it istud a me ita solemniter quaerere, aut quasi
+              ma<lb ed="#A" n="27" break="no"/>gno a te acumine inuentum proponere. Professor
+              <lb ed="#A" n="28"/>stupidissime non aduertisti Augustini verba in
+              eo<lb ed="#A" n="29" break="no"/>dem capite a me prolata, vbi huic quaestioni
+              cele<lb ed="#A" n="30" break="no"/>berrimus ille doctor, sapienter respondit? Sed tua
+              <lb ed="#A" n="31"/>stupiditas iterum docenda, iterum monenda est
+              <lb ed="#A" n="32"/>Haec igitur ex Augustino tunc protuli, &amp; iterum
+              <lb ed="#A" n="33"/>nunc profero, quia prius prolata, tu obesae natis
+              <lb ed="#A" n="34"/>homo non aduertisti, aut certe improbus
+              dissimu<lb ed="#A" n="35" break="no"/>late voluisti. Eristimo (ait Augustinus) Prophetas
+              vete<pb ed="#A" n="270"/><lb ed="#A" n="1" break="no"/>res quibus ea quae in authoritate religionis esse deberent
+              <lb ed="#A" n="2"/>Spiritus S. vtique reuelabat, alia sicuti homines historica
+              <lb ed="#A" n="3"/>diligentia, alia sicuti Prophetas inspiratione diuina scribere
+              <lb ed="#A" n="4"/>potuisse, aique hac ita fuisse distincta, vi illa tanquam ipsis,
+              <lb ed="#A" n="5"/>sta vero tanquam Deo per ipsos loquenti indicarentur esse
+              <lb ed="#A" n="6"/>tribuenda: ac sic illa pertinerent ad vbertatem cognitionis,
+              <lb ed="#A" n="7"/>haec ad religionis authoritatem, in qua authoritate
+              custodi<lb ed="#A" n="8" break="no"/>tur Canon. Haec ille a me hoc ipso capite quod
+              im<lb ed="#A" n="9" break="no"/>pugnas &amp; in hac ipsa causa olim citatus. Diserte
+              <lb ed="#A" n="10"/>docet alio consilio multa a veteribus Prophetis
+              <lb ed="#A" n="11"/>conscripta fuisse quam vt in Canonem
+              reciperen<lb ed="#A" n="12" break="no"/>tnr: &amp; consilium illud designat, quod historica
+              dili<lb ed="#A" n="13" break="no"/>gentia ad vbertatem cognitionis talia scripserint. Haec
+              <lb ed="#A" n="14"/>quum tu in nostro libro a me prolata cerneres
+              <lb ed="#A" n="15"/>quorsum vir bone, quo studio, quo ingenio, hoc
+              <lb ed="#A" n="16"/>ipsum a me quaeris, quod ego ex Augustino
+              claris<lb ed="#A" n="17" break="no"/>lumis verbis, ne quisquam quaereret, protuleram
+              <lb ed="#A" n="18"/>Enimuero haec tua sapientia est. Aduersarij tui
+              ver<lb ed="#A" n="19" break="no"/>ba dissimulas, vt ab aduersario discas quod proferre
+              <lb ed="#A" n="20"/>queas: moxque non tuis sed ab aduersario acceptis
+              <lb ed="#A" n="21"/>verbis, aduersarium fortiter premas. Quis hoc tuum
+              <lb ed="#A" n="22"/>non admiretur ingenij acumen? Quis potius hanc
+              <lb ed="#A" n="23"/>tantam in professore Regio aut stupiditatem, si
+              <lb ed="#A" n="24"/>non aduerrit, aut improbitatem si dissimulauit, non
+              <lb ed="#A" n="25"/>detestetur?.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e632">
+              <lb ed="#A" n="26"/><milestone ed="#A" unit="p" rend="indent"/> Sed vi tua stupiditas, professor acute, magis
+              ap<lb ed="#A" n="27" break="no"/>pareat, iam ego abs te quaero doctor indocte, cui
+              <lb ed="#A" n="28"/>hoc loco hoc a me quaerere volueris, aut quid
+              de<lb ed="#A" n="29" break="no"/>mum haec tua quaestio contra nostram
+              propositio<lb ed="#A" n="30" break="no"/>nem quam impugnas facit.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e646">
+              Quaeris an
+              propheta<lb ed="#A" n="31" break="no"/>rum &amp; Apostolorum scripta quae in Canonem non
+              <lb ed="#A" n="32"/>recepta ego affirmo, huiusmodi fuerint vt in
+              Ca<lb ed="#A" n="33" break="no"/>nonem recipi mererentur vel non mererentur.
+              <lb ed="#A" n="34"/>Ecce respondeo ex Augustino &amp; olim respondi
+              ta<lb ed="#A" n="35" break="no"/>lia illa fuisse quae in Canonem recipi non
+              merereni<pb ed="#A" n="271"/><lb ed="#A" n="1" break="no"/>tur: ideoque vt tute infers ab Ecclesia in Canonem
+              <lb ed="#A" n="2"/>recipi nec potuisse nec debuisse. Ex hac
+              responsio<lb ed="#A" n="3" break="no"/>ne quid aduersum nos concludis? aut quid demum
+              <lb ed="#A" n="4"/>ab aliquo sanae mentis homine concludi potest?
+              <lb ed="#A" n="5"/>Imo ista responsio nonne pro nobis fortissime
+              con<lb ed="#A" n="6" break="no"/>cludit? Nonne clarissime docet haec responsio
+              ali<lb ed="#A" n="7" break="no"/>qua prophetas veteres &amp; Apostolos de facto
+              scrip<lb ed="#A" n="8" break="no"/>sisse, quae in Canonem non sunt recepta?
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e679">
+              Si enim
+              <lb ed="#A" n="9"/>ideo non sunt recepta quia recipi non meruerunt,
+              <lb ed="#A" n="10"/>quia non inspiratione diuina sed historica diligentia nec ad
+              <lb ed="#A" n="11"/>reungionis authoritatem sed ad cognitionis rbertatem
+              scri<lb ed="#A" n="12" break="no"/>pta fuere (vt Augustinus indicauit) satis constat
+              <lb ed="#A" n="13"/>scripta quaedam fuisse, quae in Canonem non
+              reci<lb ed="#A" n="14" break="no"/>perentur. Quod enim a nullo vnquam propheta aut
+              <lb ed="#A" n="15"/>Apostolo scriptum fuit, illud in Canonem recipi
+              <lb ed="#A" n="16"/>nec meretur nec demeretur. Ineptum esset quaerere
+              <lb ed="#A" n="17"/>an Whitakeri disputatio contra bellarminum &amp;
+              <lb ed="#A" n="18"/>me, doctorum virorum manibus teri mereretur,
+              <lb ed="#A" n="19"/>aut non mereretur si talem disputationem Whita
+              <lb ed="#A" n="20"/>kerus nunquam scripsisset. Tuae igitur quae stioni
+              <lb ed="#A" n="21"/>facta responsio, quum aliqua prophetarum scripta
+              <lb ed="#A" n="22"/>in Carionem non recepta necessario prae supponat,
+              <lb ed="#A" n="23"/>id ipsum quod tu hoc loco impugnas contra te
+              ne<lb ed="#A" n="24" break="no"/>cessario concludit. Tanto iterum acumine hanc
+              <lb ed="#A" n="25"/>nobis quaestionem, hoc dilemma proposuisti, non
+              <lb ed="#A" n="26"/>quo aduersarium necteres, sed quo teipsum
+              impli<lb ed="#A" n="27" break="no"/>catum teneret aduersarius. Adeo &amp; in ipsa quae
+              <lb ed="#A" n="28"/>stione stupidus, &amp; in quaestionis exitu absurdus
+              <lb ed="#A" n="29"/>fuisti.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2m1ww-Dd1e729">
+          <head xml:id="tstaed-a2m1ww-Hd1e731">Sectio 4</head>
+          <div xml:id="tstaed-a2m1ww-Dd1e733">
+            <head xml:id="tstaed-a2m1ww-Hd1e735">Whitakerus</head>
+            <p xml:id="tstaed-a2m1ww-d1e737">
+              <lb ed="#A" n="30"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e742">
+              <lb ed="#A" n="31"/><milestone ed="#A" unit="p" rend="indent"/> Tertium. Nullum eiusmodi publicum scriptum
+              <lb ed="#A" n="32"/>vel Propheticum vel Apostolicum proferri potest
+              <lb ed="#A" n="33"/>quod non sit in scripturae Canonem ab Ecclesia
+              re<lb ed="#A" n="34" break="no"/>ceptum.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2m1ww-Dd1e755">
+            <head xml:id="tstaed-a2m1ww-Hd1e757">Stapletonus</head>
+            <p xml:id="tstaed-a2m1ww-d1e759">
+              <pb ed="#A" n="272"/>
+              <lb ed="#A" n="1"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e766">
+              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> Haec tertia tua responsio, aliud nihil est quam
+              <lb ed="#A" n="3"/>temeraria praesumptio &amp; inanis confidentia seu
+              <lb ed="#A" n="4"/>iactantia potius qua ante victoriam canis
+              trium<lb ed="#A" n="5" break="no"/>phum. Quum enim ego in sequentibus varia
+              exem<lb ed="#A" n="6" break="no"/>pla proferam eorum quae tum Prophetae tum
+              Apo<lb ed="#A" n="7" break="no"/>stoli scripserint in Canonem non recepta, tu hoc
+              <lb ed="#A" n="8"/>loco praesumens &amp; confidens te illa exempla omnia
+              <lb ed="#A" n="9"/>refutare posse, affirmas generaliter nullum tale
+              <lb ed="#A" n="10"/>exemplum proferri posse. Atqui disputator egregie
+              <lb ed="#A" n="11"/>disputandi regulas, haec tua responsio bis violauit.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e791">
+              <lb ed="#A" n="12"/>Primum enim ordo disputandi vult vt quisquis
+              ad<lb ed="#A" n="13" break="no"/>uersus alterum disputans inferre vult
+              conclusio<lb ed="#A" n="14" break="no"/>nem vniuersaliter negantem, confutet omnes
+              par<lb ed="#A" n="15" break="no"/>ticulares instantias quae ab altero sunt allatae vt sic
+              <lb ed="#A" n="16"/>demum refutatis partibus inferat negationem
+              to<lb ed="#A" n="17" break="no"/>tius, &amp; remotis particularibus concludat
+              vniuersa<lb ed="#A" n="18" break="no"/>liter. Nunc tu ordine retrogrado &amp; heteroclito
+              con<lb ed="#A" n="19" break="no"/>tra me disputans audacter asseris conclusionem
+              <lb ed="#A" n="20"/>vniuersaliter negantem, necdum refutatis instantijs
+              <lb ed="#A" n="21"/>quae in exemplis per me adductis continentur.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e815">
+              De<lb ed="#A" n="22" break="no"/>nique prius concludis quam disputas. Sed hoc
+              au<lb ed="#A" n="23" break="no"/>daciae potius quam imperitiae imputabit fortasse
+              <lb ed="#A" n="24"/>quispiam, &amp; tu audax malis quam imperitus
+              <lb ed="#A" n="25"/>haberi.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e827">
+              <lb ed="#A" n="26"/><milestone ed="#A" unit="p" rend="indent"/> Istud vero alterum etiam crassae disputandi
+              insci<lb ed="#A" n="27" break="no"/>tiae merito imputabitur. Quid enim, si a me
+              prola<lb ed="#A" n="28" break="no"/>ta exempla defecerint? An proptere a nulla alia
+              pro<lb ed="#A" n="29" break="no"/>ferri poterunt? Quid si ego nullum scriptum vel
+              <lb ed="#A" n="30"/>Prophetae veteris vel Apostoli proferre possim
+              <lb ed="#A" n="31"/>quod in Canonem non sit receptum, an propterea
+              <lb ed="#A" n="32"/>vera erat tua generalis propositio quam pro tertia
+              <lb ed="#A" n="33"/>responsione quasi certum axioma &amp; indubitarum
+              <lb ed="#A" n="34"/>ponis, Nullum eiusmodi scriptum proferri posse? An
+              <lb ed="#A" n="35"/>ignoras vnica instantia, vniuersalem tuam
+              assertio<pb ed="#A" n="273"/><lb ed="#A" n="1" break="no"/>nem destrui? Aut ita te omnia vetera ac noua
+              per<lb ed="#A" n="2" break="no"/>uidisse &amp; perlustrasse confidis, vt compertissime
+              te<lb ed="#A" n="3" break="no"/>neas nullum tale scriptum proferri posse? Nescio
+              <lb ed="#A" n="4"/>an alij confidentiam hic tuam laudent. Ego certe
+              <lb ed="#A" n="5"/>tuam hic impudentiam satis mirari nequeo: nisi
+              <lb ed="#A" n="6"/>quod recordor, quod ignorantia audaces facit, &amp;
+              <lb ed="#A" n="7"/>equi lusci solent esse confidentiores.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e869">
+              <lb ed="#A" n="8"/><milestone ed="#A" unit="p" rend="indent"/> Sed &amp; illud obiter a te hoc loco quaerendum est,
+              <lb ed="#A" n="9"/>tur hic dicas. Nullum publicum scriptum proferri posse.
+              <lb ed="#A" n="10"/>Quid tu hic publicum vocas? an quod priuato
+              op<lb ed="#A" n="11" break="no"/>ponitur? vt priuata scripta si proferantur, nihil id
+              <lb ed="#A" n="12"/>contra tuam assertionem faciat; &amp; priuata quidem
+              <lb ed="#A" n="13"/>Prophetarum vel Apostolorum scripta in Cano
+              <lb ed="#A" n="14"/>nem non redacta, proferri posse non neges,
+              publi<lb ed="#A" n="15" break="no"/>cum vero aliquod proferri posse confidenter
+              per<lb ed="#A" n="16" break="no"/>neges? Atqui vir bone ego de publicis eorum
+              scri<lb ed="#A" n="17" break="no"/>ptis non magis hic disputo quam de priuatis, nec
+              <lb ed="#A" n="18"/>minus de priuatis quam de publicis: sed aliqua eos
+              <lb ed="#A" n="19"/>scripsisse affirmo (seu priuata seu publica perinde
+              <lb ed="#A" n="20"/>habeo) quae in Canonem non sunt recepta. Quum
+              <lb ed="#A" n="21"/>igitur mihi &amp; meo argumento respondes, ad meum
+              <lb ed="#A" n="22"/>&amp; argumenti mei sensum respondere debes. Etiam
+              <lb ed="#A" n="23"/>si nullum publicum eorum scriptum proferri
+              po<lb ed="#A" n="24" break="no"/>terit, sed priuatum tantum quod in Canonem
+              re<lb ed="#A" n="25" break="no"/>ceptum non fuerit, mea tamen firma stat
+              conclu<lb ed="#A" n="26" break="no"/>sio, qui affirmo aliqua talia eorum scripta fuisse; seu
+              <lb ed="#A" n="27"/>priuata seu publica illa fuerint. Cauillatoris inepti,
+              <lb ed="#A" n="28"/>&amp; disputatoris anxie labotantis atque in angustias
+              <lb ed="#A" n="29"/>redacti hoc est, quum aduersarij sententiam in
+              for<lb ed="#A" n="30" break="no"/>ma &amp; proprietate verborum refutare nequeat,
+              ali<lb ed="#A" n="31" break="no"/>quid de suo adijcere, aduersarioque affingere, quod
+              <lb ed="#A" n="32"/>illi refutationem reddat faciliorem. Laudet hic
+              <lb ed="#A" n="33"/>rursum fortasse aliquis ingenium tuum. At ego
+              mi<lb ed="#A" n="34" break="no"/>seriam &amp; infelicitatem tuam magis deploro, qui
+              <lb ed="#A" n="35"/>aliter respondere nequeas, nisi aduersarij tui
+              <pb ed="#A" n="274"/>
+              <lb ed="#A" n="1"/>sententiam aliquo modo corrumpas.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e938">
+              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> Sed haec tua adiectio eo fortasse tendit vt
+              priua<lb ed="#A" n="3" break="no"/>tas literas eos scripsisse non neges, in Canonem non
+              <lb ed="#A" n="4"/>redactas quia priuatae erant; quicquid vero
+              publi<lb ed="#A" n="5" break="no"/>ce in lucem dare &amp; omnibus legendum
+              propone<lb ed="#A" n="6" break="no"/>re voluerunt, illud non nisi diuinum semper fuisse
+              <lb ed="#A" n="7"/>deoque inter Canonicas scripturas relatum
+              affir<lb ed="#A" n="8" break="no"/>mas. Atqui iam ostendimus quasdam D. Pauli
+              epi<lb ed="#A" n="9" break="no"/>stolas priuatas ad Timotheum, Titum &amp;
+              Philemo<lb ed="#A" n="10" break="no"/>nem scriptas, vtcunque priuatae essent, in
+              Cano<lb ed="#A" n="11" break="no"/>nem tamen Ecclesiae iudicio receptas fuisse.
+              Dein<lb ed="#A" n="12" break="no"/>de quum existimet Augustinus veteres Prophetas
+              <lb ed="#A" n="13"/>aliqua scripsisse historica diligentia ad vbertatem
+              cogni<lb ed="#A" n="14" break="no"/>tionis, in Canonem tamen non redacta, nonne illa
+              <lb ed="#A" n="15"/>publica scripta fuerunt, in publicum data, &amp;
+              publi<lb ed="#A" n="16" break="no"/>ce ab omnibus legenda in lucem emissa sicut
+              caete<lb ed="#A" n="17" break="no"/>ra historica vnde rerum vberrima cognitio
+              hauria<lb ed="#A" n="18" break="no"/>tur? Quod ergo hic publicum adiecisti, vt contra
+              <lb ed="#A" n="19"/>meam sententiam impertinenter, &amp; fallaciter, ita
+              <lb ed="#A" n="20"/>quoad rem ipsam imperite &amp; absurde adiecisti.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2m1ww-Dd1e985">
+          <head xml:id="tstaed-a2m1ww-Hd1e987">Sectio 5</head>
+          <div xml:id="tstaed-a2m1ww-Dd1e989">
+            <head xml:id="tstaed-a2m1ww-Hd1e991">Whitakerus</head>
+            <p xml:id="tstaed-a2m1ww-d1e993">
+              <lb ed="#A" n="21"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e998">
+              <lb ed="#A" n="22"/><milestone ed="#A" unit="p" rend="indent"/> Sed Stapletonus probat multa huiusmodi fuisse
+              <lb ed="#A" n="23"/>scripta tum Prophetarum tum Apostolorum quae
+              <lb ed="#A" n="24"/>in Canonem nunquam recepta sunt. A Samuele
+              <lb ed="#A" n="25"/>(inquit) Nathan &amp; Gad scripta sunt gesta Dauidis
+              <lb ed="#A" n="26"/>vt patet i. paralip. cap. vlt. At hi libri iam
+              Canoni<lb ed="#A" n="27" break="no"/>ci, non sunt. Ergo in Ecclesiae arbitrio positum est
+              <lb ed="#A" n="28"/>sacrae scripturae libros vel pro Canonicis suscipere,
+              <lb ed="#A" n="29"/>vel vt Apocryphos respuere &amp; reijcere.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2m1ww-Dd1e1020">
+            <head xml:id="tstaed-a2m1ww-Hd1e1022">Stapletonus</head>
+            <p xml:id="tstaed-a2m1ww-d1e1024">
+              <lb ed="#A" n="30"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1029">
+              <lb ed="#A" n="31"/><milestone ed="#A" unit="p" rend="indent"/> Monendus semper es vt aduersarij tui
+              sententi<lb ed="#A" n="32" break="no"/>am, maxime quum conclusionem eius te proferte
+              <lb ed="#A" n="33"/>ais, bona fide repetas: Sed quis a te bonam fidem
+              <lb ed="#A" n="34"/>expectet, in quo nulla fides est? Nunquam apud me
+              <lb ed="#A" n="35"/>legisti, in Ecclesiae arbituuo positum esse sacrae Scripturae
+              li<pb ed="#A" n="275"/><lb ed="#A" n="1" break="no"/>bros vel pro Canonicis suscipere vel vt apocryphos
+              respu<lb ed="#A" n="2" break="no"/>re &amp; rejcere. Hoc enim dupliciter falsum esse neme
+              <lb ed="#A" n="3"/>est qui non videat. Nec enim vel in Ecclesiae
+              arbitri<lb ed="#A" n="4" break="no"/>positum est quid pro scriptura Canonica
+              suscipia<lb ed="#A" n="5" break="no"/>tur quid non, quasi pro suo beneplacito suaeque
+              <lb ed="#A" n="6"/>voluntatis arbitrio rem tantam definiat; sed ab Eclesiae
+              <lb ed="#A" n="7"/>iudicio, authoritate, testimonio res tanta quoad nos
+              <lb ed="#A" n="8"/>nostramque acceptationem pendet: nec in ipso
+              Ec<lb ed="#A" n="9" break="no"/>clesiae iudicio atque authoritate hoc positum est,
+              <lb ed="#A" n="10"/>n S. Scripturae libros vel pro Canonicis suscipiat vel vt
+              Apo<lb ed="#A" n="11" break="no"/>cryphos reijciat. Si enim S. scripturae libri sunt, non es
+              <lb ed="#A" n="12"/>in eius potestate eos reijcere aut respuere, (ho
+              <lb ed="#A" n="13"/>enim ab Ecclesia Dei fieri implicat contradictio
+              <lb ed="#A" n="14"/>nem in adiecto) sed in eius potestate est eos pro
+              hu<lb ed="#A" n="15" break="no"/>iusmodi nobis commendare; eos quod ad S. scri
+              <lb ed="#A" n="16"/>pturae libros perineant, sua grauissima
+              authorita<lb ed="#A" n="17" break="no"/>te attestari. Tu autem homo minime malus ita rem
+              <lb ed="#A" n="18"/>narras, quasi in libris Canonicis discernendis,
+              Ec<lb ed="#A" n="19" break="no"/>clesia suo solo arbitrio ac beneplacito vteretur, &amp;
+              <lb ed="#A" n="20"/>quidem ita vt ipsos S. scripturae libros pro eodem
+              <lb ed="#A" n="21"/>suo arbitrio, si ita ei videatur, respuere atque
+              reijce<lb ed="#A" n="22" break="no"/>re: &amp; hoc totum ais me concludere.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1092">
+              <lb ed="#A" n="23"/><milestone ed="#A" unit="p" rend="indent"/> Vt quid ita perpetuo mentiris professor
+              egre<lb ed="#A" n="24" break="no"/>gie? nisi quod omnibus compertissimum esse
+              cu<lb ed="#A" n="25" break="no"/>pis te esse, non doctorem veritatis qualem tua
+              <lb ed="#A" n="26"/>professio loquitur, sed magistrum mendacem, quales
+              <lb ed="#A" n="27"/>omnes haereticos magistros esse D. Petrus
+              pronun<lb ed="#A" n="28" break="no"/>ciat. Nempe memineras antiquius te haereticum
+              <lb ed="#A" n="29"/>fuisse, quam doctorem aut professorem Regium.
+              <lb ed="#A" n="30"/>Sic igitur doctorem agere vis, vt tamen haeretici
+              <lb ed="#A" n="31"/>partes nunquam intermittas. Sic opinor. Hoc
+              <lb ed="#A" n="32"/>enim modo &amp; consequenter disputas.
+              Doctri<lb ed="#A" n="33" break="no"/>nam enim ac religionem mendacissimam si
+              stre<lb ed="#A" n="34" break="no"/>nue mentiendo tuearis, doctrinae tuae
+              congruen<lb ed="#A" n="35" break="no"/>ter doces: vt sicut Apostolus loquebatur non in dadis
+              <pb ed="#A" n="276"/>
+              <lb ed="#A" n="1"/>himdna sapientia verbis, sad in doctrina Spiritus piritua
+              <lb ed="#A" n="2"/>libus spiritualia comparando, sic tu e contra loquaris
+              <lb ed="#A" n="3"/>non in doctrina Spiritus, quae doctrina veritatis
+              <lb ed="#A" n="4"/>est, sed in doctis humanae sapientiae verbis, quae
+              <lb ed="#A" n="5"/>mendax &amp; fallax philosophorum &amp; oratorum
+              sa<lb ed="#A" n="6" break="no"/>pientia fuit, tuis videlicet mendacijs
+              menda<lb ed="#A" n="7" break="no"/>cem doctrinam comparando. Sic oportuit
+              tene<lb ed="#A" n="8" break="no"/>bras luci &amp; lucem tenebris contraria esse. Quod
+              <lb ed="#A" n="9"/>ego hoc loco verbis paulo pluribus vrgeo, vt si
+              ite<lb ed="#A" n="10" break="no"/>rum rescribere libeat, abistis crassis mendacijs
+              ab<lb ed="#A" n="11" break="no"/>stineas, &amp; aduersarij tui sententiam quam
+              impu<lb ed="#A" n="12" break="no"/>gnare vis, fideliter referas; nec ei falsa &amp; <foreign xml:lang="grc">ἀσυσατα</foreign>,
+              <lb ed="#A" n="13"/>vt hic fecisti impingas.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2m1ww-Dd1e1159">
+          <head xml:id="tstaed-a2m1ww-Hd1e1161">Sectio 6</head>
+          <div xml:id="tstaed-a2m1ww-Dd1e1163">
+            <head xml:id="tstaed-a2m1ww-Hd1e1165">Whitakerus</head>
+            <p xml:id="tstaed-a2m1ww-d1e1167">
+              <lb ed="#A" n="14"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1172">
+              <lb ed="#A" n="15"/><milestone ed="#A" unit="p" rend="indent"/> Respondeo eo loco sacram historiam primi &amp;
+              <lb ed="#A" n="16"/>secundi Samuelis intelligi, contextam a tribus
+              il<lb ed="#A" n="17" break="no"/>lis prophetis, Samuele, Nathano, &amp; Gad, quam
+              <lb ed="#A" n="18"/>Stapletonus imprudens Canonicam esse negat.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1184">
+              <lb ed="#A" n="19"/><milestone ed="#A" unit="p" rend="indent"/> Certum est enim non fuisse hos ab vno
+              Samue<lb ed="#A" n="20" break="no"/>le ambos conscriptos, quia Samuel mortuus est
+              <lb ed="#A" n="21"/>ante finem primi libri. Hos vero libros Ecclesia
+              <lb ed="#A" n="22"/>semper pro Canonicis agnouit. Stapletonus vero
+              <lb ed="#A" n="23"/>putat aliam quandam historiam ab illis eximijs
+              <lb ed="#A" n="24"/>Prophetis elaboratam designari; quod nullo
+              ar<lb ed="#A" n="25" break="no"/>gumento probari potest.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2m1ww-Dd1e1204">
+            <head xml:id="tstaed-a2m1ww-Hd1e1206">Stapletonus</head>
+            <p xml:id="tstaed-a2m1ww-d1e1208">
+              <lb ed="#A" n="26"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1213">
+              <lb ed="#A" n="27"/><milestone ed="#A" unit="p" rend="indent"/> Audacem te tua ignorantia facit. Nullo (inquis)
+              <lb ed="#A" n="28"/>argumento probari potest, aliam quandam
+              histo<lb ed="#A" n="29" break="no"/>riam praeter primum &amp; secundum Samuelis, ab
+              ex<lb ed="#A" n="30" break="no"/>imijs illis Prophetis, Samuele, Gad, &amp; Nathano
+              ela<lb ed="#A" n="31" break="no"/>boratam, in illis scripturae verbis 1. Paralip. vltimo
+              <lb ed="#A" n="32"/>designari. At vide quam id e proximo probem,
+              <lb ed="#A" n="33"/>quam facile, quam euidenter ex ipsis scripturae
+              ver<lb ed="#A" n="34" break="no"/>bis in loco a me citato. Sic enim in illo cap. vltimo
+              <lb ed="#A" n="35"/>libro 1. Paralip. legimus. Gaesta antem Dauidis Regi
+              <pb ed="#A" n="277"/>
+              <lb ed="#A" n="1"/>prira &amp; nouissima scripta sunt in libro Samuelis videntis
+              <lb ed="#A" n="2"/>&amp; in libro Nathan Prophetae, atque in volumine Gad v
+              <lb ed="#A" n="3"/>dentis, vniuersique regni eius &amp; fortitudinis, &amp; temporul
+              <lb ed="#A" n="4"/>quae transierunt sub eo, siue in Israel, siue in cunctis regni
+              <lb ed="#A" n="5"/>terarum. Haec ibi. Iam quaero abs te Doctor indo
+              <lb ed="#A" n="6"/>cte, in primo &amp; secundo Samuelis ostende vel vna
+              <lb ed="#A" n="7"/>quampiam rem gestam eorum temporum quae
+              transie<lb ed="#A" n="8" break="no"/>runt sub Dauid in cunctis regnis terrarum extra ipsum
+              <lb ed="#A" n="9"/>Israel. Dicit enim scriptura istos eximios
+              Prophe<lb ed="#A" n="10" break="no"/>tas huiusmodi historiam scripsisse in qua
+              contine<lb ed="#A" n="11" break="no"/>entur res gestae non solam ipsius Dauidis in Israel,
+              <lb ed="#A" n="12"/>ed etiam sub Dauidis tempore extra Israel.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1264">
+              Ta<lb ed="#A" n="13" break="no"/>metsi enim verba illa in cunctis regnis terrarum non
+              <lb ed="#A" n="14"/>est necesse ita rigide accipere, vt plane totius orbis
+              <lb ed="#A" n="15"/>regna significent, necessario tamen aliqua regna
+              si<lb ed="#A" n="16" break="no"/>gnificare debent extra Israel, id est, extra totum
+              po<lb ed="#A" n="17" break="no"/>pulum Israe liticum, omnemque alium populum
+              <lb ed="#A" n="18"/>ni Dauidi subiectum. Dicit enim textus. Siue in
+              <lb ed="#A" n="19"/>Israel, siue in cunctis regnis terrarum. Nunc in primo &amp;
+              <lb ed="#A" n="20"/>secundo Samuelis non aliae res gestae describuntur,
+              <lb ed="#A" n="21"/>quam quae in ipso Israele acciderunt, &amp; ab ipso
+              <lb ed="#A" n="22"/>Dauide gestae sunt. Aliam igitur quandam
+              histo<lb ed="#A" n="23" break="no"/>nam, horum prophetarum vel alicuius eorum
+              in<lb ed="#A" n="24" break="no"/>telligit hic scripturae locus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1293">
+              <lb ed="#A" n="25"/><milestone ed="#A" unit="p" rend="indent"/> Rursum idem probo. alio argumento, ab
+              He<lb ed="#A" n="26" break="no"/>breorum doctorum testimonio, quod his verbis in
+              <lb ed="#A" n="27"/>sua Bibliotheca Sixtus Senensis refert. Gad
+              prophe<lb ed="#A" n="28" break="no"/>ta Hebraice TNIS, Gad Propheta videns
+              <lb ed="#A" n="29"/>Dauidis, composuit copiosissimam de vita Dauidis
+              <lb ed="#A" n="30"/>regis, ac de rebus ipsius tempore vbique terrarum gestis
+              <lb ed="#A" n="31"/>miuersalem historiam, quae in fine prioris libri
+              Para<lb ed="#A" n="32" break="no"/>lipomenon recensetur. Hanc vniuersalem historiam
+              <lb ed="#A" n="33"/>non dices opinor in 1. &amp; 2. Samuelis contineri: aut
+              <lb ed="#A" n="34"/>litam esse velis impudens vt dicas, tuae impudentiae
+              <lb ed="#A" n="35"/>socium non habebis.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1321">
+              <pb ed="#A" n="278"/>
+              <lb ed="#A" n="1"/><milestone ed="#A" unit="p" rend="indent"/> Tertio idem probo testimonio &amp; authoritate S.
+              <lb ed="#A" n="2"/>Augustini, qui hac de te ita scribit. Nec mirum videri
+              <lb ed="#A" n="3"/>debet quod suspecta habeantur, quae sub tantae antiquitatis
+              <lb ed="#A" n="4"/>nomine proferuntur (loquitur de quibusdam scriptis
+              <lb ed="#A" n="5"/>Enoch &amp; Noc, quae a quibusdam haereticis etiam
+              <lb ed="#A" n="6"/>tunc proferebantur) quandoquidem in ipsa historia Re
+              <lb ed="#A" n="7"/>gum Iudae, &amp; regum Israel, quae res gestas continet, de
+              qui<lb ed="#A" n="8" break="no"/>bus eidem scripturae Canonicae credimus, commemorantur
+              <lb ed="#A" n="9"/>plurima quae ibi non explicantur, &amp; in libris alijs inueniri
+              <lb ed="#A" n="10"/>dicuntur quos Propheta scripserunt, &amp; alicubi eorum
+              quo<lb ed="#A" n="11" break="no"/>que prophetarum nomina non tacentur: nec tamen
+              inue<lb ed="#A" n="12" break="no"/>muntur in Canone quem populus Dei recepit. Haec ibi
+              <lb ed="#A" n="13"/>August. &amp; tum in ipsius libri margine, tum a
+              Ludo<lb ed="#A" n="14" break="no"/>uico Viue scholiaste, locus iste 1. Paralip. cap. 29.
+              <lb ed="#A" n="15"/>notatur: in biblijs quoque diuersis ex editione
+              Re<lb ed="#A" n="16" break="no"/>nati Benedicti vestri Crispini, &amp; Vatabli ad illa
+              scri<lb ed="#A" n="17" break="no"/>pturae verba in margine annotatur, Libri Nathan &amp;
+              <lb ed="#A" n="18"/>Gad prophetarum, qui non extant. Adeo omnium
+              ha<lb ed="#A" n="19" break="no"/>ctenus lectorum iudicio, locus ille a me citatus, non
+              <lb ed="#A" n="20"/>de primo &amp; secundo Samuelis, sed de distinctis
+              li<lb ed="#A" n="21" break="no"/>bris horum prophetarum qui in Canone (vt
+              Augusti<lb ed="#A" n="22" break="no"/>nus ait) non inueniuntur, loquitur
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1374">
+              <lb ed="#A" n="23"/><milestone ed="#A" unit="p" rend="indent"/> Sed &amp; hanc esse communem positionem, seu
+              <lb ed="#A" n="24"/>doctorum sententiam notauit in hunc locum
+              Ni<lb ed="#A" n="25" break="no"/>colaus Lyranus, &amp; post eum accuratissimus
+              scriptu<lb ed="#A" n="26" break="no"/>rarum interpres, Alfonsus Tostatus Abulensis
+              Epi<lb ed="#A" n="27" break="no"/>scopus: qui &amp; cur in Canone non inueniantur, hanc
+              <lb ed="#A" n="28"/>causam adfert. Quia (inquit) libri Nathan &amp; Gad
+              <lb ed="#A" n="29"/>continebant curiose omnia gesta Dauid, multaque in laudem
+              <lb ed="#A" n="30"/>Dauid dicebant, qui scribendi modus non conuenit sacra
+              <lb ed="#A" n="31"/>scripturae, vtpote quae non intendit certos homines laudare
+              <lb ed="#A" n="32"/>historicorum more, sed in Dei laudem &amp; ad instructionem
+              <lb ed="#A" n="33"/>nostram omnia narrat, ideo illorum libri in Canonem non
+              <lb ed="#A" n="34"/>sunt recepti. Haec ille.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1404">
+              Ad hos quoque accedit rerum
+              <lb ed="#A" n="35"/>Hebraicarum peritissimus scriptor, Hieronymus
+              <pb ed="#A" n="279"/>
+              <lb ed="#A" n="1"/>ab Oleastro in praefat. de numero librorum
+              sacro<lb ed="#A" n="2" break="no"/>tum, comment. in Genes. praefixa. Atque haec
+              qui<lb ed="#A" n="3" break="no"/>dem argumenta mea sunt, quibus satis constare
+              <lb ed="#A" n="4"/>potest, libros illos Nathan &amp; Gad, de quibus hic
+              <lb ed="#A" n="5"/>locus scripturae meminit, aliam quandam historiam
+              <lb ed="#A" n="6"/>fuisse, praeter primum &amp; secundum Samuelis: teme
+              <lb ed="#A" n="7"/>reque &amp; ignoranter a te assertum fuisse, nullo hoc
+              ar<lb ed="#A" n="8" break="no"/>gumento probari posse.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1428">
+              <lb ed="#A" n="9"/><milestone ed="#A" unit="p" rend="indent"/> Nunc autem tu VVhitakere quo demum
+              argu<lb ed="#A" n="10" break="no"/>mento probas, libros istos Samuelis, Nathan &amp; Gad,
+              <lb ed="#A" n="11"/>historiam illam esse, quae nunc primus &amp; secundus
+              <lb ed="#A" n="12"/>Samuelis dicuntur. Audiamus Professoris Regij
+              <lb ed="#A" n="13"/>praeclarum argumentum. Certum est enim (inquit)
+              <lb ed="#A" n="14"/>non fuisse hos ab vno Samuele ambos conscriptos, quia
+              Sa<lb ed="#A" n="15" break="no"/>nuel mortuus est ante finem primi libri. Haec tu. Atqui
+              <lb ed="#A" n="16"/>disputator egregie a quo loco topico hoc tuum
+              fi<lb ed="#A" n="17" break="no"/>culneum ducitur argumentum? Quae te disserend
+              <lb ed="#A" n="18"/>ratio docuit ab vno particulari negato alterum par
+              <lb ed="#A" n="19"/>ticulate concludere absque sufficienti diuisione?
+              <lb ed="#A" n="20"/>Samuel (inquis) ambos conscribere non potuit:
+              er<lb ed="#A" n="21" break="no"/>go Nathan &amp; Gad reliqua post mortem Samuelis
+              <lb ed="#A" n="22"/>scripserunt. An vero praeter illos duos nemo erat
+              <lb ed="#A" n="23"/>qui reliqua post mortem Samuelis scribere posset?
+              <lb ed="#A" n="24"/>An alios prophetas aut scriptores Israel non habuit?
+              <lb ed="#A" n="25"/>Vis tui argumenti absurditatem plane puerilem
+              vi<lb ed="#A" n="26" break="no"/>dere? Docebo in simili. Certum est Guilielmum
+              <lb ed="#A" n="27"/>VVhitakerum omnibus collegijs Academiae
+              Can<lb ed="#A" n="28" break="no"/>tabrigiensis vnum &amp; solum non praeesse: ergo
+              reli<lb ed="#A" n="29" break="no"/>quis collegijs Guilielmus Fulc &amp; Ioannes
+              VVhit<lb ed="#A" n="30" break="no"/>gist praefuerunt. Quis Cantabrigiensis, imo quis
+              <lb ed="#A" n="31"/>fere rationalis homo hoc stultissimum argumentum
+              <lb ed="#A" n="32"/>non irrideret? quis non videt, multos alios &amp;
+              ma<lb ed="#A" n="33" break="no"/>gnos in Academia Cantabrigiensi viros alijs
+              colle<lb ed="#A" n="34" break="no"/>gijs praeesse potuisse? Tale prorsus tuum est
+              atgu<lb ed="#A" n="35" break="no"/>nentum doctor indocte
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1490">
+              <pb ed="#A" n="280"/>
+              <lb ed="#A" n="1"/><milestone ed="#A" unit="p" rend="indent"/> At nunc vide &amp; expende bene professor
+              haereti<lb ed="#A" n="2" break="no"/>ce, an ego qualiscunque professor, certe
+              Catholi<lb ed="#A" n="3" break="no"/>cus, &amp; Regis Catholici, &amp; in Academia
+              constantis<lb ed="#A" n="4" break="no"/>sime Catholica, firmius tibi argumentum proferam,
+              <lb ed="#A" n="5"/>quo probem hos duos libros, primum &amp; secundum
+              <lb ed="#A" n="6"/>samuelis, vel vt alij loquuntur, primum &amp;
+              secun<lb ed="#A" n="7" break="no"/>dum Regum, nec a Samuele, nec a Nathan aut Gad
+              <lb ed="#A" n="8"/>conscriptos fuisse. Argumentum sane tibi
+              profe<lb ed="#A" n="9" break="no"/>ram ex ipsa scriptura sacra atque adeo ex his libris
+              <lb ed="#A" n="10"/>de quibus nunc agitur desumptum. In primo libro
+              <lb ed="#A" n="11"/>cap. 9 sic legimus. Olim in Israel sic loquebatur
+              vnus<lb ed="#A" n="12" break="no"/>quisque vadens consulere Deum. Venite &amp; eamus ad
+              vi<lb ed="#A" n="13" break="no"/>dentem. Qui enim propheta dicitur hodie, vocabatur olim
+              <lb ed="#A" n="14"/>videns. Haec ibi: ex quibus sic argumentor. Authori
+              <lb ed="#A" n="15"/>horum librorum tempus illud quo Saul
+              ascende<lb ed="#A" n="16" break="no"/>bat ad Samuel, erat tempus antiquum. Dicit enim.
+              <lb ed="#A" n="17"/>Olim sic loquebatur vnusquisque. Et iterum: Olim
+              voca<lb ed="#A" n="18" break="no"/>batur videns, qui nunc dicitur propheta. Olim autem
+              <lb ed="#A" n="19"/>non dicitur, nisi quod a praesenti tempore longe
+              di<lb ed="#A" n="20" break="no"/>stat; Antiquum quoque tempus esse debuit, post
+              <lb ed="#A" n="21"/>quod vsitatus loquendi mos, idque in re vulgari
+              <lb ed="#A" n="22"/>(quotidianus enim erat de Prophetis sermo)
+              muta<lb ed="#A" n="23" break="no"/>ri potuit. Atqui Samueli, Nathan &amp; Gad, hoc
+              tem<lb ed="#A" n="24" break="no"/>pus, quo ad Samuelem ascendit Saul quaerens
+              asi<lb ed="#A" n="25" break="no"/>nas patris, antiquum esse non potuit, qui eodem
+              <lb ed="#A" n="26"/>tempore vixerunt. Non ergo Samuel, Nathan aut
+              <lb ed="#A" n="27"/>Gad horum librorum authores fuerunt, sed aliquis
+              <lb ed="#A" n="28"/>propheta illis posterior: &amp; quidem ita posterior, vt
+              <lb ed="#A" n="29"/>vulgaris loquendi modus in re maxime vulgari
+              <lb ed="#A" n="30"/>mutatus fuerit.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1561">
+              Rursum eodem libro cap. 27. sic
+              <lb ed="#A" n="31"/>legimus: Agebat Dauid praedas de Iessuri &amp; Gezrae &amp; de
+              <lb ed="#A" n="32"/>Amalecitis. Hi enim vagi habitabant in terra antiquitus
+              <lb ed="#A" n="33"/>euntibus Survsque ad terram AEgypti. Qui ergo hos
+              li<lb ed="#A" n="34" break="no"/>bros scripsit, tam diu post Dauidis tempora scripsit,
+              <lb ed="#A" n="35"/>vt ea illi antiqua tempora fuerint, &amp; in antiquitatis
+              <pb ed="#A" n="281"/>
+              <lb ed="#A" n="1"/>testimonium loca tunc quum scriberet cultissima
+              <lb ed="#A" n="2"/>&amp; frequentia, ipso Dauidis tempore inculta
+              fue<lb ed="#A" n="3" break="no"/>rint &amp; vaga.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1584">
+              Quare horum librorum authorem
+              <lb ed="#A" n="4"/>leremiam prophetam fuisse docet Alfonsus
+              To<lb ed="#A" n="5" break="no"/>status in Prologo lib. 3. Regum. Sane libros
+              Re<lb ed="#A" n="6" break="no"/>gum a Ieremia scriptos fuisse censet Rabanus.
+              <lb ed="#A" n="7"/>Samuelis libri vocantur quia ab ipso Samuele
+              eius<lb ed="#A" n="8" break="no"/>que &amp; ortu &amp; rebus gestis orditur historia, sicuti
+              <lb ed="#A" n="9"/>Genesis &amp; Exodus vocantur duo primi
+              Penta<lb ed="#A" n="10" break="no"/>teucheos libri, quia eorum librorum initia de
+              re<lb ed="#A" n="11" break="no"/>rum omnium generatione, &amp; de populi Israelitici
+              <lb ed="#A" n="12"/>exitu de Aegypto tractant, etsi vtriusque libri
+              pro<lb ed="#A" n="13" break="no"/>gessus aliam longe materiam contineant, sicuti
+              <lb ed="#A" n="14"/>x illi duo libri Samuelis dicti in ipso historiae
+              pro<lb ed="#A" n="15" break="no"/>ressu de rebus gestis Dauidis &amp; Saul, non Samue
+              <lb ed="#A" n="16"/>lis narrant. Quae quum ita sint, vides quam tua te
+              <lb ed="#A" n="17"/>norantia audacem, quam tua te contradicendi
+              <lb ed="#A" n="18"/>libido ineptum fecerit. Quod tu nullo argumento
+              <lb ed="#A" n="19"/>probari posse dixeras, vides iam pluribus argumentis
+              <lb ed="#A" n="20"/>confirmatum. Quod tu vno argumento probare
+              <lb ed="#A" n="21"/>voluisti, vides &amp; ridiculo tuo argumento
+              proba<lb ed="#A" n="22" break="no"/>tum non fuisse, &amp; alijs a nobis prolatis argumentis
+              <lb ed="#A" n="23"/>euidenter refutari. Nunc ad alia.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2m1ww-Dd1e1632">
+          <head xml:id="tstaed-a2m1ww-Hd1e1634">Sectio 7</head>
+          <div xml:id="tstaed-a2m1ww-Dd1e1636">
+            <head xml:id="tstaed-a2m1ww-Hd1e1638">Whitakerus</head>
+            <p xml:id="tstaed-a2m1ww-d1e1640">
+              <lb ed="#A" n="24"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1645">
+              <lb ed="#A" n="25"/><milestone ed="#A" unit="p" rend="indent"/> Secundo dicit Salomonis res gestas a Nathano
+              <lb ed="#A" n="26"/>Ahia, &amp; Ieddone literis mandatas fuisse, vt patet
+              <lb ed="#A" n="27"/>2. Paralip. 29. 9. Respondeo illam historiam hoc
+              lo<lb ed="#A" n="28" break="no"/>co significari, quae habetur 1. lib. Reg. aut si alia
+              <lb ed="#A" n="29"/>historia intelligatur, quo modo probat eandem
+              <lb ed="#A" n="30"/>quum extaret, Canonicam authoritatem non
+              <lb ed="#A" n="31"/>habuisse?
+            </p>
+          </div>
+          <div xml:id="tstaed-a2m1ww-Dd1e1665">
+            <head xml:id="tstaed-a2m1ww-Hd1e1667">Stapletonus</head>
+            <p xml:id="tstaed-a2m1ww-d1e1669">
+              <lb ed="#A" n="32"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1674">
+              <lb ed="#A" n="33"/><milestone ed="#A" unit="p" rend="indent"/> Egregia vero responsio, quae in quo subsistat
+              <lb ed="#A" n="34"/>nescit. Aut hoc aut illud respondere te ais; &amp; sic
+              <lb ed="#A" n="35"/>nec hoc nec illud respondere audes. Sed huic tuae
+              <pb ed="#A" n="282"/>
+              <lb ed="#A" n="1"/>dubiae &amp; fluctuanti responsioni oppono certam
+              <lb ed="#A" n="2"/>doctorum virorum assertionem, ac imprimis S.
+              <lb ed="#A" n="3"/>Athanasij qui in fine Synopseos totius S.
+              Scriptu<lb ed="#A" n="4" break="no"/>rae quam scripsit hunc postremum titulum ponit.
+              <lb ed="#A" n="5"/>De his scriptis quae in sacrorum bibliorum Scriptura
+              com<lb ed="#A" n="6" break="no"/>memorantur quidem, sed nusquam inueniuntur. Moxque
+              <lb ed="#A" n="7"/>talia scripta his verbis enumerat. Qui Nathan, Addo,
+              <lb ed="#A" n="8"/>Achiae Silonitae, Semaei, &amp; Iehu in libro Regum; libri esse
+              <lb ed="#A" n="9"/>cribuntur, non habentur. Haec ille de authoribus, de
+              <lb ed="#A" n="10"/>quibus nunc est quaestio. Mox alia enumerat
+              <lb ed="#A" n="11"/>scripta quae postea proferemus. Quos ergo libros
+              <lb ed="#A" n="12"/>tu in primo Regum extare affirmas, hos nusquam
+              <lb ed="#A" n="13"/>extare affirmat Athanasius. Vtri magis credendum
+              <lb ed="#A" n="14"/>sit, iudicet Lector. Accedunt ad Athanasij
+              senten<lb ed="#A" n="15" break="no"/>tentiam clarissimi scripturarum interpretes,
+              Al<lb ed="#A" n="16" break="no"/>fonsus Tostatus, &amp; Hieronymus ab Oleastro,
+              lo<lb ed="#A" n="17" break="no"/>cis citatis, &amp; Nicolaus Lyranus in hunc locum: &amp;
+              <lb ed="#A" n="18"/>Sixtus Senensis in sua bibliotheca his verbis: Iddo
+              <lb ed="#A" n="19"/>siue Addo videns conscripsit Chazoth, hoc est, de risionibus
+              <lb ed="#A" n="20"/>siue diuinationibus aduersus Ietoboam, regem Israel,
+              volu<lb ed="#A" n="21" break="no"/>men vnum, in quo multa de rebus a Salomone gestis
+              imimi<lb ed="#A" n="22" break="no"/>scuit: item de his quae a Roboam rege Hierosolymitano tam
+              <lb ed="#A" n="23"/>bello quam pace facta sunt, volumen alterum, Ad haec etiam
+              <lb ed="#A" n="24"/>addidit Midrasch, hoc est, commentarios de factis dictisque
+              <lb ed="#A" n="25"/>memorabilibus Abiae regis Iuda, accuratissima diligentia
+              <lb ed="#A" n="26"/>digestos. Citantur haec volumina in 2. Paralip. cap. 9. 12. &amp;
+              <lb ed="#A" n="27"/>13. De Achia quoque Silonita idem author ita
+              <lb ed="#A" n="28"/>scribit. Scripsit vates hic de rebus a Rege Salomone gestis
+              <lb ed="#A" n="29"/>librum vnum, cuius mentionem facit secundus liber
+              sacro<lb ed="#A" n="30" break="no"/>rum annalium cap. 9. De Nathan quoque propheta
+              <lb ed="#A" n="31"/>his verbis ait. Nathan longo tandem senio confectus
+              de<lb ed="#A" n="32" break="no"/>cessit, rclictis ad posteros duobus historiae voluminibus:
+              quo<lb ed="#A" n="33" break="no"/>rum priore Dauidis Regis gesta, posteriore vero Salomonis
+              <lb ed="#A" n="34"/>acta conscripserat. Meminit horum voluminum primus
+              li<lb ed="#A" n="35" break="no"/>ber Paralip. cap. vltim. &amp; secundus Paralip. cap. 9. Non
+              <pb ed="#A" n="283"/>
+              <lb ed="#A" n="1"/>ergo historiam quae primo libro Regum habetur, vt
+              <lb ed="#A" n="2"/>tu affirmas, sed distincta volumina in sacro
+              scri<lb ed="#A" n="3" break="no"/>pturarum Canone non comprehensa, ille locus 2.
+              <lb ed="#A" n="4"/>Paralip. 9. a me citatus commemorat.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1773">
+              <lb ed="#A" n="5"/><milestone ed="#A" unit="p" rend="indent"/> Deinde quod me interrogas quomodo probem. si
+              <lb ed="#A" n="6"/>lia historia hic designatur, eandem quum extaret
+              Cano<lb ed="#A" n="7" break="no"/>nicam authoritatem non habuisse, annon perinde mihi
+              <lb ed="#A" n="8"/>facile est te vicissim interrogare, ququomodo probes
+              <lb ed="#A" n="9"/>eam historiam, quum extaret Canonicam
+              autho<lb ed="#A" n="10" break="no"/>ritatem habuisse? Id enim longe aequius a te
+              in<lb ed="#A" n="11" break="no"/>terrogari posset, quum ad negatiuam
+              propositio<lb ed="#A" n="12" break="no"/>nem probandam nemo in iudicijs cogatur, sed in
+              <lb ed="#A" n="13"/>iffirmatiuis probandis omnis concertatio
+              verse<lb ed="#A" n="14" break="no"/>tur.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1798">
+              Huic tamen interrogationi tuae respondere
+              <lb ed="#A" n="15"/>acillimum est: huiusmodi prophetarum scripta
+              <lb ed="#A" n="16"/>Canonicam authoritatem non habuisse ex eo
+              <lb ed="#A" n="17"/>probabiliter constare, quod interierint penitus
+              <lb ed="#A" n="18"/>ideo autem interijsse, quia non ex inspiratione diuina
+              <lb ed="#A" n="19"/>ad religionis authoritatem, sed ex historica diligentia ad
+              <lb ed="#A" n="20"/>cognitionis vbertatem, vt scripsit Augustinus, nec ad
+              <lb ed="#A" n="21"/>Deilaudem &amp; aliorum instructionem stilo
+              sim<lb ed="#A" n="22" break="no"/>plici, sed ad ipsorum hominum commendatio.
+              <lb ed="#A" n="23"/>nem accurate &amp; curiose scripta sunt, vt Tostatu
+              <lb ed="#A" n="24"/>notauit.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1823">
+              Multo sane probabilius est dicere
+              huius<lb ed="#A" n="25" break="no"/>modi libros in Canonem nunquam recepto
+              <lb ed="#A" n="26"/>fuisse postquam ita penitus iam interierint, quan
+              <lb ed="#A" n="27"/>in Canonem receptos fuisse antequam
+              interie<lb ed="#A" n="28" break="no"/>rint. Hoc enim posterius contra illam Dei
+              proui<lb ed="#A" n="29" break="no"/>dentiam facit, quae in rebus ad salutem vel
+              neces<lb ed="#A" n="30" break="no"/>sarijs vel plurimum conducentibus nunquam deest.
+              <lb ed="#A" n="31"/>quum res huiusmodi vel potissimum, sit
+              Canoni<lb ed="#A" n="32" break="no"/>carum scripturarum conseruatio: tuo inaxime
+              <lb ed="#A" n="33"/>VVhitakere tuorumque iudicio, qui Canonicas
+              <lb ed="#A" n="34"/>scripturas vnicam &amp; sufficientissimam totius
+              ve<lb ed="#A" n="35" break="no"/>ritatis &amp; doctrinae normam ac regulam esse vultis
+              <pb ed="#A" n="284"/>
+              <lb ed="#A" n="1"/>Hinc enim sequeretur, deperditis libris olim in
+              <lb ed="#A" n="2"/>Canonem receptis, aliquam quoque necessariae
+              ve<lb ed="#A" n="3" break="no"/>ritatis &amp; doctrinae partem nobis interijsse,
+              man<lb ed="#A" n="4" break="no"/>camque &amp; mutilam hanc esse quam adhuc de Deo
+              <lb ed="#A" n="5"/>rebulque diuinis cognitionem scripturae
+              Canoni<lb ed="#A" n="6" break="no"/>cae nobis suppeditant: quod seclusa omni
+              Traditio<lb ed="#A" n="7" break="no"/>ne non scripta, quam vos penitus remoueri vultis,
+              <lb ed="#A" n="8"/>a nemine pie Christiano dici aut cogitari potest,
+              <lb ed="#A" n="9"/>vtrumque tu illud postea pro tua consueta
+              temeri<lb ed="#A" n="10" break="no"/>tate rerumque theologicarum imperitia
+              confiden<lb ed="#A" n="11" break="no"/>ter sed mendaciter affirmas, vt mox hoc eodem
+              ca<lb ed="#A" n="12" break="no"/>pite videbitur.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2m1ww-Dd1e1880">
+          <head xml:id="tstaed-a2m1ww-Hd1e1882">Sectio 8</head>
+          <div xml:id="tstaed-a2m1ww-Dd1e1884">
+            <head xml:id="tstaed-a2m1ww-Hd1e1886">Whitakerus</head>
+            <p xml:id="tstaed-a2m1ww-d1e1888">
+              <lb ed="#A" n="13"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1893">
+              <lb ed="#A" n="14"/><milestone ed="#A" unit="p" rend="indent"/> Tertio probat ex 2. Paralip. 13. 22. Abiae
+              histori<lb ed="#A" n="15" break="no"/>am ab Iddone Propheta scriptam fuisse quae quidem
+              <lb ed="#A" n="16"/>iam in scripturarum Canone non extat. Respondeo
+              <lb ed="#A" n="17"/>eandem plane historiam esse quae habetur de Abia
+              <lb ed="#A" n="18"/>Rege 1. Reg. 15.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2m1ww-Dd1e1908">
+            <head xml:id="tstaed-a2m1ww-Hd1e1910">Stapletonus</head>
+            <p xml:id="tstaed-a2m1ww-d1e1912">
+              <lb ed="#A" n="19"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1917">
+              <lb ed="#A" n="20"/><milestone ed="#A" unit="p" rend="indent"/> Tu quidem sic respondes non tam categorice
+              <lb ed="#A" n="21"/>quam Pythagorice: quasi tua simplex assertio,
+              fir<lb ed="#A" n="22" break="no"/>ma &amp; irrefragabilis esset probatio: &amp; quasi aut
+              ho<lb ed="#A" n="23" break="no"/>ritate praetoria quidlibet affirmandi polleres, quod
+              <lb ed="#A" n="24"/>supremo Ecclesiae tribunali impingere soletis. Sed
+              <lb ed="#A" n="25"/>bone vir, tuae simplici assertioni Authores
+              granissi<lb ed="#A" n="26" break="no"/>mi contradicunt, a me iam citati. Athanasius in
+              Sy<lb ed="#A" n="27" break="no"/>nopsi qui huius Iddonis quem ille Addo vocat
+              scri<lb ed="#A" n="28" break="no"/>pta non extare affirmat; Alfonsus Tostatus, Hiero
+              <lb ed="#A" n="29"/>nymus ab Oleastro &amp; Sixtus Senensis, qui huius
+              <lb ed="#A" n="30"/>Iddonis scriptum de Abiae rebus gestis volumen
+              <lb ed="#A" n="31"/>distinctum fuisse affirmant &amp; non extare.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e1947">
+              Deinde
+              <lb ed="#A" n="32"/>si secundum te horum omnium Prophetarum,
+              Sa<lb ed="#A" n="33" break="no"/>muelis, Nathan, Ahiae, Semei, Addo siue Iddonis
+              <lb ed="#A" n="34"/>scripta non hisi illam historiam significarent in
+              li<lb ed="#A" n="35" break="no"/>bris Regum conprehensam, quot tu quaeso vnius
+              <pb ed="#A" n="285"/>
+              <lb ed="#A" n="1"/>operis authores facies? Omnes enim isti &amp; adhuc
+              <lb ed="#A" n="2"/>lures, quia libri Regum historiam
+              comprehen<lb ed="#A" n="3" break="no"/>dunt multarum rerum quae post horum mortem
+              <lb ed="#A" n="4"/>gesta sunt, ad vnius &amp; eiusdem historiae atque ope
+              <lb ed="#A" n="5"/>is complementum concurrere debebant, &amp;
+              qui<lb ed="#A" n="6" break="no"/>dem ita vt nec ipsi simul continuam historiam, sed
+              <lb ed="#A" n="7"/>alias quidem partes hic, alias ille, multis quo que
+              <lb ed="#A" n="8"/>interpositis ab alio authore conscriptis, conficeret
+              <lb ed="#A" n="9"/>Quanto rectius alij doctissimi viri semper
+              iudica<lb ed="#A" n="10" break="no"/>runt, ab vno aliquo authore totum illud opus de
+              <lb ed="#A" n="11"/>quatuor libris Regum concinnarum &amp; collectum
+              <lb ed="#A" n="12"/>fuisse, Ieremia videlicet Propheta; hos autem au
+              <lb ed="#A" n="13"/>thores quaedam singularia quasdamque partes
+              hu<lb ed="#A" n="14" break="no"/>ius integrae historiae fuse &amp; curiose scripsisse, ex
+              <lb ed="#A" n="15"/>quibus quaedam in hoc integrum corpus, dictante
+              <lb ed="#A" n="16"/>spiritu S redacta fuerint, alia praetermissa, magis ad
+              <lb ed="#A" n="17"/>beriorem historicam cognitionem quam ad
+              reli<lb ed="#A" n="18" break="no"/>gionis authoritatem &amp; fructum facientia: &amp; ad illa
+              <lb ed="#A" n="19"/>studio praetermissa lectorem vberioris cognitionis
+              <lb ed="#A" n="20"/>auidum remitti?
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2m1ww-Dd1e2007">
+          <head xml:id="tstaed-a2m1ww-Hd1e2009">Sectio 9</head>
+          <div xml:id="tstaed-a2m1ww-Dd1e2011">
+            <head xml:id="tstaed-a2m1ww-Hd1e2013">Whitakerus</head>
+            <p xml:id="tstaed-a2m1ww-d1e2015">
+              <lb ed="#A" n="21"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2020">
+              <lb ed="#A" n="22"/><milestone ed="#A" unit="p" rend="indent"/> Quarto dicit historiam lehosaphat a Ichu Pro
+              <lb ed="#A" n="23"/>pheta scriptam fuisse, idque probat ex 2. paralip
+              <lb ed="#A" n="24"/>10. 34. Respondeo eandem historiam intelligi
+              <lb ed="#A" n="25"/>quae extat I. Reg. 16. Certum enim est historias
+              <lb ed="#A" n="26"/>iudicum &amp; Ruth, &amp; Samuelis, &amp; Regum, a
+              pluri<lb ed="#A" n="27" break="no"/>bus Prophetis conscriptas fuisse. Vnde Matth. 2
+              <lb ed="#A" n="28"/>vlt. vers. ex libro Iudicum testimonium citatur,
+              <lb ed="#A" n="29"/>(nusquam enim alib reperitur) &amp; tamen dicit
+              Mat<lb ed="#A" n="30" break="no"/>haeus, vt impleretur id quod dictum est per Prophetasex
+              <lb ed="#A" n="31"/>quo facile intelligi potest, librum illum a pluribus
+              <lb ed="#A" n="32"/>Prophetis conscriptum &amp; compositum fuisse.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2m1ww-Dd1e2048">
+            <head xml:id="tstaed-a2m1ww-Hd1e2050">Stapletonus</head>
+            <p xml:id="tstaed-a2m1ww-d1e2052">
+              <lb ed="#A" n="33"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2057">
+              <lb ed="#A" n="34"/><milestone ed="#A" unit="p" rend="indent"/> In hac demum responsione aliquam sententiae
+              <lb ed="#A" n="35"/>tuae probationem adfers: sed vt prius nihil
+              proba<pb ed="#A" n="286"/><lb ed="#A" n="1" break="no"/>tionis afferendo audax &amp; inuerecudus, sic in hae
+              <lb ed="#A" n="2"/>quam nunc affers infelix &amp; ineptus appares: adeo
+              <lb ed="#A" n="3"/>sane vt quid magis ex re tua sit, quum responsionem
+              <lb ed="#A" n="4"/>instituis, simplici vti assertione an aliquas etiam
+              <lb ed="#A" n="5"/>adhibere probationes, vehementer dubitem. Nam
+              <lb ed="#A" n="6"/>vt in illo, argumentis te destitui professor eximie
+              <lb ed="#A" n="7"/>ostendis; ita in hoc, argumentandi imperitum
+              dis<lb ed="#A" n="8" break="no"/>putator egregie te commonstras. Tutissimum tibi
+              <lb ed="#A" n="9"/>&amp; consultissimum fuerit veritati orthodoxae
+              am<lb ed="#A" n="10" break="no"/>plius non contradicere, aut certe ad eam
+              impugnan<lb ed="#A" n="11" break="no"/>dam maioribus ingenij &amp; doctrinae praesidijs
+              in<lb ed="#A" n="12" break="no"/>structum accedere. Disputatorem enim te ineptio
+              <lb ed="#A" n="13"/>rem Anglia opinor nostra nunquam produxit: certe
+              <lb ed="#A" n="14"/>professorem Regium in cathedra theologica rerum
+              <lb ed="#A" n="15"/>theologicarum magis imperitum Cantabrigia
+              ha<lb ed="#A" n="16" break="no"/>ct enus non vidit.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2101">
+              <lb ed="#A" n="17"/><milestone ed="#A" unit="p" rend="indent"/> Vide enim quaeso quam fracta quam futilis
+              pla<lb ed="#A" n="18" break="no"/>neque ad rem impertinens tua probatio est. Pro
+              ba<lb ed="#A" n="19" break="no"/>revis quod de lehu Propheta dicitur 2. paral. 20.
+              <lb ed="#A" n="20"/>Reliqua gestorum Iosaphat priorum &amp; nouissimorum
+              <lb ed="#A" n="21"/>scripta sunt in verbis Iehu filij hanani quae digessit in libros
+              <lb ed="#A" n="22"/>regum Israel, id totum de illa historia intelligi quae
+              <lb ed="#A" n="23"/>extat 13 Reg. 16. cap. Quomodo &amp; quam inepte
+              <lb ed="#A" n="24"/>hoc in sequentibus probes, mox videbimus. Sed
+              <lb ed="#A" n="25"/>interim quam hoc a te absurde &amp;
+              mendaciterdica<lb ed="#A" n="26" break="no"/>tur, paucis docebo. In illo cap. 16. Primi Regum
+              <lb ed="#A" n="27"/>quea citas, de rege losaphat nulla prorsus fit
+              men<lb ed="#A" n="28" break="no"/>tio. Tantummodo Prophetia quaedam huius
+              <lb ed="#A" n="29"/>Prophetae Iehu contra Baasam regem Israel, &amp;
+              <lb ed="#A" n="30"/>quomodo ab hoc rege propterea occisus fuerit, in
+              <lb ed="#A" n="31"/>illo capite continetur. De rebus autem Iosaphat
+              <lb ed="#A" n="32"/>regis Iuda de quibus 2. paralip. 20. (loco a me
+              cita<lb ed="#A" n="33" break="no"/>to) lehu filius hanani in libros Regum Israel
+              diges<lb ed="#A" n="34" break="no"/>sisse affirmatur, eo in capite ne gry quidem: Et
+              ta<lb ed="#A" n="35" break="no"/>men tu affirmas eandem historiam hoc loco (2.
+              pa<pb ed="#A" n="287"/><lb ed="#A" n="1" break="no"/>al. ac) intelligi quae extat I. Reg. 16. At 1. Reg. 16.
+              <lb ed="#A" n="2"/>de rebus Iosaphat nihil extat. Ergo authore VVhi
+              <lb ed="#A" n="3"/>takero scriptura 2. paral. 20. falsa &amp; mendax est. Se
+              <lb ed="#A" n="4"/>xubi tuisque mendacijs. Sacrosancta scriptura
+              <lb ed="#A" n="5"/>mentiri non potest.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2158">
+              <lb ed="#A" n="6"/><milestone ed="#A" unit="p" rend="indent"/> Deinde affirmat scriptura a me citata Iehu
+              fili<lb ed="#A" n="7" break="no"/>um hanani digessisse multa de rebus losaphat in
+              li<lb ed="#A" n="8" break="no"/>bos Regum Israel. At libri Regum quos nos pro
+              <lb ed="#A" n="9"/>scriptura Canonica habemus, non sunt libri
+              Re<lb ed="#A" n="10" break="no"/>gum Israel, sed sunt libri Regum Iuda &amp; Regum
+              <lb ed="#A" n="11"/>Israel. Hic autem Iehu dicitur particularem
+              histo<lb ed="#A" n="12" break="no"/>tam de regibus Israel composuisse, atque in eam
+              <lb ed="#A" n="13"/>eiam de rebus losaphat regis Iuda qui suo
+              tempo<lb ed="#A" n="14" break="no"/>re regnauit multa contulisse. Hanc historiam quam
+              <lb ed="#A" n="15"/>ccuratissimam vocat Sixtus Senensis, non extare
+              <lb ed="#A" n="16"/>dicimus, vt &amp; Athanasius in verbis modo citatis
+              di<lb ed="#A" n="17" break="no"/>sere dixit, eam annumerans Nathano; Adoni
+              <lb ed="#A" n="18"/>Achiae Prophetis quorum libri in libris Regum
+              ci<lb ed="#A" n="19" break="no"/>tantur sed non habentur: &amp; Alphonsus Testatus in
+              <lb ed="#A" n="20"/>suis commentarijs ad locum a me citatum
+              confir<lb ed="#A" n="21" break="no"/>mat. Vides ergo quam absurde &amp; mendaciter
+              affir<lb ed="#A" n="22" break="no"/>mueris eandem esse historiam 1. Reg. 16. cuius fit
+              <lb ed="#A" n="23"/>mentio 2. paral. 20.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2202">
+              Nunc ad probationem tuam
+              <lb ed="#A" n="24"/>veniamus: quae etiam generalis quaedam videtur
+              <lb ed="#A" n="25"/>probatio non huius tantum responsionis tuae sed &amp;
+              <lb ed="#A" n="26"/>praecedentium. Id si ita est, tanto illa absurdior
+              <lb ed="#A" n="27"/>quanto generalior, quum sit per se absurdissima.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2213">
+              <lb ed="#A" n="28"/><milestone ed="#A" unit="p" rend="indent"/> Certum esse ais libros Iudicum, &amp; Ruth, &amp;
+              Sa<lb ed="#A" n="29" break="no"/>muelis, &amp; Regum a pluribus Prophetis conscriptos
+              <lb ed="#A" n="30"/>fuisse. Certe hos libros omnes non ab vno &amp;
+              eo<lb ed="#A" n="31" break="no"/>dem Propheta conscriptos fuisse haud abnuerim
+              <lb ed="#A" n="32"/>quum libros Iudicum &amp; Ruth a Samuele scriptos
+              <lb ed="#A" n="33"/>fuisse communis hebraeorum ac latinorum
+              senten<lb ed="#A" n="34" break="no"/>tia sit: libros autem Samuelis &amp; Regum ab vno
+              <lb ed="#A" n="35"/>leremia de scriptos fuisse in superioribus
+              ostendi<pb ed="#A" n="288"/><lb ed="#A" n="1" break="no"/>mus. Sed esto, quod plures quam hi duo omnes
+              il<lb ed="#A" n="2" break="no"/>los libros scripserint. Demus tibi tantisper
+              Samue<lb ed="#A" n="3" break="no"/>lem, Nathan, &amp; Gad, duos primos libros Regum
+              <lb ed="#A" n="4"/>quos Samuelis tu vocas, conscripsisse: quod tamen
+              <lb ed="#A" n="5"/>verum non esse ex ipsa scriptura in superioribus
+              <lb ed="#A" n="6"/>ostendimus. Quo modo ex eo infers disputator
+              ab<lb ed="#A" n="7" break="no"/>surde; ergo lehu 2. paral. 20. citatus de rebus
+              losa<lb ed="#A" n="8" break="no"/>phat aliqua scripsisse, illa scripsisse censendus est quae
+              <lb ed="#A" n="9"/>de rebus losaphat in libris Regum habentur?
+              Quo<lb ed="#A" n="10" break="no"/>modo inquam sequitur; libri Regum a pluribus
+              <lb ed="#A" n="11"/>Prophetis conscripti sunt: ergo Iehu filius hanani
+              <lb ed="#A" n="12"/>partem illorum librorum scripsit. Quamuis enim
+              conie<lb ed="#A" n="13" break="no"/>ctura esse posset lehu eius temporis Prophetam, aliquam
+              <lb ed="#A" n="14"/>illorum librorum partem scripsisse, tamen firma
+              <lb ed="#A" n="15"/>haec probatio non est, quum absque eo alij Prophe
+              <lb ed="#A" n="16"/>tae hoc praestare potuerint; Sed nec ipsa coniectura
+              <lb ed="#A" n="17"/>probabilis est, quum iste Iehu libros Regum Israel scri
+              <lb ed="#A" n="18"/>psisse perhibeatur 2. paral. 20. non autem libros Regi
+              <lb ed="#A" n="19"/>Iuda &amp; Israel de quibus permixtim libri Regun
+              <lb ed="#A" n="20"/>quos habemus tractant. Caeterum hoc tibi
+              nega<lb ed="#A" n="21" break="no"/>mus &amp; hoc tibi probandum restat, libros Regum
+              <lb ed="#A" n="22"/>tertium &amp; quartum vt nos numeramus, a pluribus
+              <lb ed="#A" n="23"/>Prophetis esse conscriptos.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2285">
+              <lb ed="#A" n="24"/><milestone ed="#A" unit="p" rend="indent"/> Enimuero in vno libro Iudicum hoc peregre
+              <lb ed="#A" n="25"/>gie probare contendis. Vnde (inquis) Matth. A. li.
+              <lb ed="#A" n="26"/>versu ex libro Iudicum testimonium citatur (nusquam enim
+              <lb ed="#A" n="27"/>alibi reperitur) &amp; tamen dicit Matthaeus, vt adimpleretim
+              <lb ed="#A" n="28"/>quoa dictum est per Prophetas ex quo facile intelligi potes
+              <lb ed="#A" n="29"/>librum illum a pluribus Prophetis conscriptum fuisseC
+              <lb ed="#A" n="30"/>magnum &amp; sublime Professoris Regij
+              Cantabri<lb ed="#A" n="31" break="no"/>giensis in disputando acumen. O eruditionem
+              mul<lb ed="#A" n="32" break="no"/>tiplicem &amp; reconditam. Quam apte &amp; neruose
+              <lb ed="#A" n="33"/>quod vult probat? quam recondita &amp; exquisita
+              ar<lb ed="#A" n="34" break="no"/>gumenta profert? Palpari te sentis vir bone? At tu
+              <lb ed="#A" n="35"/>hic non palpandus sed fricandus es, &amp; auricula tibi
+              <pb ed="#A" n="289"/>
+              <lb ed="#A" n="1"/>altum stertenti vellicanda, vt maiori vigilantia
+              ad<lb ed="#A" n="2" break="no"/>uertas, quid &amp; quomodo scribas. Quid enim a te
+              <lb ed="#A" n="3"/>potuit absurdius aut ineptius proferri. Profert D.
+              <lb ed="#A" n="4"/>Matthaeus vnum testimonium, cap. 2. Et Nazereus
+              <lb ed="#A" n="5"/>ocabitur, quod dicit a Prophetis scriptum fuisse: &amp;
+              <lb ed="#A" n="6"/>illud testimonium reperitur in libris Iudicum.
+              Er<lb ed="#A" n="7" break="no"/>go satis constat librum Iudicum a pluribus
+              Pro<lb ed="#A" n="8" break="no"/>phetis conscriptum fuisse. O he quam acute?
+              Do<lb ed="#A" n="9" break="no"/>mine doctor &amp; professor Regie, tum assumptio
+              <lb ed="#A" n="10"/>nem tibi negamus quia falsa est, id quod postea
+              de<lb ed="#A" n="11" break="no"/>clarabitur, tum consequentiam quia inepta est: quod
+              <lb ed="#A" n="12"/>hoc modo declaratur. Esto, fuerit hoc testimonium a
+              <lb ed="#A" n="13"/>D. Mattheo ex Prophetis citarum, in libro iudicum.
+              <lb ed="#A" n="14"/>An propterea sequitur hunc librum Iudicum a
+              plu<lb ed="#A" n="15" break="no"/>ribus Prophetis esse conscriptum? An non potius
+              <lb ed="#A" n="16"/>equitur hoc testimonium etiam ab alijs Prophetis,
+              <lb ed="#A" n="17"/>x non in hoc solo libro Iudicum fuisse
+              memora<lb ed="#A" n="18" break="no"/>um?
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2356">
+              Sane librum Iudicum non nisi ab vno
+              Samue<lb ed="#A" n="19" break="no"/>leconscriptum fuisse omnium sententia est; &amp;
+              li<lb ed="#A" n="20" break="no"/>brum Iudicum a pluribus Prophetis conscriptum
+              <lb ed="#A" n="21"/>fuisse, tu opinor primus es qui vnquam affirmauit,
+              <lb ed="#A" n="22"/>Etcui verisimile esse potest tam paruum volumen
+              <lb ed="#A" n="23"/>plures authores habuisse? vtcunque est, hoc ex tua
+              <lb ed="#A" n="24"/>argumentatione nullo modo sequitur.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2372">
+              <lb ed="#A" n="25"/><milestone ed="#A" unit="p" rend="indent"/> At, inquis; nusquam alibi haec Prophetia
+              reperi<lb ed="#A" n="26" break="no"/>tur quam in libris Iudicum. Ergo quum hoc
+              testi<lb ed="#A" n="27" break="no"/>monium a pluribus Prophetis dictum fuisse
+              Mat<lb ed="#A" n="28" break="no"/>thaeus affirmet, ipse liber Iudicum a pluribus
+              Pro<lb ed="#A" n="29" break="no"/>phetis scribi debuit. Sed nec haec tua illatio vel
+              hi<lb ed="#A" n="30" break="no"/>um valet.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2389">
+              Primum quia si hoc testimonium in
+              li<lb ed="#A" n="31" break="no"/>bro Iudicum tantum haberetur, tamen nisi pluries &amp;
+              <lb ed="#A" n="32"/>frequenter habeatur, non propter hoc
+              testimoni<lb ed="#A" n="33" break="no"/>um liber Iudicum plures authores habere
+              conuin<lb ed="#A" n="34" break="no"/>citur. Si enim in libro Iudicum semel tantum hoc
+              <lb ed="#A" n="35"/>testimonium, referatur, an quae so hoc vnum
+              testi<pb ed="#A" n="290"/><lb ed="#A" n="1" break="no"/>monium semel scriptum Nazaraeus vocabitur, a
+              plu<lb ed="#A" n="2" break="no"/>ribus scribi potuit An sic librum iudicum a pluribus
+              <lb ed="#A" n="3"/>conscriptum dices, vt etiam quodlibet testimonium &amp;
+              <lb ed="#A" n="4"/>quaelibet sententia plures authores habeat? Aut si
+              <lb ed="#A" n="5"/>non quodlibet testimonium, cur istud magis quam
+              <lb ed="#A" n="6"/>caetera? Quia inquis, a pluribus Prophetis hoc
+              di<lb ed="#A" n="7" break="no"/>ctum fuisse Matthaeus affirmat. At hoc commodi s.
+              <lb ed="#A" n="8"/>sime intelligi potest, vt ante tot secula doctissimus
+              <lb ed="#A" n="9"/>Hieronymus intellexit, ideo sic Euangelistam esse
+              <lb ed="#A" n="10"/>locutum quia non rerba de scripturis sumpsit sed sensum:
+              <lb ed="#A" n="11"/>&amp; Nazaraeum dicens, sanctum intellexit. Sanctum autem
+              <lb ed="#A" n="12"/>Dominum futurum omnis Scriptura commemorat. Haec
+              <lb ed="#A" n="13"/>Hieronymus; qui tamen etiam ex Esaia iuxta
+              he<lb ed="#A" n="14" break="no"/>braicam veritatem testimonium profert. Et NALA.
+              <lb ed="#A" n="15"/>raus de radice eius ascendet.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2437">
+              Rursum commode
+              intelli<lb ed="#A" n="16" break="no"/>gi potest Matthaeum, per Prophetas hoc dictum
+              fu<lb ed="#A" n="17" break="no"/>ille quum ait, Prophetarum nomine intellexiss.
+              <lb ed="#A" n="18"/>non celebres illos &amp; in Canonem receptos, sed
+              ob<lb ed="#A" n="19" break="no"/>scuriores aliquos &amp; secretos authores, apud quos
+              <lb ed="#A" n="20"/>hoc testimonium habeatur. Quod ne a me temere
+              <lb ed="#A" n="21"/>aut ex meo cerebro dictum putes, ncue testimonio
+              <lb ed="#A" n="22"/>ab Euangelista prolato, aliquid ex hac
+              interpretatio<lb ed="#A" n="23" break="no"/>ne fidei &amp; authoritatis detractum existimes,
+              profe<lb ed="#A" n="24" break="no"/>feram hoc loco quod de toto hoc testimoniorum
+              <lb ed="#A" n="25"/>genere Origenes accuratissimus scripturarum
+              tra<lb ed="#A" n="26" break="no"/>ctator scripsit. Operosum (inquit) est si velimus inqui
+              re<lb ed="#A" n="27" break="no"/>re quam multorum librorum commemoratio fiat in
+              scri<lb ed="#A" n="28" break="no"/>pturis diuinis quorum lectio nulla nobis omnino est tradita
+              <lb ed="#A" n="29"/>sed neque apud Iudaeos haberi quidem vsum humsmodi
+              re<lb ed="#A" n="30" break="no"/>perimus lectionum: quae siue pro eo quod ali qua supra
+              humae<lb ed="#A" n="31" break="no"/>nam intelligentiam continebant, placuit Spiri tui sancte
+              <lb ed="#A" n="32"/>auferri de medio. siue quod essent de scripturis hi quae
+              vocan<lb ed="#A" n="33" break="no"/>tur Apocryphae pro eo quod mulia in eis corrupta &amp; contra
+              <lb ed="#A" n="34"/>fidem veram inueniuntur a maioribus tradita, non placuit
+              <lb ed="#A" n="35"/>eis dari locum, nec admitti ad authoritatem, supra nos est
+              <pb ed="#A" n="291"/>
+              <lb ed="#A" n="1"/>prinunciare de talibus. Illud tamen palam est mulia vel ab
+              <lb ed="#A" n="2"/>Apostolis vel ab Euangelistis exempla esse prolata, &amp; nous
+              <lb ed="#A" n="3"/>testamento inserta, quae in his Scripturis, quas Canonicas
+              <lb ed="#A" n="4"/>habemus, nusquam legimus: in Apocryphis tamen
+              inueni<lb ed="#A" n="5" break="no"/>uutur, &amp; euidenter ex ipsis ostenduntur assumpta. Haec ille.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2496">
+              <lb ed="#A" n="6"/>Non ergo sequitur, etiam si in libro Iudicum hoc
+              <lb ed="#A" n="7"/>testimonium haberetur, idcirco librum Iudicum a
+              <lb ed="#A" n="8"/>pluribus Prophetis esse conscriptum, quia hoc
+              te<lb ed="#A" n="9" break="no"/>stimonium quod plurium Prophetarum esse
+              Mat<lb ed="#A" n="10" break="no"/>haeus dixit, in hoc solo libro inueniatur. Non
+              se<lb ed="#A" n="11" break="no"/>quitur inquam, quia apud alios adhuc Propheta
+              <lb ed="#A" n="12"/>&amp; in eorum libris quibusdam secretis atque
+              Apo<lb ed="#A" n="13" break="no"/>cryphis inueniri hoc testimonium potuit, sicuti
+              te<lb ed="#A" n="14" break="no"/>ste Urigene (quod &amp; multa scripturarum noui
+              Te<lb ed="#A" n="15" break="no"/>stamenti exempla manifestum faciunt) ab
+              Euange<lb ed="#A" n="16" break="no"/>listis &amp; Apostolis alia testimonia citantur, quae in
+              <lb ed="#A" n="17"/>his scripturis quas Canonicas habemus, nusquam
+              <lb ed="#A" n="18"/>legimus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2527">
+              Deinde vt tota tua argumentatio quam
+              <lb ed="#A" n="19"/>sit stolida magis adhuc videas; pone librum
+              iudi<lb ed="#A" n="20" break="no"/>cum a pluribus Prophetis scriptum esse. Quid hoc
+              <lb ed="#A" n="21"/>ad argumenta mea quibus tu nunc respondes. An
+              <lb ed="#A" n="22"/>ego ex libro Judicum aliquod testimonium
+              protu<lb ed="#A" n="23" break="no"/>li? An non ex solis hactenus libris Regum &amp;
+              Para<lb ed="#A" n="24" break="no"/>lipomenon disputaui? An vero sequi arbitraris,
+              Li<lb ed="#A" n="25" break="no"/>ber Iudicum a pluribus Prophetis conscriptus est,
+              <lb ed="#A" n="26"/>ergo &amp; libri Regum? Si haec tibi consequentia
+              bo<lb ed="#A" n="27" break="no"/>na videtur? age proba &amp; quosuis scripturae libros
+              <lb ed="#A" n="28"/>complures authores habuisse, vel si in alijs hoc sequi
+              <lb ed="#A" n="29"/>non vis, doce quomodo &amp; cur in his solis sequatur
+              <lb ed="#A" n="30"/>Adeo tota tua consequentia, vt dixi, fracta ac
+              muti<lb ed="#A" n="31" break="no"/>la est, &amp; minime cohaerens, planeque ad rem impertinens,
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2558">
+              <lb ed="#A" n="32"/><milestone ed="#A" unit="p" rend="indent"/> Sed quid te amplius mi VVhitakere moror, aut
+              <lb ed="#A" n="33"/>quid te suspensum diutius teneo, vt minorem tuam
+              <lb ed="#A" n="34"/>propositionem omnino falsam esse, magno tuo cum
+              <lb ed="#A" n="35"/>dedecore ostendam.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2570">
+              Dicis in libro Iudicum hoc
+              te<pb ed="#A" n="292"/><lb ed="#A" n="1" break="no"/>stimonium (Nacareus rocabitum haberi &amp; nusquam
+              <lb ed="#A" n="2"/>alibi reperiri. Primum qui fit vt librum citando
+              <lb ed="#A" n="3"/>nullum libri caput designes, tu qui non capita
+              tan<lb ed="#A" n="4" break="no"/>tum sed &amp; versus designare soles iuxta nouam
+              tua<lb ed="#A" n="5" break="no"/>rum hominum <foreign xml:lang="grc">πελυπραγμοσύνην</foreign>? Non occurrebat
+              <lb ed="#A" n="6"/>fortasse, &amp; in re notissima de capitis notatione
+              la<lb ed="#A" n="7" break="no"/>botandum non fuit. Sic opinor. Voluisti &amp; te inani
+              <lb ed="#A" n="8"/>labore liberare; &amp; lectoris diligentiae ac
+              scriptura<lb ed="#A" n="9" break="no"/>rum cognitioni non diffidere. Laudo quod in
+              lon<lb ed="#A" n="10" break="no"/>go opere laboris compendio studes, &amp; de lectoris
+              <lb ed="#A" n="11"/>tui industria candide iudicas. Sed heus tu. Vide ne
+              <lb ed="#A" n="12"/>lectorem tuum &amp; nos fallas: Mihi certe vtcunque
+              <lb ed="#A" n="13"/>in scripturarum lectione versato, vbi istud
+              testimo<lb ed="#A" n="14" break="no"/>nium in libro Iudicum inueniatur non occurrit.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2607">
+              <lb ed="#A" n="15"/>Denique video te &amp; optimo iure eum locum non
+              <lb ed="#A" n="16"/>adnotasse quem probe sciebas in libro Iudicum non
+              <lb ed="#A" n="17"/>inuenim, &amp; sectori tuo aperte imponere voluisse:
+              <lb ed="#A" n="18"/>nisi forte vt ab hoc execrando fallendi studio te
+              vin<lb ed="#A" n="19" break="no"/>dices, id dicas ab alio quodam authore, tuae farinae
+              <lb ed="#A" n="20"/>homine, istud re accepisse, qui ante te illud
+              affir<lb ed="#A" n="21" break="no"/>mauerit. Id si ita est, &amp; caecus caecum sequendo in
+              <lb ed="#A" n="22"/>foueam incidisti, suadeo tibi amice vt huiusmodi
+              <lb ed="#A" n="23"/>caecos duces amplius non sequaris, sed ad illam
+              lu<lb ed="#A" n="24" break="no"/>cem venias de qua Christus dixit. Vos estis lux mundi.
+              <lb ed="#A" n="25"/>Quanquam &amp; illud addam, professorem Regium
+              <lb ed="#A" n="26"/>minim e decere, vt ex aliena fide scribat, maxime vt
+              <lb ed="#A" n="27"/>nouas &amp; insolentes assertiones, alienis oculis
+              cre<lb ed="#A" n="28" break="no"/>dendo, idque ex ipsis scripturis, quae tam facile
+              in<lb ed="#A" n="29" break="no"/>spici possunt, scripto &amp; typis mandet. Est enim hoc
+              <lb ed="#A" n="30"/>&amp; ignaui professoris &amp; scriptoris indiligentis, &amp; de
+              <lb ed="#A" n="31"/>sua fide ac honore valde negligentis. Quare id a me
+              <lb ed="#A" n="32"/>discas Doctor indocte hoc testimonium, Nazaraus
+              <lb ed="#A" n="33"/>rocabitur, in libro Iudicum non reperiri.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2652">
+              <lb ed="#A" n="34"/><milestone ed="#A" unit="p" rend="indent"/> An forte dices illo in loco reperiri, vbi de Sam
+              <lb ed="#A" n="35"/>psone angelus matri praedixit. Erit Nazaraus Dei ab
+              <pb ed="#A" n="293"/>
+              <lb ed="#A" n="1"/>infantia sua? An sic desipies, vt quod de Sampsone
+              <lb ed="#A" n="2"/>Angelus dixit, &amp; ipse de se Samplon suae postea
+              Da<lb ed="#A" n="3" break="no"/>lilae reuelauit, hoc de Christo praedictum fuisse
+              <lb ed="#A" n="4"/>Matthaeum affirmasse dicas? Atqui aduertere
+              de<lb ed="#A" n="5" break="no"/>bueras a D. Matthaeo hoc testimonium proferri, non
+              <lb ed="#A" n="6"/>vt probaret Christum Nazaraeum vocari, eo
+              quo<lb ed="#A" n="7" break="no"/>consecratus esset Deo, vt hic Sampson, sed vt probare
+              <lb ed="#A" n="8"/>a ciuitate sua Nazareth Christum Nazaraeum esse
+              <lb ed="#A" n="9"/>vocandum. Sic enim est apud Matthaeum. Veniens
+              <lb ed="#A" n="10"/>babit. auit in ciui tate quae vocatur Nazareth, vt
+              adimplere<lb ed="#A" n="11" break="no"/>tur quod dictum est per prophetas: quoniam NaLaraeus
+              vo<lb ed="#A" n="12" break="no"/>cabitur. Ait Euangelista Prophetas de Christo
+              prae<lb ed="#A" n="13" break="no"/>dixisse quoniam Nazaraeus vocabitur. Agitur hic de
+              <lb ed="#A" n="14"/>ipsa vocabuli appellatione, idque a loco habitatio
+              <lb ed="#A" n="15"/>nis de sumpta; quae sane ita vulgaris erat vt in ipsa
+              <lb ed="#A" n="16"/>cruce titulus positus hoc habuerit. Iesus Nazaraenus
+              <lb ed="#A" n="17"/>Rex Iudeorum. Sampson Nazaraeus non vocabatur;
+              <lb ed="#A" n="18"/>nec dixit matri angelus, NaLaraus vocabitur, sed: Frit
+              <lb ed="#A" n="19"/>NaLaraeus ab infantia sua, id est, vt ipse Sampson
+              <lb ed="#A" n="20"/>postea explicauit, erit consecratus Deo ab vtero matris
+              <lb ed="#A" n="21"/>sua. Nalla ergo hic prophetia est vel de Christo
+              <lb ed="#A" n="22"/>omnino, vel de futura nuncupatione Nazaraei, sed
+              <lb ed="#A" n="23"/>de Simpsone nascituro, &amp; quid ille, futurus erat,
+              <lb ed="#A" n="24"/>non quid ille vocaretur.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2714">
+              <lb ed="#A" n="25"/><milestone ed="#A" unit="p" rend="indent"/> Denique hoc quod de Sampsone dicitur ad hanc
+              <lb ed="#A" n="26"/>Christi nuncupationem pertinere non posse, nomi.
+              <lb ed="#A" n="27"/>num in lectione Hebraica diuersitas manifeste do
+              <lb ed="#A" n="28"/>cet Sampson enim TVS per zain a τv quod sepa
+              <lb ed="#A" n="29"/>rationem significat. Nazareus &amp; separatus ac
+              con<lb ed="#A" n="30" break="no"/>secratus Deo vocabatur. Christus autem a D.
+              Mat<lb ed="#A" n="31" break="no"/>thaeo, vt textus Syriacus habet NI cum tsade,
+              <lb ed="#A" n="32"/>quasi Natsorethus vocatur, idque a sua ciuitate, quae
+              <lb ed="#A" n="33"/>etiam vt notauit Eusebius in demonstratione
+              Euan<lb ed="#A" n="34" break="no"/>gelica olim vocabatur NTES. Quanquam &amp; a
+              <lb ed="#A" n="35"/>quae Esa. cap. 11. florem significat, de radice Iesse
+              <pb ed="#A" n="294"/>
+              <lb ed="#A" n="1"/>ascendentem, Nazareus vocari Christus potuit, vt
+              <lb ed="#A" n="2"/>supra ex D. Hieronymo dictum est.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2748">
+              Sane Christus
+              <lb ed="#A" n="3"/>Txa vt Sampsom, id est, Nazareus vt primogenit.
+              <lb ed="#A" n="4"/>Hebraeorum vel Deo consecrati appellari non
+              po<lb ed="#A" n="5" break="no"/>tuit, quia primogenitorum &amp; huiusmodi
+              Naza<lb ed="#A" n="6" break="no"/>raeorum ritus Christus non obseruauit, nec
+              absti<lb ed="#A" n="7" break="no"/>nens a vino nec sacrificia obiens, vt illi Iudaeorum
+              <lb ed="#A" n="8"/>Nazarei solebant. A ciuitate igitur vt Matthaeus
+              <lb ed="#A" n="9"/>expresse dixit Nazareus vocabatur, &amp; vocandus a
+              <lb ed="#A" n="10"/>Prophetis praedicabatur: quanquam &amp; haec externa
+              <lb ed="#A" n="11"/>nuncupatio altius quoque aliquid designabat, hunc
+              <lb ed="#A" n="12"/>esse florem illum de radice Iesse ascendentem, super qui
+              <lb ed="#A" n="13"/>requiescet Spiritus Domini &amp;c. vel etiam quia3
+              Iu<lb ed="#A" n="14" break="no"/>daei custodire interpretantur, quod hic est vere
+              cu<lb ed="#A" n="15" break="no"/>stos hominum. Talis igitur tua hoc loco probatio
+              <lb ed="#A" n="16"/>contra nos, est &amp; in se falsa ac mendax, &amp; in sua
+              <lb ed="#A" n="17"/>consequentia inualida &amp; impertinens.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2m1ww-Dd1e2785">
+          <head xml:id="tstaed-a2m1ww-Hd1e2787">Sectio 10</head>
+          <div xml:id="tstaed-a2m1ww-Dd1e2789">
+            <head xml:id="tstaed-a2m1ww-Hd1e2791">Whitakerus</head>
+            <p xml:id="tstaed-a2m1ww-d1e2793">
+              <lb ed="#A" n="18"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2798">
+              <lb ed="#A" n="19"/><milestone ed="#A" unit="p" rend="indent"/> Quinto dicit multa Salomonis scripta in
+              Cano<lb ed="#A" n="20" break="no"/>ne scripturarum iam minime extare. Respondeo id
+              <lb ed="#A" n="21"/>minime mirum esse, quia iam pridem perierunt
+              <lb ed="#A" n="22"/>nec omnino extant. Nam* Canonica quaedam
+              <lb ed="#A" n="23"/>perijsse, credo esse neminem qui dubitet. Quod si
+              <lb ed="#A" n="24"/>iam extarent,* probandum esset Stapletono in
+              Ec<lb ed="#A" n="25" break="no"/>clesiae authoritate situm esse, vt essent vel non essent
+              <lb ed="#A" n="26"/>in Canone.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2m1ww-Dd1e2820">
+            <head xml:id="tstaed-a2m1ww-Hd1e2822">Stapletonus</head>
+            <p xml:id="tstaed-a2m1ww-d1e2824">
+              <lb ed="#A" n="27"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2829">
+              <lb ed="#A" n="28"/><milestone ed="#A" unit="p" rend="indent"/> Hoc igitur exemplum de multis Salomonis
+              scri<lb ed="#A" n="29" break="no"/>ptis (ad debam ego &amp; Dauidis quod tu hic praeter.
+              <lb ed="#A" n="30"/>mittis) agnoscis pro vero, quod multa scripserat
+              <lb ed="#A" n="31"/>quae non extant. At Propheta ille fuit sicut &amp; Dauid
+              <lb ed="#A" n="32"/>pater eius. Habemus ergo aliqua nunc veterum
+              <lb ed="#A" n="33"/>Prophetatum scripta, etiam ex tua confessione, quae
+              <lb ed="#A" n="34"/>in Canone scripturarum non extant. At respondes
+              <lb ed="#A" n="35"/>hoc mirum non esse, quod nunc in Canone non
+              <pb ed="#A" n="295"/>
+              <lb ed="#A" n="1"/>sint, quia iam pridem perierunt: olim tamen fuisse:
+              <lb ed="#A" n="2"/>&amp; addis, aliqua Canonica perijsse neminem esse qui
+              dubi<lb ed="#A" n="3" break="no"/>tet. Ita sane, quod tibi firmis &amp; solidis argumentis
+              <lb ed="#A" n="4"/>probandum fuit, id quia argumentis te destitutum
+              <lb ed="#A" n="5"/>videbas, tanquam axioma indubitatum ponis. At
+              <lb ed="#A" n="6"/>ego tuum axioma vt valde improbabile nego; &amp; in
+              <lb ed="#A" n="7"/>praecedentibus cur improbabile existimari debeat,
+              <lb ed="#A" n="8"/>ratione satis probabili ostendi. Aio igitur vt in
+              prae<lb ed="#A" n="9" break="no"/>cedentibus ex doctorum virorum iudicio &amp;
+              testi<lb ed="#A" n="10" break="no"/>monio probaui, idcirco haectam varia Salomonis
+              <lb ed="#A" n="11"/>&amp; Dauidis scripta perijsse, quia non erant
+              huius<lb ed="#A" n="12" break="no"/>modi vt in Canonem recipi mererentur.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2878">
+              <lb ed="#A" n="13"/><milestone ed="#A" unit="p" rend="indent"/> Sed hic magnum mihi scilicet &amp; arduum
+              nego<lb ed="#A" n="14" break="no"/>tium imponis, ne negare audeam illa Salomonis
+              scri<lb ed="#A" n="15" break="no"/>pta, quae interciderunt fuisse semper Canonica. Nam
+              <lb ed="#A" n="16"/>(inquis) si iam extarent, probandum Stapletono esset in Eccl
+              <lb ed="#A" n="17"/>siae authoritate situm esse, vt essent rel non essent in Canone. Ri
+              <lb ed="#A" n="18"/>diculum caput: quasi hoc totum longa satis &amp; accurata
+              <lb ed="#A" n="19"/>disputatione a me iam locupletissime probatum
+              ac
+              <lb ed="#A" n="20"/>demonstratum non fuerit in toto hoc quem impu
+              <lb ed="#A" n="21"/>gnas, de princip. fid. lib. 9. &amp; quidem ita vt meliorem
+              <lb ed="#A" n="22"/>huius disputationis partem, ipsumque adeo
+              funda<lb ed="#A" n="23" break="no"/>mentum &amp; fontem (vt tute fassus es) contra omnes
+              <lb ed="#A" n="24"/>tuas inanissimas cauillationes, solide defensam in
+              <lb ed="#A" n="25"/>praecedentibus dederim. Nempe quamlibet
+              scri<lb ed="#A" n="26" break="no"/>pturam diuinitus inspiratam, quod talis vereque
+              di<lb ed="#A" n="27" break="no"/>uina sit, &amp; in Canonem diuinarum scripturarum
+              <lb ed="#A" n="28"/>referenda, ex Ecclesiae iudicio &amp; authoritate nobis
+              <lb ed="#A" n="29"/>constare. Hoc iam dudum probatum dedimus; no
+              <lb ed="#A" n="30"/>strasque probationes contra hanc tuam futilissimam
+              <lb ed="#A" n="31"/>disputationem omnes defendimus &amp; bonas ac
+              fir<lb ed="#A" n="32" break="no"/>mas fuisse, te frustra contra stimulum calcitrante,
+              <lb ed="#A" n="33"/>docuimus: vt plane ridicule agas, qui huiusmodi
+              <lb ed="#A" n="34"/>probationem quasi a me hactenus nunquam tentatam, in
+              <lb ed="#A" n="35"/>me desideres: &amp; a me proferendam postules.
+            </p>
+          </div>
+        </div>
+        <div xml:id="tstaed-a2m1ww-Dd1e2933">
+          <head xml:id="tstaed-a2m1ww-Hd1e2935">Sectio 11</head>
+          <div xml:id="tstaed-a2m1ww-Dd1e2937">
+            <head xml:id="tstaed-a2m1ww-Hd1e2939">Whitakerus</head>
+            <p xml:id="tstaed-a2m1ww-d1e2941">
+              <pb ed="#A" n="296"/>
+              <lb ed="#A" n="1"/>VVhitakerus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e2948">
+              <lb ed="#A" n="2"/><milestone ed="#A" unit="p" rend="indent"/> Affert deinceps testimonium ex August. lib. 17.
+              <lb ed="#A" n="3"/>de ciuitat. Dei cap. vlt. vbi haec verba reperiuntur.
+              <lb ed="#A" n="4"/>Sunt scripta eorum (intelligit Zachariam, Malachiam
+              <lb ed="#A" n="5"/>Aggaeum) sicut aliorum qui in magna multitudine
+              pro<lb ed="#A" n="6" break="no"/>phetarunt: perpauci ea scripserunt, quae authoritatem
+              Ca<lb ed="#A" n="7" break="no"/>nonis haberent. Respondeo ista quae ab Augustino
+              di<lb ed="#A" n="8" break="no"/>cuntur, nihil ad nostram causam spectant. Non
+              <lb ed="#A" n="9"/>enim ait multa a Prophetis scripta esse, quae
+              Cano<lb ed="#A" n="10" break="no"/>nicam authoritatem non haberent; sed inter
+              mul<lb ed="#A" n="11" break="no"/>tos Prophetas paucos admodum fuisse qui
+              scripse<lb ed="#A" n="12" break="no"/>runt: quia scilicet multi Prophetae nihil scripserunt
+              <lb ed="#A" n="13"/>omnino. Ait ergo multos, qui viua voce Ecclesiam
+              <lb ed="#A" n="14"/>docuerunt, Prophetas fuisse; paucos autem qui
+              ali<lb ed="#A" n="15" break="no"/>quid omnino scripserint. Hanc Augustini mentem
+              <lb ed="#A" n="16"/>ac sententiam esse * constat: vnde obiter
+              Stapleto<lb ed="#A" n="17" break="no"/>ni f fides in Patribus citandis animaduerti potest.
+              <lb ed="#A" n="18"/>Atque haec de Prophetarum scriptis obiecit
+              Staple<lb ed="#A" n="19" break="no"/>tonus. Iam ad Apostolorum scripta quae ille non esse
+              <lb ed="#A" n="20"/>in Canonem recepta dicit, veniamus.
+            </p>
+          </div>
+          <div xml:id="tstaed-a2m1ww-Dd1e2994">
+            <head xml:id="tstaed-a2m1ww-Hd1e2996">Stapletonus</head>
+            <p xml:id="tstaed-a2m1ww-d1e2998">
+              <lb ed="#A" n="21"/>Stapletonus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e3003">
+              <lb ed="#A" n="22"/><milestone ed="#A" unit="p" rend="indent"/> Hoc in loco id agis vt me non bona fide
+              Augu<lb ed="#A" n="23" break="no"/>stinum cirasse doceas, quia verba eius in alium
+              sen<lb ed="#A" n="24" break="no"/>sum traxerim quam ille tibi sensisse videtur. Vter
+              <lb ed="#A" n="25"/>nostrum a mente Augustini aberrauerit iudicet
+              le<lb ed="#A" n="26" break="no"/>ctor. Accipio verba vt a te citantur.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e3017">
+              Ait horum
+              <lb ed="#A" n="27"/>Prophetarum Zachariae, Malachiae, Aggaei scripta
+              <lb ed="#A" n="28"/>superesse; sicuti &amp; aliorum Prophetarum: Esaiae
+              vi<lb ed="#A" n="29" break="no"/>delicet &amp; leremiae &amp; aliorum: qui (scilicet alij
+              Pro<lb ed="#A" n="30" break="no"/>phetae praeter hos tres) in magna multitudine
+              propheta<lb ed="#A" n="31" break="no"/>runt, id est, ais tu, viua voce praedicauerunt: sed vt
+              <lb ed="#A" n="32"/>ego censeo, qui varia scripserunt prophetica, tum
+              <lb ed="#A" n="33"/>quia antithesis quae in Augustino sequitur, perpauci
+              <lb ed="#A" n="34"/>ea scripserunt, quae authoritatem Canonis haberent, ad
+              <lb ed="#A" n="35"/>hunc sensum me ducit (comparat enim multos
+              scri<pb ed="#A" n="297"/><lb ed="#A" n="1" break="no"/>bentes cum paucis talia scribentibus quae
+              authori<lb ed="#A" n="2" break="no"/>tatem Canonis mererentur (tum quia quae
+              prophe<lb ed="#A" n="3" break="no"/>tae veteres prophetarunt, non solum viua voce
+              <lb ed="#A" n="4"/>dici, sed etiam scripto committi, vt ad perpetuam
+              <lb ed="#A" n="5"/>ei memoriam &amp; in exemplum posteris
+              remane<lb ed="#A" n="6" break="no"/>rent, solebant.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e3053">
+              Quod ne a me fingi putes, autho
+              <lb ed="#A" n="7"/>rem grauissimum &amp; antiquissimum profero, qui
+              <lb ed="#A" n="8"/>hoc ipsum diserte commemorat. Dorotheus
+              Ty<lb ed="#A" n="9" break="no"/>reus episcopus, qui sub Constantino magno vixit
+              <lb ed="#A" n="10"/>in sua Synopsi de vita &amp; morte Prophetarum &amp;
+              <lb ed="#A" n="11"/>Apostolorum hunc in modum scribit. Omnes
+              qui<lb ed="#A" n="12" break="no"/>lem prophetae vaticinati sunt ad Iudaeos, admonueruntqu
+              <lb ed="#A" n="13"/>cos de promissionibus Dei quas patribus fecit: Et hoc com
+              <lb ed="#A" n="14"/>mune fuit omnium prophetarum institutum: E quibus non
+              <lb ed="#A" n="15"/>nulli libros suos conscripserunt, vtpote Dauid qui sibi Psal
+              <lb ed="#A" n="16"/>morum librum congessit: &amp; Daniel qui iussus est in captiui.
+              <lb ed="#A" n="17"/>taae literis mandare, quae per visiones reuelata accepit: &amp;
+              <lb ed="#A" n="18"/>quidam alij. Reliqui non ipsi prophetias suas, sed scribae qui
+              <lb ed="#A" n="19"/>in templo erant, cuiusque prophetae sermonem, veluti cum
+              <lb ed="#A" n="20"/>dierum supputatione conscripserunt. Et quando propheta
+              <lb ed="#A" n="21"/>quispiam a Deo mittebatur, vel de Hierusalem quod in
+              ca<lb ed="#A" n="22" break="no"/>tiuitatem esset abducenda, vel de Samaria aut alijs locis
+              <lb ed="#A" n="23"/>rel de reditu, vel de Antiocho, vel de gentibus finitimis, aut
+              <lb ed="#A" n="24"/>de ipso Domino Christo praedicaret, singulis diebus
+              vatici<lb ed="#A" n="25" break="no"/>nabatur, &amp; scribebatur id quod propheta singulis
+              sermoni<lb ed="#A" n="26" break="no"/>bus praedicabat. Praedicabat autem de re quapiam certa, &amp;
+              <lb ed="#A" n="27"/>cum alio tempore rursus de alia praedicabat, iterum
+              scribe<lb ed="#A" n="28" break="no"/>batur, atque hoc modo iustus &amp; integer liber ex varijs
+              ser<lb ed="#A" n="29" break="no"/>monibus propheta illius componebatur. Haec Dorothaeus.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e3106">
+              <lb ed="#A" n="30"/>Ad hanc ergo Hebraeorum consuetudinem, quam
+              <lb ed="#A" n="31"/>non ignorasse videtur, respiciens Augustinus ait,
+              <lb ed="#A" n="32"/>in magna multitudine prophetantium, perpaucos ea scripsisse
+              <lb ed="#A" n="33"/>quae authoritatem Canonis haberent.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e3117">
+              Sane si praeter hos
+              <lb ed="#A" n="34"/>paucos, alios illos in tanta multitudine
+              prophe<lb ed="#A" n="35" break="no"/>tantes nihil scripsisse censuisset, vt tu eum censere
+              <pb ed="#A" n="298"/>
+              <lb ed="#A" n="1"/>affirmas, non ille adiecisset istos perpaucos ea scripsisse
+              <lb ed="#A" n="2"/>quae Canonis authoritatem haberent, sed simpliciter
+              ad<lb ed="#A" n="3" break="no"/>lecisset, istos perpaucos scripsisse. Sic enim
+              vide<lb ed="#A" n="4" break="no"/>etur dicere alios illos tam multos nihil scripsisse.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e3135">
+              <lb ed="#A" n="5"/>Nunc autem hos perpaucos dicit ea scripsisse,
+              <lb ed="#A" n="6"/>quae authoritatem Canonis haberent, satis
+              insi<lb ed="#A" n="7" break="no"/>nuans illos alios multos, prophetando scripsisse,
+              <lb ed="#A" n="8"/>sed non huiusmodi non talia quae Canonis
+              autho<lb ed="#A" n="9" break="no"/>ritatem haberent. Alioqui inter illos multos &amp;
+              <lb ed="#A" n="10"/>hos perpaucos prophetas discrimen ab Augustino
+              <lb ed="#A" n="11"/>positum iustum &amp; aequabile discrimen non esset.
+              <lb ed="#A" n="12"/>Vides me satis bona fide Augustinum citasse, quum
+              <lb ed="#A" n="13"/>nec verba eius immutauerim, nec a sensu (vt
+              mi<lb ed="#A" n="14" break="no"/>nimum probabili) aberrauerim. Iudicet aequus
+              <lb ed="#A" n="15"/>Lector, tuus ne sensus an meus Augustini verbis
+              <lb ed="#A" n="16"/>magis conueniat: Nec enim in hac re adeo mag
+              <lb ed="#A" n="17"/>gnum momentum pono, quum &amp; falli posse me
+              <lb ed="#A" n="18"/>in sensu Patrum, ingenue agnoscam; nec ab hoc
+              <lb ed="#A" n="19"/>testimonio nostrae probationes adeo multum
+              pen<lb ed="#A" n="20" break="no"/>deant, quae verbis scripturarum potissimum
+              ni<lb ed="#A" n="21" break="no"/>tuntur, ad quas auctuarij loco hanc Augustini
+              <lb ed="#A" n="22"/>sententiam subieci. Denique malo indoctus quam
+              <lb ed="#A" n="23"/>infidus haberi. Bona fide mo citasse, verba a te &amp;
+              <lb ed="#A" n="24"/>a me eadem citata docent. An sensum tenuerim,
+              <lb ed="#A" n="25"/>aliorum esto iudicium.
+            </p>
+            <p xml:id="tstaed-a2m1ww-d1e3183">
+              <lb ed="#A" n="26"/><milestone ed="#A" unit="p" rend="indent"/> Tu tamen quasi certa plaga hostem confecisses
+              <lb ed="#A" n="27"/>&amp; quasi vna hirundo ver faceret, aut ex vno multa
+              <lb ed="#A" n="28"/>inferre liceret, lectorem mones vt aduertat quae
+              <lb ed="#A" n="29"/>mea fides in citandis patribus sit. Sed te vnuum mi
+              <lb ed="#A" n="30"/>VVhitakere rogo, cur haec Augustini paucissima
+              <lb ed="#A" n="31"/>verba a me prolata tam diligenter examinasti, &amp;
+              <lb ed="#A" n="32"/>aliam prolixam Augustini sententiam eodem in
+              <lb ed="#A" n="33"/>capite paulo post ex libro 18. cap. 38. de Ciuitate
+              <lb ed="#A" n="34"/>Dei prolatam penitus dissimulas, in qua etiam
+              <lb ed="#A" n="35"/>causam reddit, cur omnium prophetarum scripta
+              <pb ed="#A" n="299"/>
+              <lb ed="#A" n="1"/>authoritatem Canonis non habeant. Hic sane
+              obi<lb ed="#A" n="2" break="no"/>terfides tua in citandis aduersarij tui argumentis
+              <lb ed="#A" n="3"/>inimaduerti potest: quod facile tamen dissimulari
+              <lb ed="#A" n="4"/>potuisset, nisi frequenter hoc faceres: vt in
+              superio<lb ed="#A" n="5" break="no"/>ribus saepe ostensum est &amp; postea saepius
+              osten<lb ed="#A" n="6" break="no"/>detur.
+            </p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
